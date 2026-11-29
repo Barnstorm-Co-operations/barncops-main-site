@@ -275,7 +275,8 @@ export const ROSTER_ROLES: readonly RosterRole[] = [
     "loc": "bhopal_client_travel",
     "employmentType": "FULL_TIME",
     "track": "exp",
-    "datePosted": "2026-11-29"
+    "datePosted": "2026-11-29",
+    "formOption": "Business Development Associate"
   },
   {
     "slug": "mandata-deployment-specialist",
@@ -323,7 +324,8 @@ export const ROSTER_ROLES: readonly RosterRole[] = [
     "loc": "bhopal_constituency_travel",
     "employmentType": "FULL_TIME",
     "track": "exp",
-    "datePosted": "2026-11-29"
+    "datePosted": "2026-11-29",
+    "formOption": "Mandata Deployment Specialist (Mandata AI)"
   },
   {
     "slug": "political-research-intern",
