@@ -125,7 +125,8 @@ export const ROSTER_ROLES: readonly RosterRole[] = [
     "job": "Political Social Media Manager",
     "title": "Narrative Team — Political Social Media Manager Jobs | BarnCops",
     "description": "Political social media manager job at BarnCops' Narrative Team: run candidate pages, rapid response and short-form content on a 72-hour clock.",
-    "intro": "The Narrative Team runs the campaign online. You will plan and publish across our clients' social channels, run rapid response, and measure what moves people, working on a 72-hour clock with the Narrative Building Unit and the Creative Team.",
+    "introHeading": "Social Media Manager work on a political campaign",
+    "intro": "The feed does not wait, and neither does the opposition. As our Social Media Manager on the Narrative Team, you will run candidate and campaign pages on a 72-hour clock — plan, publish, hit back, and measure what actually moved people. This is political campaign work, not a lifestyle brand feed.",
     "resp": [
       "Plan and publish daily content for candidate and campaign pages.",
       "Run the rapid-response desk: track trends and opposition posts, and respond within agreed timelines.",
@@ -227,6 +228,102 @@ export const ROSTER_ROLES: readonly RosterRole[] = [
     "loc": "remote_or_bhopal",
     "employmentType": "FULL_TIME",
     "track": "exp"
+  },
+  {
+    "slug": "business-development-associate",
+    "unit": "Business Development",
+    "heading": "New mandates",
+    "job": "Business Development Associate",
+    "title": "Business Development Associate Jobs, Bhopal | BarnCops",
+    "description": "Business Development Associate job at BarnCops, Bhopal: take political consulting, election campaign management, political social media management and Mandata AI to candidates, parties and MLAs.",
+    "intro": "Someone has to walk into the room, make the first call, and come back with a signed mandate. That is this job. You will take political consulting, election campaign management, political social media management and Mandata AI to candidates, parties and sitting MLAs — and you will own the path from that first conversation to a brief they actually sign.",
+    "resp": [
+      "Build a live pipeline of candidates, party offices and sitting MLAs who may need political consulting, election campaign management, political social media management or Mandata AI. Not a spreadsheet nobody opens.",
+      "Get on the first call. Learn the seat, the timeline, and what they actually need — then say it back clearly.",
+      "Write proposals a busy principal can finish. Close the work with the unit leads on scope and dates.",
+      "Keep every lead, meeting and next step in one place. Every week you will know what moved and what did not.",
+      "Show up for BarnCops in Bhopal and on the road, including when a client walks into the office."
+    ],
+    "must": [
+      "2–5 years in business development, sales or client acquisition. Campaign, consulting, SaaS or public-affairs sales helps; it is not a must.",
+      "Hindi and English you can use on a call and in a proposal. You explain the work; you do not oversell it.",
+      "You track every lead, and you do the thing you said you would do.",
+      "You can travel to meet a client, including on short notice in campaign season."
+    ],
+    "good": [
+      "A network among candidates, party workers, MLAs or political staff. We do not ask you to trade on confidential relationships.",
+      "A feel for Indian elections, constituency work or government-adjacent sales.",
+      "Comfort talking about a product (Mandata AI) as well as a service mandate."
+    ],
+    "who": "Bring judgement and follow-through, not a party flag. Freshers may apply, but we usually look for someone who has already owned a sales or outreach target and felt the weight of a number.",
+    "experience": "2–5 years",
+    "workHint": "pipeline notes, a proposal sample or LinkedIn",
+    "faqs": [
+      {
+        "q": "Is this a sales job or a political consulting job?",
+        "a": "It is a Business Development Associate role. You sell BarnCops services — political consulting, election campaign management, political social media management and Mandata AI. You are not hired as the campaign strategist or the social media manager."
+      },
+      {
+        "q": "Do I need to have worked for a political party?",
+        "a": "No. You do not need a party card. You do need professional conduct, and you keep every client's work confidential."
+      },
+      {
+        "q": "Where is the Business Development Associate role based?",
+        "a": "The Bhopal office, with regular client travel."
+      }
+    ],
+    "loc": "bhopal_client_travel",
+    "employmentType": "FULL_TIME",
+    "track": "exp",
+    "datePosted": "2026-11-29"
+  },
+  {
+    "slug": "mandata-deployment-specialist",
+    "unit": "Mandata AI",
+    "heading": "Get Mandata AI used",
+    "job": "Mandata Deployment Specialist",
+    "title": "Mandata Deployment Specialist Jobs | BarnCops",
+    "description": "Mandata Deployment Specialist job at BarnCops: set up Mandata AI in constituency offices, train MLA and campaign teams, and stay until the product is actually used.",
+    "intro": "A login is not a deployment. As a Mandata Deployment Specialist, you will take Mandata AI — BarnCops' constituency management platform — into an MLA's or candidate's constituency office, set it up, train the team, and stay until it is part of the day's work, not a tab they forget.",
+    "resp": [
+      "Onboard each new Mandata AI client: accounts, office setup, and a plan that fits how that constituency office already works — not a generic slide deck.",
+      "Train MLAs' staff, constituency managers and field teams in Hindi and English (and the state language if you have it) until they can run it without you standing over them.",
+      "Sit in the office in the first weeks. Answer the awkward questions. Make sure the tool is used for real constituency work.",
+      "Bring clear product notes back to the Mandata and AI Backend teams. If something breaks in the field, it should not die in a chat thread.",
+      "Travel to constituency offices when it helps, and support them remotely between visits."
+    ],
+    "must": [
+      "2–5 years training users, deploying software, or running operations in an office or field team.",
+      "Clear Hindi and English, spoken and written. You can teach a new tool without burying people in jargon.",
+      "Patience and presence. Constituency offices are busy, and you will be judged on whether they keep using the product after you leave.",
+      "Willingness to travel to constituency offices, sometimes for several days."
+    ],
+    "good": [
+      "Time spent with elected representatives, party offices, government desks or field campaigns.",
+      "A regional language besides Hindi.",
+      "Comfort with simple data tools (sheets, dashboards) and with explaining them to people who do not live in spreadsheets.",
+      "A feel for constituency management or citizen-grievance workflows."
+    ],
+    "who": "This is a deployment job, not an engineering job. If you like teaching a product, sitting with a real office, and making the work stick, apply. Freshers may apply if they can show training or operations work; we usually look for people who have already onboarded users and seen what happens in week two.",
+    "experience": "2–5 years",
+    "faqs": [
+      {
+        "q": "What is Mandata AI?",
+        "a": "Mandata AI is BarnCops' constituency management platform. This role takes it into the office and makes it used; it does not replace the AI Backend Engineer role that builds the product."
+      },
+      {
+        "q": "Is the Mandata Deployment Specialist an engineering or coding job?",
+        "a": "No. You implement and train. You will work with the AI Backend team, but you are not hired to write production code."
+      },
+      {
+        "q": "Where is the role based, and how much travel is there?",
+        "a": "The Bhopal office, with regular travel to constituency offices — sometimes for several days at a stretch."
+      }
+    ],
+    "loc": "bhopal_constituency_travel",
+    "employmentType": "FULL_TIME",
+    "track": "exp",
+    "datePosted": "2026-11-29"
   },
   {
     "slug": "political-research-intern",

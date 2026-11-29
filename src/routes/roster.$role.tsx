@@ -69,6 +69,18 @@ function languages(role: RosterRole) {
     : "Hindi and English";
 }
 
+function Intro({ text }: { text: string }) {
+  const i = text.indexOf("Mandata AI");
+  if (i < 0) return <>{text}</>;
+  return (
+    <>
+      {text.slice(0, i)}
+      <Link to="/mandata">Mandata AI</Link>
+      {text.slice(i + "Mandata AI".length)}
+    </>
+  );
+}
+
 function RolePage() {
   const { role } = Route.useLoaderData();
   const remote = role.loc === "remote_or_bhopal";
@@ -77,7 +89,7 @@ function RolePage() {
     <main>
       <PageHero
         kicker={`The Roster · ${role.unit}`}
-        title={`${role.job}: ${role.unit}`}
+        title={`${role.job}: ${role.heading ?? role.unit}`}
         lede={`${role.unit} · ${locationText(role)} · ${employmentText(role)}`}
       >
         <div className="mt-8 flex flex-wrap gap-3">
@@ -96,7 +108,12 @@ function RolePage() {
 
       <section className="border-b border-border">
         <div className={SECTION}>
-          <p className={PROSE}>{role.intro}</p>
+          {role.introHeading ? (
+            <h2 className="mb-4 font-display text-2xl tracking-tight text-fg">{role.introHeading}</h2>
+          ) : null}
+          <p className={PROSE}>
+            <Intro text={role.intro} />
+          </p>
           <Bullets title="What you will do" items={role.resp} />
           <Bullets title="Must-haves" items={role.must} />
           <Bullets title="Good to have" items={role.good} />
@@ -104,7 +121,9 @@ function RolePage() {
           <div className="mt-10">
             <h2 className="font-display text-2xl tracking-tight text-fg">Who should apply</h2>
             <p className={`${PROSE} mt-4`}>
-              {role.track === "intern" ? (
+              {role.who ? (
+                role.who
+              ) : role.track === "intern" ? (
                 WHO_INTERN
               ) : (
                 <>
@@ -131,6 +150,10 @@ function RolePage() {
               {role.track === "intern" ? (
                 <li>
                   <strong className="text-fg">Experience:</strong> Students and recent graduates
+                </li>
+              ) : role.experience ? (
+                <li>
+                  <strong className="text-fg">Experience:</strong> {role.experience}
                 </li>
               ) : null}
               <li>
@@ -162,7 +185,7 @@ function RolePage() {
                   {ROSTER_EMAIL}
                 </a>{" "}
                 with the subject line <strong className="text-fg">"{role.job}"</strong>, and add 3–5 lines on why this
-                role plus a link to your work (portfolio, GitHub, writing samples or LinkedIn).
+                role plus a link to your work ({role.workHint ?? "portfolio, GitHub, writing samples or LinkedIn"}).
               </li>
               <li>
                 Shortlisted candidates get a short role task, then a chat with the unit lead.{" "}
@@ -172,6 +195,20 @@ function RolePage() {
               </li>
             </ol>
           </div>
+
+          {role.faqs?.length ? (
+            <div className="mt-10">
+              <h2 className="font-display text-2xl tracking-tight text-fg">Frequently asked questions</h2>
+              <div className="mt-4 divide-y divide-border border-y border-border">
+                {role.faqs.map((f) => (
+                  <div key={f.q} className="py-4">
+                    <h3 className="font-display text-lg tracking-tight text-fg">{f.q}</h3>
+                    <p className={`${PROSE} mt-2`}>{f.a}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ) : null}
 
           <p className="mt-12 border-t border-border pt-8 text-sm">
             <Link

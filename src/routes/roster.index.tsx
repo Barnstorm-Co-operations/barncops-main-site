@@ -15,50 +15,62 @@ import { alternateLinks } from "@/lib/seo";
 
 const TITLE = "Careers at BarnCops: Political Consulting Jobs in India";
 const DESCRIPTION =
-  "Political consulting jobs and internships at BarnCops, Bhopal: research and data analysts, AI engineers, cluster managers, social media and creative roles.";
+  "Political consulting jobs and internships at BarnCops, Bhopal — live war-room work for research and data analysts, AI engineers, cluster managers, social media and creative roles, plus business development and Mandata AI deployment.";
 
 type RoleLink = { slug: string; label: string };
 
 const UNITS: { unit: string; does: string; roles: RoleLink[]; where: string }[] = [
   {
     unit: "Political Intelligence Unit",
-    does: "Constituency profiles, opposition research, issue maps, daily briefs",
+    does: "Know the seat before the campaign does: profiles, opposition research, daily briefs",
     roles: [{ slug: "political-research-analyst", label: "Political Research Analyst" }],
     where: "Bhopal office + field travel",
   },
   {
     unit: "Data Analysis Unit",
-    does: "Booth-wise results, electoral rolls, swing models, dashboards",
+    does: "Turn booth results and rolls into swing models the war room can use",
     roles: [{ slug: "political-data-analyst", label: "Political Data Analyst" }],
     where: "Bhopal office or work from home",
   },
   {
     unit: "AI Backend Engineering",
-    does: "Python APIs, data pipelines and LLM features for mandata.ai and the Election Atlas",
+    does: "Build the Python APIs and AI behind Mandata AI and the Election Atlas",
     roles: [{ slug: "ai-backend-engineer", label: "AI Backend Engineer (Python)" }],
     where: "Work from home (India) or Bhopal office",
   },
   {
     unit: "Cluster Managers (Field)",
-    does: "Run the ground campaign across a cluster of assembly segments. Ongoing hiring for specific geographies",
+    does: "Own the ground game across a cluster of seats. Still hiring for specific places",
     roles: [{ slug: "cluster-manager-election-field", label: "Cluster Manager, Election Field Operations" }],
     where: "Field-based in campaign geographies",
   },
   {
     unit: "Narrative Team (Social Media)",
-    does: "Runs candidate pages and the rapid-response desk on a 72-hour clock",
+    does: "Candidate pages and rapid response, on a 72-hour clock",
     roles: [{ slug: "political-social-media-manager", label: "Political Social Media Manager" }],
     where: "Bhopal office",
   },
   {
     unit: "Creative Team",
-    does: "Everything voters see: design, video, words",
+    does: "The posters, the videos, the lines voters actually see",
     roles: [
       { slug: "political-graphic-designer", label: "Graphic Designer" },
       { slug: "political-video-editor", label: "Video Editor" },
       { slug: "political-content-writer", label: "Content Writer (Hindi and English)" },
     ],
     where: "Bhopal office or work from home",
+  },
+  {
+    unit: "Business Development",
+    does: "Open doors for political consulting, election campaign management, political social media management and Mandata AI",
+    roles: [{ slug: "business-development-associate", label: "Business Development Associate" }],
+    where: "Bhopal office + client travel",
+  },
+  {
+    unit: "Mandata AI",
+    does: "Get Mandata AI onto an MLA's desk and keep it in daily use",
+    roles: [{ slug: "mandata-deployment-specialist", label: "Mandata Deployment Specialist" }],
+    where: "Bhopal office + constituency travel",
   },
 ];
 
@@ -80,14 +92,15 @@ const INTERNSHIPS: { slug: string; label: string; unit: string; where: string }[
 const WHY: { lead: string; body: ReactNode }[] = [
   {
     lead: "Real campaigns, real stakes.",
-    body: "You will work on live assembly and Lok Sabha campaigns, not case studies. Your work reaches a candidate's desk the same week.",
+    body: "No classroom case. You walk into live assembly and Lok Sabha election campaigns, and the brief you finish today can be on a candidate's desk this week.",
   },
   {
     lead: "Election data at depth.",
     body: (
       <>
-        Our <a href="https://atlas.barncops.in/">Barnstorm Election Atlas</a> holds every Lok Sabha and Vidhan Sabha
-        result since 1952, and our teams have processed more than 90 million elector records.
+        You will work with the <a href="https://atlas.barncops.in/">Barnstorm Election Atlas</a>: every Lok Sabha and
+        Vidhan Sabha result since 1952, and more than 90 million elector records our teams have already processed.
+        That is the floor under your feet, not a slide in a pitch.
       </>
     ),
   },
@@ -95,55 +108,59 @@ const WHY: { lead: string; body: ReactNode }[] = [
     lead: "AI that ships.",
     body: (
       <>
-        We build <Link to="/mandata">mandata.ai</Link>, a constituency operating platform, and Ask Sarathi, an AI
-        election analyst on the Atlas. Engineers and analysts see their work used every day.
+        Campaigns actually open what we build. <Link to="/mandata">Mandata AI</Link> is the constituency operating
+        platform; Ask Sarathi is the AI election analyst on the Atlas. If you build it or deploy it, you will see it
+        used on a live desk — not only in a demo.
       </>
     ),
   },
   {
     lead: "Bhopal base, field reach, remote where it works.",
-    body: "Our office is in Bhopal. Field teams work across the states where our campaigns run, and some roles can be done fully from home.",
+    body: "The office is in Bhopal. The work is not only there. Field teams move with the campaign states, and some roles can be done fully from home. The role page will tell you which, before you apply.",
   },
   {
     lead: "Small teams, direct access.",
-    body: "Every unit works directly with the founder and the war-room leads.",
+    body: "No long chain of notes. Here, careers in political consulting mean you are in the room with the founder and the war-room leads — not in a back office waiting for instructions.",
   },
 ];
 
 const PROCESS: { lead: string; body: string }[] = [
-  { lead: "Apply:", body: "use the form or email (below). It takes about 8 minutes." },
+  { lead: "Apply.", body: "Form or email, about 8 minutes. No long portal." },
   {
-    lead: "Screening call (about 20 minutes):",
-    body: "a short conversation on your experience, availability and languages.",
+    lead: "Screening call (about 20 minutes).",
+    body: "We talk about your work, when you can start, and the languages you can actually work in.",
   },
   {
-    lead: "Role task:",
-    body: "a short, practical task for your unit. For example, a one-page seat brief, a data clean-up, a small API, or three social posts.",
+    lead: "Role task.",
+    body: "A short, real piece of the job: a one-page seat brief, a data clean-up, a small API, three social posts, a client outreach note, or a Mandata AI rollout plan. Not a three-day case study.",
   },
-  { lead: "Chat with the unit lead and a director.", body: "" },
-  { lead: "Offer.", body: "" },
+  {
+    lead: "Chat with the unit lead and a director.",
+    body: "If the task holds, you meet the people you would work with.",
+  },
+  { lead: "Offer.", body: "If it is a yes, we say so." },
 ];
 
 const FAQS: { q: string; a: string }[] = [
   {
     q: "Does BarnCops hire freshers or interns?",
-    a: "We hire interns and experienced professionals. Most of our junior analysts join through the internship track in the Political Intelligence Unit and the Data Analysis Unit. Freshers may apply for any role, but we usually hire them through the internship track first.",
+    a: "Yes — both. We hire interns and experienced professionals. Most of our junior analysts come through the internship track in the Political Intelligence Unit and the Data Analysis Unit. Freshers may apply for any role, but that internship track is usually the door we open first.",
   },
   {
     q: "Where are BarnCops jobs located?",
-    a: "Our office is in Bhopal (Bansal One, near Habibganj Railway Station). The Political Intelligence Unit works from Bhopal with field travel. Cluster Managers are field-based in campaign states. AI Backend, Data Analyst and Creative roles can be done from the Bhopal office or fully from home in India, as stated on each role page.",
+    a: "Our office is in Bhopal (Bansal One, near Habibganj Railway Station). Political Intelligence works from there, with field travel. Cluster Managers are out in the campaign states. AI Backend, Data Analyst and Creative roles can be the Bhopal office or fully from home in India — the role page says which. Business Development Associate and Mandata Deployment Specialist are Bhopal office plus travel, as stated on each role page.",
   },
   {
     q: "Do I need to support a political party to work here?",
-    a: "No party membership is required. We expect professional conduct and strict confidentiality about every client.",
+    a: "No. You do not need a party card. You do need professional conduct, and you keep every client's work confidential.",
   },
   {
     q: "Which languages do I need?",
-    a: "Hindi and English for most roles. Field and content roles may need the language of the campaign state.",
+    a: "Hindi and English will get you through most roles. Field and content roles may need the language of the campaign state — bring it if you have it.",
   },
   {
     q: "How long does the hiring process take?",
-    a: "The process has five steps: apply, screening call, role task, a chat with the unit lead, offer.",
+    a: "Five steps: apply, screening call, role task, a chat with the unit lead, offer. We move as fast as the work allows.",
   },
   {
     q: "How do I apply for a political consulting job at BarnCops?",
@@ -226,23 +243,24 @@ function Roster() {
         <div className={SECTION}>
           <div className={`${PROSE} space-y-5`}>
             <p>
-              Our hiring address is <strong className="text-fg">{ROSTER_EMAIL}</strong>, not careers@, and that is
-              deliberate. Politics is about leadership, and so is every role here: the analyst who owns a seat profile,
-              the engineer who owns a pipeline, the cluster manager who owns forty booths. At BarnCops you don't join a
-              department. You lead a piece of a campaign.
+              Write to <strong className="text-fg">{ROSTER_EMAIL}</strong>. Not careers@ — that is deliberate. We are
+              looking for the person who will own a seat file, a data pipeline, a cluster of booths, a candidate's page.
+              If you want a long induction and a quiet corner, this is the wrong room.
             </p>
             <p>
-              BarnCops (Barnstorm Co-operations) is a political consulting firm headquartered in Bhopal, with studios in
-              New Delhi and Hyderabad. Since 2019 we have run election strategy, booth-level intelligence, digital
+              BarnCops (Barnstorm Co-operations) runs political consulting out of Bhopal, with studios in New Delhi and
+              Hyderabad. Since 2019 the work has been live: election strategy, booth-level intelligence, digital
               campaigns and war rooms across 10+ states, 35+ parliamentary constituencies and 200+ assembly segments.
-              Our founder and director, <Link to="/shubh-tiwari">Shubh Tiwari</Link>, has 13+ years in elections and
-              political communication.
+              You will work with our founder and director, <Link to="/shubh-tiwari">Shubh Tiwari</Link> — 13+ years in
+              elections and political communication, and still in the room.
             </p>
             <p>
               We are hiring political research analysts, political data analysts, AI backend engineers, field cluster
               managers, a political social media manager and creative staff (graphic designers, video editors and
-              content writers), plus interns for research and data.
+              content writers), plus a business development associate, a Mandata Deployment Specialist, and interns
+              for research and data.
             </p>
+            <p>If one of those is you, start below. The form takes about eight minutes.</p>
           </div>
           <nav className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm" aria-label="On this page">
             <a href="#roles" className={ROLE_LINK}>See open roles ↓</a>
@@ -301,8 +319,8 @@ function Roster() {
             </table>
           </div>
           <p className={`${PROSE} mt-6`}>
-            <strong className="text-fg">Cluster Managers:</strong> we have already hired for several clusters. The role
-            stays open because we still need the right people in specific places.
+            <strong className="text-fg">Cluster Managers:</strong> we have already filled several clusters. The role
+            stays open for the geographies we still need to cover. If you know that ground, write in.
           </p>
         </div>
       </section>
@@ -311,8 +329,9 @@ function Roster() {
         <div className={SECTION}>
           <h2 className="type-section text-fg">Internship track</h2>
           <p className={`${PROSE} mt-6`}>
-            Most of our analysts start here. We hire <strong className="text-fg">interns and experienced professionals</strong>.
-            Freshers may apply for any role, but we usually hire through our internship track first.
+            A lot of our analysts began here. We hire <strong className="text-fg">interns and experienced professionals</strong>.
+            Freshers may apply for any role — we usually take you in through the internship first, and that is a real
+            way in, not a waiting room.
           </p>
           <div className="mt-8 overflow-x-auto">
             <table className="w-full min-w-[480px] border-collapse">
@@ -345,11 +364,11 @@ function Roster() {
         <div className={SECTION}>
           <h2 className="type-section text-fg">Talent pool – always accepting briefs</h2>
           <div className={`${PROSE} mt-6 space-y-4`}>
-            <p>Not every role is open every month. For these, we keep a talent pool and read every brief:</p>
+            <p>Some roles open only when the race needs them. Until then, we still read every brief:</p>
             <ul className="list-disc space-y-2 pl-5">
               <li>
                 <strong className="text-fg">Narrative Building Unit: Political Strategist.</strong> The line a campaign
-                wins on: the theory of the race, the contrast and the message.
+                wins on: the theory of the race, the contrast, the message a booth worker can repeat.
               </li>
             </ul>
             <p>
@@ -375,7 +394,7 @@ function Roster() {
             ))}
           </ol>
           <p className={`${PROSE} mt-6`}>
-            All applications are confidential. We do not share your details outside BarnCops.
+            Your application stays inside BarnCops. We do not share your details.
           </p>
         </div>
       </section>
@@ -384,14 +403,15 @@ function Roster() {
         <div className={SECTION}>
           <h2 className="type-section text-fg">Apply: write to lead@</h2>
           <div className={`${PROSE} mt-6 space-y-5`}>
-            <p>The address says what we look for. Whatever the role, we want people who will lead in it.</p>
+            <p>Skip the generic cover letter. Name the role. Show the work.</p>
             <ol className="list-decimal space-y-3 pl-5">
               <li>
                 <strong className="text-fg">Application form (recommended):</strong>{" "}
                 <a href={ROSTER_FORM} target="_blank" rel="noreferrer noopener" data-roster-apply="">
                   Apply to BarnCops →
                 </a>
-                . Pick your role, add your CV link, answer three short questions about the unit. About 8 minutes.
+                . Pick your role, add your CV link, answer three short questions about the unit. About 8 minutes, and
+                we do read them.
               </li>
               <li>
                 <strong className="text-fg">Email:</strong> send your CV to{" "}
