@@ -10,7 +10,13 @@ export const ROSTER_EMAIL = "lead@barncops.in";
 export const ROSTER_DATE_POSTED = "2026-11-20";
 export const ROSTER_VALID_THROUGH = "2027-01-31T23:59:59+05:30";
 
-export type RosterLocation = "remote_or_bhopal" | "bhopal_field" | "bhopal" | "field";
+export type RosterLocation =
+  | "remote_or_bhopal"
+  | "bhopal_field"
+  | "bhopal"
+  | "field"
+  | "bhopal_client_travel"
+  | "bhopal_constituency_travel";
 
 export type RosterRole = {
   slug: string;
@@ -25,6 +31,16 @@ export type RosterRole = {
   loc: RosterLocation;
   employmentType: "FULL_TIME" | "INTERN";
   track: "exp" | "intern";
+  /** Label after the colon in the H1; defaults to the unit. */
+  heading?: string;
+  /** H2 shown above the intro. */
+  introHeading?: string;
+  who?: string;
+  experience?: string;
+  /** Examples for "a link to your work" in the email step. */
+  workHint?: string;
+  faqs?: { q: string; a: string }[];
+  datePosted?: string;
 };
 
 export const REMOTE_LINE = "This role can be done 100% remotely from anywhere in India.";
@@ -43,6 +59,10 @@ export function locationText(role: RosterRole) {
       return "Bhopal office";
     case "field":
       return "Field-based in campaign geographies; reports to the Bhopal office";
+    case "bhopal_client_travel":
+      return "Bhopal office, with regular client travel";
+    case "bhopal_constituency_travel":
+      return "Bhopal office, with regular travel to constituency offices";
   }
 }
 
@@ -73,7 +93,7 @@ function list(items: string[]) {
 }
 
 export function jobPostingJsonLd(role: RosterRole) {
-  const who = role.track === "intern" ? WHO_INTERN : WHO_EXPERIENCED;
+  const who = role.who ?? (role.track === "intern" ? WHO_INTERN : WHO_EXPERIENCED);
   const remote = role.loc === "remote_or_bhopal";
   const description =
     `<p>${esc(role.intro)}</p>` +
@@ -90,7 +110,7 @@ export function jobPostingJsonLd(role: RosterRole) {
     title: role.job,
     description,
     identifier: { "@type": "PropertyValue", name: "BarnCops", value: "ROSTER-" + role.slug.toUpperCase() },
-    datePosted: ROSTER_DATE_POSTED,
+    datePosted: role.datePosted ?? ROSTER_DATE_POSTED,
     validThrough: ROSTER_VALID_THROUGH,
     employmentType: role.employmentType,
     hiringOrganization: {

@@ -206,6 +206,13 @@ function Mandata() {
               >
                 We're hiring engineers
               </Link>
+              <Link
+                to="/roster/$role"
+                params={{ role: "mandata-deployment-specialist" }}
+                className="mt-3 block text-sm text-fg underline-offset-4 hover:underline"
+              >
+                We're hiring a Mandata Deployment Specialist
+              </Link>
             </article>
             <article className="border-t border-border pt-6">
               <h3 className="font-display text-2xl tracking-tight text-fg">{t("deployAdvTitle")}</h3>
