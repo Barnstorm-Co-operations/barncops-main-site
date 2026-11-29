@@ -7,6 +7,7 @@ import {
   BHOPAL_POSTAL_ADDRESS,
   ROSTER_EMAIL,
   ROSTER_FORM,
+  ROSTER_LINKEDIN,
   ROSTER_URL,
   SITE,
   mailtoFor,
@@ -236,6 +237,11 @@ function Roster() {
               Apply to BarnCops
             </a>
           </Button>
+          <Button asChild variant="secondary">
+            <a href={ROSTER_LINKEDIN} target="_blank" rel="noreferrer noopener" data-roster-linkedin="">
+              Follow BarnCops on LinkedIn
+            </a>
+          </Button>
         </div>
       </PageHero>
 
@@ -422,6 +428,13 @@ function Roster() {
                 you, and a link to your work.
               </li>
             </ol>
+            <p>
+              After you apply, follow{" "}
+              <a href={ROSTER_LINKEDIN} target="_blank" rel="noreferrer noopener" data-roster-linkedin="">
+                BarnCops on LinkedIn
+              </a>
+              .
+            </p>
             <p>
               <strong className="text-fg">Visit us:</strong> Barnstorm Co-operations, {BHOPAL_ADDRESS_TEXT}.
             </p>

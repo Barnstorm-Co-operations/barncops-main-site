@@ -6,10 +6,11 @@ import {
   BHOPAL_ADDRESS_TEXT,
   REMOTE_LINE,
   ROSTER_EMAIL,
-  ROSTER_FORM,
+  ROSTER_LINKEDIN,
   ROSTER_URL,
   WHO_INTERN,
   employmentText,
+  formFor,
   jobPostingJsonLd,
   locationText,
   mailtoFor,
@@ -94,7 +95,7 @@ function RolePage() {
       >
         <div className="mt-8 flex flex-wrap gap-3">
           <Button asChild>
-            <a href={ROSTER_FORM} target="_blank" rel="noreferrer noopener" data-roster-apply={role.slug}>
+            <a href={formFor(role)} target="_blank" rel="noreferrer noopener" data-roster-apply={role.slug}>
               Apply for {role.job}
             </a>
           </Button>
@@ -174,7 +175,7 @@ function RolePage() {
             <ol className={`${PROSE} mt-4 list-decimal space-y-3 pl-5`}>
               <li>
                 <strong className="text-fg">Apply through the form (recommended):</strong>{" "}
-                <a href={ROSTER_FORM} target="_blank" rel="noreferrer noopener" data-roster-apply={role.slug}>
+                <a href={formFor(role)} target="_blank" rel="noreferrer noopener" data-roster-apply={role.slug}>
                   Apply for {role.job}
                 </a>
                 . It takes about 8 minutes.
@@ -194,6 +195,13 @@ function RolePage() {
                 </Link>
               </li>
             </ol>
+            <p className={`${PROSE} mt-4`}>
+              After you apply, follow{" "}
+              <a href={ROSTER_LINKEDIN} target="_blank" rel="noreferrer noopener" data-roster-linkedin={role.slug}>
+                BarnCops on LinkedIn
+              </a>
+              .
+            </p>
           </div>
 
           {role.faqs?.length ? (

@@ -7,6 +7,11 @@ export const SITE = "https://www.barncops.in";
 export const ROSTER_URL = SITE + "/roster";
 export const ROSTER_FORM = "https://forms.gle/B3iXR4d1XPxmNoV3A";
 export const ROSTER_EMAIL = "lead@barncops.in";
+export const ROSTER_LINKEDIN = "https://www.linkedin.com/company/barncops";
+const ROSTER_FORM_VIEW =
+  "https://docs.google.com/forms/d/e/1FAIpQLSfNEF77mZCg46xHLnOtDGo2eZ6-0pMDimD5Ez8jI2LZ1_dz_w/viewform";
+/** "Which role are you applying for?" in the application form. */
+const ROSTER_FORM_ROLE_ENTRY = "entry.1715136346";
 export const ROSTER_DATE_POSTED = "2026-11-20";
 export const ROSTER_VALID_THROUGH = "2027-01-31T23:59:59+05:30";
 
@@ -41,6 +46,8 @@ export type RosterRole = {
   workHint?: string;
   faqs?: { q: string; a: string }[];
   datePosted?: string;
+  /** Exact option text in the form's role dropdown; pre-selects it. */
+  formOption?: string;
 };
 
 export const REMOTE_LINE = "This role can be done 100% remotely from anywhere in India.";
@@ -74,6 +81,11 @@ export const WHO_EXPERIENCED =
   "We hire experienced professionals for this role. Freshers may apply, but we usually hire through our internship track.";
 export const WHO_INTERN =
   "This is an internship: students and recent graduates. Most of our analysts started on this track. Already have work experience? Apply for the full-time role instead.";
+
+export function formFor(role: RosterRole) {
+  if (!role.formOption) return ROSTER_FORM;
+  return `${ROSTER_FORM_VIEW}?usp=pp_url&${ROSTER_FORM_ROLE_ENTRY}=${encodeURIComponent(role.formOption)}`;
+}
 
 export function mailtoFor(subject: string) {
   return `mailto:${ROSTER_EMAIL}?subject=${encodeURIComponent(subject)}`;
