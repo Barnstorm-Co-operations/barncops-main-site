@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.barncops.in/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.barncops.in/advisory</loc>
@@ -26,11 +26,15 @@
   </url>
   <url>
     <loc>https://www.barncops.in/about</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.barncops.in/shubh-tiwari</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.barncops.in/media</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.barncops.in/work</loc>
@@ -118,7 +122,7 @@
   </url>
   <url>
     <loc>https://www.barncops.in/contact</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.barncops.in/privacy</loc>

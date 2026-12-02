@@ -19,6 +19,7 @@ import { Route as ElectionCampaignManagementRouteImport } from './routes/electio
 import { Route as GovernanceRouteImport } from './routes/governance'
 import { Route as InsightsRouteImport } from './routes/insights'
 import { Route as MandataRouteImport } from './routes/mandata'
+import { Route as MediaRouteImport } from './routes/media'
 import { Route as PlatformRouteImport } from './routes/platform'
 import { Route as PoliticalConsultingRouteImport } from './routes/political-consulting'
 import { Route as PoliticalSocialMediaManagementRouteImport } from './routes/political-social-media-management'
@@ -98,6 +99,11 @@ const InsightsRoute = InsightsRouteImport.update({
 const MandataRoute = MandataRouteImport.update({
   id: '/mandata',
   path: '/mandata',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MediaRoute = MediaRouteImport.update({
+  id: '/media',
+  path: '/media',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PlatformRoute = PlatformRouteImport.update({
@@ -258,6 +264,7 @@ export interface FileRoutesByFullPath {
   '/governance': typeof GovernanceRoute
   '/insights': typeof InsightsRouteWithChildren
   '/mandata': typeof MandataRoute
+  '/media': typeof MediaRoute
   '/platform': typeof PlatformRoute
   '/political-consulting': typeof PoliticalConsultingRoute
   '/political-social-media-management': typeof PoliticalSocialMediaManagementRoute
@@ -297,6 +304,7 @@ export interface FileRoutesByTo {
   '/election-campaign-management': typeof ElectionCampaignManagementRoute
   '/governance': typeof GovernanceRoute
   '/mandata': typeof MandataRoute
+  '/media': typeof MediaRoute
   '/platform': typeof PlatformRoute
   '/political-consulting': typeof PoliticalConsultingRoute
   '/political-social-media-management': typeof PoliticalSocialMediaManagementRoute
@@ -338,6 +346,7 @@ export interface FileRoutesById {
   '/governance': typeof GovernanceRoute
   '/insights': typeof InsightsRouteWithChildren
   '/mandata': typeof MandataRoute
+  '/media': typeof MediaRoute
   '/platform': typeof PlatformRoute
   '/political-consulting': typeof PoliticalConsultingRoute
   '/political-social-media-management': typeof PoliticalSocialMediaManagementRoute
@@ -381,6 +390,7 @@ export interface FileRouteTypes {
     | '/governance'
     | '/insights'
     | '/mandata'
+    | '/media'
     | '/platform'
     | '/political-consulting'
     | '/political-social-media-management'
@@ -420,6 +430,7 @@ export interface FileRouteTypes {
     | '/election-campaign-management'
     | '/governance'
     | '/mandata'
+    | '/media'
     | '/platform'
     | '/political-consulting'
     | '/political-social-media-management'
@@ -460,6 +471,7 @@ export interface FileRouteTypes {
     | '/governance'
     | '/insights'
     | '/mandata'
+    | '/media'
     | '/platform'
     | '/political-consulting'
     | '/political-social-media-management'
@@ -502,6 +514,7 @@ export interface RootRouteChildren {
   GovernanceRoute: typeof GovernanceRoute
   InsightsRoute: typeof InsightsRouteWithChildren
   MandataRoute: typeof MandataRoute
+  MediaRoute: typeof MediaRoute
   PlatformRoute: typeof PlatformRoute
   PoliticalConsultingRoute: typeof PoliticalConsultingRoute
   PoliticalSocialMediaManagementRoute: typeof PoliticalSocialMediaManagementRoute
@@ -596,6 +609,13 @@ declare module '@tanstack/react-router' {
       path: '/mandata'
       fullPath: '/mandata'
       preLoaderRoute: typeof MandataRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/media': {
+      id: '/media'
+      path: '/media'
+      fullPath: '/media'
+      preLoaderRoute: typeof MediaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/platform': {
@@ -857,6 +877,7 @@ const rootRouteChildren: RootRouteChildren = {
   GovernanceRoute: GovernanceRoute,
   InsightsRoute: InsightsRouteWithChildren,
   MandataRoute: MandataRoute,
+  MediaRoute: MediaRoute,
   PlatformRoute: PlatformRoute,
   PoliticalConsultingRoute: PoliticalConsultingRoute,
   PoliticalSocialMediaManagementRoute: PoliticalSocialMediaManagementRoute,

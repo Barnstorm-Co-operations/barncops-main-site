@@ -73,6 +73,12 @@ export function SiteFooter() {
             >
               {t("rosterCareers")}
             </Link>
+            <Link
+              to="/media"
+              className="mt-2 block text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
+            >
+              Media
+            </Link>
           </div>
           <div>
             <p className="eyebrow">{t("legal")}</p>
@@ -92,6 +98,14 @@ export function SiteFooter() {
                 >
                   {t("terms")}
                 </Link>
+              </li>
+              <li>
+                <a
+                  href="/llms.txt"
+                  className="text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
+                >
+                  llms.txt
+                </a>
               </li>
             </ul>
             <p className="mt-4 text-sm leading-relaxed text-muted">{t("footerLegal")}</p>

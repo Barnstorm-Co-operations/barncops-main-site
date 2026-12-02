@@ -19,7 +19,7 @@ export const Route = createFileRoute("/contact")({
   }),
   head: () => ({
     ...pageHead(
-      "Confidential Intake | Barnstorm",
+      "Contact Barnstorm Co-operations | BarnCops",
       "Request a confidential brief for election campaign consulting or a Mandata.ai constituency platform consultation. Principals only.",
       "/contact",
     ),

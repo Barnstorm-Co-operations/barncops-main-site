@@ -18,24 +18,48 @@ const PROFILES = [
   { label: "Facebook", href: "https://www.facebook.com/shubhspeaks" },
 ];
 
+const OG_IMAGE = SITE + "/images/shubh-tiwari-og.jpg";
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
   "@id": PAGE_URL + "#page",
   url: PAGE_URL,
   name: TITLE,
+  isPartOf: { "@id": SITE + "/#org" },
   mainEntity: {
     "@type": "Person",
     "@id": PAGE_URL + "#person",
     name: "Shubh Tiwari",
+    givenName: "Shubh",
+    familyName: "Tiwari",
     alternateName: ["Shubh Speaks", "shubhspeaks"],
-    jobTitle: "Founder & Director, Barnstorm Co-operations",
+    jobTitle: [
+      "Election Strategist & Data Analyst",
+      "Founder & Director, Barnstorm Co-operations",
+    ],
     description:
-      "Election strategist and data analyst from Bhopal, India. Founder & Director of " +
-      "Barnstorm Co-operations and builder of Mandata.ai and Ask Sarathi.",
+      "Shubh Tiwari is an election strategist and data analyst, and the Founder & Director of Barnstorm Co-operations, a political consulting firm based in Bhopal, Madhya Pradesh. Known online as Shubh Speaks, he has worked in elections and political communication for 13+ years. He is building Mandata AI and Ask Sarathi.",
     url: PAGE_URL,
-    image: PHOTO_URL,
-    homeLocation: { "@type": "Place", name: "Bhopal, Madhya Pradesh, India" },
+    image: {
+      "@type": "ImageObject",
+      url: PHOTO_URL,
+      width: 960,
+      height: 960,
+      caption: "Shubh Tiwari, Founder & Director, Barnstorm Co-operations",
+    },
+    workLocation: {
+      "@type": "Place",
+      name: "Bhopal, Madhya Pradesh, India",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Unit 5, 6, 7 & 8, 5th Floor, Bansal One, CW-2, Habibganj Railway Station, Zone-II",
+        addressLocality: "Bhopal",
+        addressRegion: "Madhya Pradesh",
+        postalCode: "462016",
+        addressCountry: "IN",
+      },
+    },
     knowsAbout: [
       "Election strategy",
       "Election data analysis",
@@ -55,10 +79,50 @@ const jsonLd = {
         "https://www.linkedin.com/company/barncops",
         "https://x.com/BarnCops",
         "https://www.instagram.com/barncops",
+        "https://zenodo.org/records/24338661",
+        "https://atlas.barncops.in/",
+        "https://www.wikidata.org/wiki/Q142354673",
       ],
     },
-    sameAs: PROFILES.map((p) => p.href),
+    sameAs: [
+      "https://www.linkedin.com/in/shubhspeaks",
+      "https://x.com/shubhspeaks",
+      "https://www.instagram.com/shubhspeaks",
+      "https://www.threads.net/@shubhspeaks",
+      "https://www.youtube.com/@shubhspeaks",
+      "https://www.facebook.com/shubhspeaks",
+      "https://www.wikidata.org/wiki/Q142354713",
+      "https://orcid.org/0009-0001-5226-7925",
+    ],
+    subjectOf: {
+      "@type": "NewsArticle",
+      headline:
+        "कंसल्टेंट कंपनियां सुधार रही नेताओं की इमेज: सर्वे कर बता रहीं किसे कब क्या बोलना है; शिवराज-कमलनाथ भी भांप रहे जनता का मूड",
+      datePublished: "2023-08-24",
+      author: { "@type": "Person", name: "योगेश पाण्डे" },
+      publisher: { "@type": "Organization", name: "Dainik Bhaskar" },
+      url: "https://www.bhaskar.com/local/mp/news/election-companies-are-deciding-the-statements-speeches-and-activities-of-the-leaders-131731298.html",
+    },
   },
+  about: { "@id": PAGE_URL + "#person" },
+};
+
+const paperJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://doi.org/10.5281/zenodo.24338661",
+  name: "Tipping-point swings for the 2027 Indian state assembly elections: a baseline from historical results",
+  datePublished: "2026-11-18",
+  identifier: "https://doi.org/10.5281/zenodo.24338661",
+  url: "https://zenodo.org/records/24338661",
+  sameAs: "https://www.wikidata.org/wiki/Q142354697",
+  license: "https://creativecommons.org/licenses/by/4.0/",
+  author: {
+    "@type": "Person",
+    "@id": PAGE_URL + "#person",
+    name: "Shubh Tiwari",
+  },
+  publisher: { "@type": "Organization", name: "Zenodo" },
 };
 
 export const Route = createFileRoute("/shubh-tiwari")({
@@ -73,11 +137,15 @@ export const Route = createFileRoute("/shubh-tiwari")({
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:url", content: PAGE_URL },
-      { property: "og:image", content: PHOTO_URL },
+      { property: "og:image", content: OG_IMAGE },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "Shubh Tiwari, Election Strategist & Data Analyst" },
       { property: "profile:first_name", content: "Shubh" },
       { property: "profile:last_name", content: "Tiwari" },
       { property: "profile:username", content: "shubhspeaks" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: OG_IMAGE },
       { name: "twitter:site", content: "@BarnCops" },
       { name: "twitter:creator", content: "@shubhspeaks" },
     ],
@@ -86,7 +154,11 @@ export const Route = createFileRoute("/shubh-tiwari")({
       ...alternateLinks(PAGE_URL),
       ...PROFILES.map((p) => ({ rel: "me", href: p.href })),
     ],
-    scripts: [jsonLdScript(jsonLd), jsonLdScript(breadcrumbJsonLd([["Shubh Tiwari", "/shubh-tiwari"]]))],
+    scripts: [
+      jsonLdScript(jsonLd),
+      jsonLdScript(paperJsonLd),
+      jsonLdScript(breadcrumbJsonLd([["Shubh Tiwari", "/shubh-tiwari"]])),
+    ],
   }),
   component: ShubhTiwariPage,
 });
@@ -125,14 +197,14 @@ function ShubhTiwariPage() {
             and political communication for 13+ years.
           </p>
           <p>
-            Before founding Barnstorm, Shubh was an Associate in the Political Intelligence Unit at
+            Before starting Barnstorm, Shubh was an Associate in the Political Intelligence Unit at
             I-PAC, and served as National Strategic Consultant for the Indian Youth Congress in the 2019
-            Lok Sabha election, where he designed and ran the Haath Uthao campaign across 200+
+            Lok Sabha election, where he designed and ran the Haath Uthao campaign across 100+
             constituencies. He was also lead consultant for a 2019 Haryana Assembly campaign.
           </p>
           <p>
-            He founded Barnstorm in 2019, after the general election; it was incorporated as Barnstorm
-            Coops Private Limited in 2021. Its campaign, field and constituency work now spans 10+ states, 35+ parliamentary constituencies and 200+ assembly segments,
+            He started Barnstorm in 2019 as individual projects, after the general election; the company
+            was registered as Barnstorm Coops Private Limited in 2021. Its campaign, field and constituency work now spans 10+ states, 35+ parliamentary constituencies and 200+ assembly segments,
             covering narrative strategy, booth-level voter analysis, war-room management and digital
             campaigns.
           </p>
@@ -167,6 +239,11 @@ function ShubhTiwariPage() {
               >
                 Ask Sarathi
               </a>
+            </li>
+            <li>
+              <Link to="/media" className="text-fg underline-offset-4 hover:underline">
+                Media &amp; Appearances
+              </Link>
             </li>
           </ul>
 
