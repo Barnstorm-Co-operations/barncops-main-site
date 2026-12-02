@@ -125,9 +125,9 @@ export const DICT = {
     founderName: "Shubh Tiwari",
     founderTitle: "Founder & Director",
     founderBio:
-      "Shubh Tiwari is a veteran political intelligence strategist and deep-tech innovator with 13+ years of high-stakes electoral engineering. Having commanded and led complex state and national campaigns across India—including landmark electoral operations in Andhra Pradesh, Karnataka, and major national policy forums—Shubh has built a reputation for sharp, data-driven political execution. As the National Strategic Consultant for the Indian Youth Congress during the 2019 Lok Sabha elections, he conceptualized and executed high-impact nationwide frameworks like the Haath Uthao campaign across 200+ constituencies. Following the 2019 general elections, Shubh founded Barnstorm Co-operations, scaling its elite footprint across 10+ states, 35+ parliamentary constituencies, and 200+ assembly segments. His strategic portfolio includes advising heavyweights across the political spectrum, from national parties like the BJP and Indian Youth Congress to top-tier officeholders, including Shri Shivraj Singh Chouhan, Union Minister, Agriculture & Farmers’ Welfare and Rural Development · former Chief Minister, Madhya Pradesh, Telangana Chief Minister Shri Revanth Reddy, and key regional leaders.",
+      "Shubh Tiwari is a veteran political intelligence strategist and deep-tech innovator with 13+ years of high-stakes electoral engineering. Having commanded and led complex state and national campaigns across India—including landmark electoral operations in Andhra Pradesh, Karnataka, and major national policy forums—Shubh has built a reputation for sharp, data-driven political execution. As the National Strategic Consultant for the Indian Youth Congress during the 2019 Lok Sabha elections, he conceptualized and executed high-impact nationwide frameworks like the Haath Uthao campaign across 100+ constituencies. Following the 2019 general elections, Shubh started Barnstorm as individual projects. The company was registered as Barnstorm Coops Private Limited in 2021, and its work spans 10+ states, 35+ parliamentary constituencies, and 200+ assembly segments. His strategic portfolio includes advising heavyweights across the political spectrum, from national parties like the BJP and Indian Youth Congress to top-tier officeholders, including Shri Shivraj Singh Chouhan, Union Minister, Agriculture & Farmers’ Welfare and Rural Development · former Chief Minister, Madhya Pradesh, Telangana Chief Minister Shri Revanth Reddy, and key regional leaders.",
     founderBioHome:
-      "Shubh Tiwari founded Barnstorm Co-operations after the 2019 Lok Sabha. 13+ years of high-stakes electoral operations — including the Indian Youth Congress Haath Uthao framework — now sits as a firm across 10+ states, 35+ parliamentary constituencies, and 200+ assembly segments, advising parties and officeholders including Shri Shivraj Singh Chouhan, Union Minister, Agriculture & Farmers’ Welfare and Rural Development · former Chief Minister, Madhya Pradesh, and Shri A. Revanth Reddy.",
+      "Shubh Tiwari started Barnstorm as individual projects after the 2019 Lok Sabha; the company was registered in 2021. 13+ years of high-stakes electoral operations — including the Indian Youth Congress Haath Uthao framework — now sits as a firm across 10+ states, 35+ parliamentary constituencies, and 200+ assembly segments, advising parties and officeholders including Shri Shivraj Singh Chouhan, Union Minister, Agriculture & Farmers’ Welfare and Rural Development · former Chief Minister, Madhya Pradesh, and Shri A. Revanth Reddy.",
     founderReadProfile: "Read leadership profile",
     visionKicker: "The ideation of Mandata.ai",
     visionTitle: "From Bharat Janadesh to a constituency operating system.",
@@ -245,9 +245,9 @@ export const DICT = {
 
     engageHeroTitle: "Send a brief. We will tell you if there is a fit.",
     engageHeroLede:
-      "Confidential intake for election campaign consulting and constituency platform consultation. Candidates, sitting MPs and MLAs, party caucuses, constituency offices. Treat the form as the first memo — not a brochure request.",
+      "Contact Barnstorm Co-operations about election campaign consulting and constituency platform consultation. Candidates, sitting MPs and MLAs, party caucuses, constituency offices. Treat the form as the first memo — not a brochure request.",
     next: "What happens next",
-    next1: "1. Confidential review. A director at Barnstorm Co-operations reads the brief.",
+    next1: "1. A director at Barnstorm Co-operations reads the brief.",
     next2: "2. Fit or no-fit is stated. We do not take every race.",
     next3: "3. If aligned: a principals-only discussion, then a one-page proposal.",
     next4: "4. Where appropriate, a strategic intake call — not a pitch deck.",
@@ -343,7 +343,7 @@ export const DICT = {
     aboutKicker: "The Agency",
     aboutTitle: "The Executive Architect & Vision",
     aboutLede:
-      "Barnstorm Co-operations, founded 2019. Data-driven election campaign management. Booth-level intelligence, then an operating system for the morning after counting day.",
+      "Barnstorm Co-operations started in 2019 as individual projects; the company was registered in 2021. Data-driven election campaign management. Booth-level intelligence, then an operating system for the morning after counting day.",
     principles: "Principles",
     principlesTitle: "What we will not pretend.",
     structure: "Structure",
@@ -362,7 +362,7 @@ export const DICT = {
     faqHomeTitle: "Political consulting, constituency intelligence, and how the work is bought",
     faqAdvTitle: "Election campaign consulting — the seat",
     faqPlatTitle: "Constituency operating system — the graph",
-    faqContactTitle: "Confidential intake",
+    faqContactTitle: "Contact",
     faqGovTitle: "Access and accountability",
     closeKicker: "Engage",
     closeHomeTitle: "Request a confidential brief. Discuss a mandate.",
@@ -447,9 +447,9 @@ export const DICT = {
     engDuration: "Duration",
     outcomesKicker: "Representative outcomes",
     outcomesTitle: "What an advisory mandate actually changes",
-    contactFormKicker: "Confidential intake",
+    contactFormKicker: "Contact",
     contactFormSupport:
-      "Submit a confidential intake. A director at Barnstorm Co-operations reads it. If there is no fit, we say so.",
+      "Send a brief. A director at Barnstorm Co-operations reads it. If there is no fit, we say so.",
     platformWhoLede:
       "Mandata.ai is built for sitting MPs, sitting MLAs, constituency offices, party operations, campaign command, and large public-facing political offices.",
     closeSecondaryMandate: "Discuss a mandate",
@@ -606,7 +606,7 @@ export const DICT = {
     founderName: "शुभ तिवारी",
     founderTitle: "संस्थापक और निदेशक",
     founderBio:
-      "शुभ तिवारी एक अनुभवी राजनीतिक इंटेलिजेंस रणनीतिकार और डीप-टेक नवप्रवर्तक हैं, जिनके पास 13+ वर्षों का उच्च-दांव चुनावी इंजीनियरिंग अनुभव है। आंध्र प्रदेश, कर्नाटक और राष्ट्रीय नीति मंचों सहित भारत भर के जटिल राज्य और राष्ट्रीय अभियानों का नेतृत्व करने के बाद उन्होंने डेटा-चालित निष्पादन की प्रतिष्ठा बनाई। 2019 लोकसभा चुनावों में इंडियन यूथ कांग्रेस के राष्ट्रीय रणनीतिक सलाहकार के रूप में उन्होंने हाथ उठाओ जैसे राष्ट्रव्यापी ढाँचे 200+ क्षेत्रों में चलाए। 2019 के आम चुनावों के बाद उन्होंने बार्नस्टॉर्म को-ऑपरेशन्स की स्थापना की, जिसका विस्तार 10+ राज्यों, 35+ लोकसभा क्षेत्रों और 200+ विधानसभा खंडों तक है। उनके पोर्टफोलियो में भाजपा और इंडियन यूथ कांग्रेस से लेकर श्री शिवराज सिंह चौहान, केंद्रीय मंत्री, कृषि एवं किसान कल्याण और ग्रामीण विकास · मध्य प्रदेश के पूर्व मुख्यमंत्री, तेलंगाना के मुख्यमंत्री श्री रेवंत रेड्डी, और प्रमुख क्षेत्रीय नेता शामिल हैं।",
+      "शुभ तिवारी एक अनुभवी राजनीतिक इंटेलिजेंस रणनीतिकार और डीप-टेक नवप्रवर्तक हैं, जिनके पास 13+ वर्षों का उच्च-दांव चुनावी इंजीनियरिंग अनुभव है। आंध्र प्रदेश, कर्नाटक और राष्ट्रीय नीति मंचों सहित भारत भर के जटिल राज्य और राष्ट्रीय अभियानों का नेतृत्व करने के बाद उन्होंने डेटा-चालित निष्पादन की प्रतिष्ठा बनाई। 2019 लोकसभा चुनावों में इंडियन यूथ कांग्रेस के राष्ट्रीय रणनीतिक सलाहकार के रूप में उन्होंने हाथ उठाओ जैसे राष्ट्रव्यापी ढाँचे 100+ क्षेत्रों में चलाए। 2019 के आम चुनावों के बाद उन्होंने बार्नस्टॉर्म को व्यक्तिगत परियोजनाओं के रूप में शुरू किया। कंपनी 2021 में Barnstorm Coops Private Limited के रूप में रजिस्टर हुई, और काम 10+ राज्यों, 35+ लोकसभा क्षेत्रों और 200+ विधानसभा खंडों तक है। उनके पोर्टफोलियो में भाजपा और इंडियन यूथ कांग्रेस से लेकर श्री शिवराज सिंह चौहान, केंद्रीय मंत्री, कृषि एवं किसान कल्याण और ग्रामीण विकास · मध्य प्रदेश के पूर्व मुख्यमंत्री, तेलंगाना के मुख्यमंत्री श्री रेवंत रेड्डी, और प्रमुख क्षेत्रीय नेता शामिल हैं।",
     visionKicker: "Mandata.ai की कल्पना",
     visionTitle: "भारत जनदेश से क्षेत्रीय ऑपरेटिंग सिस्टम तक।",
     visionBody:
@@ -723,9 +723,9 @@ export const DICT = {
 
     engageHeroTitle: "ब्रीफ भेजें। हम बताएँगे कि जगह है या नहीं।",
     engageHeroLede:
-      "चुनाव अभियान परामर्श और क्षेत्रीय प्लेटफ़ॉर्म परामर्श के लिए गोपनीय इनटेक। उम्मीदवार, बैठे सांसद-विधायक, पार्टी कॉकस, क्षेत्रीय कार्यालय। फ़ॉर्म पहला मेमो है — ब्रोशर अनुरोध नहीं।",
+      "चुनाव अभियान परामर्श और क्षेत्रीय प्लेटफ़ॉर्म परामर्श के लिए बार्नस्टॉर्म को-ऑपरेशन्स से संपर्क करें। उम्मीदवार, बैठे सांसद-विधायक, पार्टी कॉकस, क्षेत्रीय कार्यालय। फ़ॉर्म पहला मेमो है — ब्रोशर अनुरोध नहीं।",
     next: "आगे क्या होता है",
-    next1: "1. गोपनीय समीक्षा। बार्नस्टॉर्म को-ऑपरेशन्स का निदेशक ब्रीफ पढ़ता है।",
+    next1: "1. बार्नस्टॉर्म को-ऑपरेशन्स का निदेशक ब्रीफ पढ़ता है।",
     next2: "2. फ़िट या नहीं, कहा जाता है। हम हर दौड़ नहीं लेते।",
     next3: "3. यदि संरेखित हो: प्रिंसिपल-ओनली चर्चा, फिर एक-पृष्ठ प्रस्ताव।",
     next4: "4. जहाँ उचित हो, रणनीतिक इनटेक कॉल — पिच डेक नहीं।",
@@ -821,7 +821,7 @@ export const DICT = {
     aboutKicker: "एजेंसी",
     aboutTitle: "कार्यकारी वास्तुकार और दृष्टि।",
     aboutLede:
-      "बार्नस्टॉर्म को-ऑपरेशन्स, 2019 में स्थापित। डेटा-चालित चुनाव अभियान प्रबंधन। बूथ-स्तरीय इंटेलिजेंस, फिर गिनती के अगले दिन का ऑपरेटिंग सिस्टम।",
+      "बार्नस्टॉर्म को-ऑपरेशन्स 2019 में व्यक्तिगत परियोजनाओं के रूप में शुरू हुआ; कंपनी 2021 में रजिस्टर हुई। डेटा-चालित चुनाव अभियान प्रबंधन। बूथ-स्तरीय इंटेलिजेंस, फिर गिनती के अगले दिन का ऑपरेटिंग सिस्टम।",
     principles: "सिद्धांत",
     principlesTitle: "जो हम नहीं दिखाएँगे।",
     structure: "संरचना",
@@ -843,13 +843,13 @@ export const DICT = {
     impactFootnote:
       "आँकड़े 2019 से बार्नस्टॉर्म को-ऑपरेशन्स एंगेजमेंट्स के संचयी अभियान, फ़ील्ड और क्षेत्रीय ऑपरेटिंग पदचिह्न दर्शाते हैं।",
     founderBioHome:
-      "शुभ तिवारी ने 2019 लोकसभा के बाद बार्नस्टॉर्म को-ऑपरेशन्स की स्थापना की। 13+ वर्षों का उच्च-दांव चुनावी संचालन — भारतीय युवा कांग्रेस हाथ उठाओ सहित — 10+ राज्य, 35+ लोकसभा क्षेत्र, 200+ विधानसभा खंड।",
+      "शुभ तिवारी ने 2019 लोकसभा के बाद बार्नस्टॉर्म को व्यक्तिगत परियोजनाओं के रूप में शुरू किया; कंपनी 2021 में रजिस्टर हुई। 13+ वर्षों का उच्च-दांव चुनावी संचालन — भारतीय युवा कांग्रेस हाथ उठाओ सहित — 10+ राज्य, 35+ लोकसभा क्षेत्र, 200+ विधानसभा खंड।",
     founderReadProfile: "लीडरशिप प्रोफ़ाइल पढ़ें",
     faqKicker: "प्रिंसिपल जो प्रश्न वास्तव में पूछते हैं",
     faqHomeTitle: "राजनीतिक परामर्श, क्षेत्रीय इंटेलिजेंस, और कार्य कैसे खरीदा जाता है",
     faqAdvTitle: "चुनाव अभियान परामर्श — सीट",
     faqPlatTitle: "क्षेत्रीय ऑपरेटिंग सिस्टम — ग्राफ़",
-    faqContactTitle: "गोपनीय इनटेक",
+    faqContactTitle: "संपर्क",
     faqGovTitle: "पहुँच और जवाबदेही",
     closeKicker: "संपर्क",
     closeHomeTitle: "गोपनीय ब्रीफ का अनुरोध। जनादेश पर चर्चा।",
@@ -934,9 +934,9 @@ export const DICT = {
     engDuration: "अवधि",
     outcomesKicker: "प्रतिनिधि परिणाम",
     outcomesTitle: "एक सलाह जनादेश वास्तव में क्या बदलता है",
-    contactFormKicker: "गोपनीय इनटेक",
+    contactFormKicker: "संपर्क",
     contactFormSupport:
-      "गोपनीय इनटेक जमा करें। बार्नस्टॉर्म को-ऑपरेशन्स का निदेशक पढ़ता है। फ़िट नहीं तो हम कहते हैं।",
+      "ब्रीफ भेजें। बार्नस्टॉर्म को-ऑपरेशन्स का निदेशक पढ़ता है। फ़िट नहीं तो हम कहते हैं।",
     platformWhoLede:
       "Mandata.ai बैठे सांसदों, बैठे विधायकों, क्षेत्रीय कार्यालयों, पार्टी ऑपरेशन्स, अभियान कमांड, और बड़े सार्वजनिक राजनीतिक कार्यालयों के लिए बना है।",
     closeSecondaryMandate: "जनादेश पर चर्चा",

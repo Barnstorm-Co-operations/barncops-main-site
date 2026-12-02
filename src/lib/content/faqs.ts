@@ -174,7 +174,7 @@ export const PLATFORM_FAQS = {
 export const CONTACT_FAQS = {
   en: [
     {
-      q: "Who can submit a confidential intake?",
+      q: "Who can write to Barnstorm?",
       a: "Candidates entering campaign windows, sitting MPs and MLAs, party units and caucuses, constituency offices, and serious principals with a defined mandate.",
     },
     {
@@ -183,10 +183,10 @@ export const CONTACT_FAQS = {
     },
     {
       q: "What happens after I send a brief?",
-      a: "Confidential review by a director. Fit or no-fit is stated. If aligned: a principals-only discussion, then a one-page proposal — race command, governing retainer, or platform license.",
+      a: "A director reviews the brief. Fit or no-fit is stated. If aligned: a principals-only discussion, then a one-page proposal — race command, governing retainer, or platform license.",
     },
     {
-      q: "Is the intake confidential?",
+      q: "Is a brief kept confidential?",
       a: "Named staff only. We will not sit both sides of a race. Platform licenses in a contested constituency are disclosed before contract.",
     },
     {
@@ -200,7 +200,7 @@ export const CONTACT_FAQS = {
   ],
   hi: [
     {
-      q: "गोपनीय इनटेक कौन भेज सकता है?",
+      q: "बार्नस्टॉर्म को कौन लिख सकता है?",
       a: "उम्मीदवार, बैठे सांसद-विधायक, पार्टी इकाइयाँ, क्षेत्रीय कार्यालय, परिभाषित जनादेश वाले गंभीर प्रिंसिपल।",
     },
     {
@@ -212,7 +212,7 @@ export const CONTACT_FAQS = {
       a: "निदेशक पढ़ता है। फ़िट या नहीं, कहा जाता है। यदि संरेखित हो तो प्रिंसिपल कॉल, फिर एक पेज का प्रस्ताव।",
     },
     {
-      q: "क्या इनटेक गोपनीय है?",
+      q: "क्या ब्रीफ गोपनीय रहता है?",
       a: "केवल नामित स्टाफ़। हम एक दौड़ के दोनों पक्ष नहीं बैठते।",
     },
     {

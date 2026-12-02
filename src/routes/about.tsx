@@ -20,7 +20,7 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     ...pageHead(
       "About Barnstorm Co-operations | Political Consulting, Bhopal",
-      "Shubh Tiwari founded Barnstorm Co-operations in 2019. Election campaign management across 10+ states, 35+ parliamentary seats, and 200+ assembly segments.",
+      "Shubh Tiwari started Barnstorm in 2019 as individual projects; the company was registered in 2021. Work spans 10+ states and 200+ assembly segments.",
       "/about",
     ),
     scripts: [jsonLdScript(ORGANIZATION_JSON_LD), jsonLdScript(breadcrumbJsonLd([["The Agency", "/about"]]))],
@@ -49,6 +49,13 @@ function About() {
                 className="text-sm text-fg underline decoration-border underline-offset-4 transition-colors duration-150 hover:decoration-fg"
               >
                 Shubh Tiwari – founder profile
+              </Link>
+              {" · "}
+              <Link
+                to="/media"
+                className="text-sm text-fg underline decoration-border underline-offset-4 transition-colors duration-150 hover:decoration-fg"
+              >
+                Media &amp; Appearances
               </Link>
             </p>
             <p className="mt-6 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">

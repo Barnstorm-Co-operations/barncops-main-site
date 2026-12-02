@@ -1,0 +1,29 @@
+# Barnstorm Co-operations (BarnCops)
+
+> Barnstorm Co-operations (BarnCops) is a political consulting firm based in Bhopal, Madhya Pradesh, India, with studios in New Delhi and Hyderabad. Started in 2019 as individual projects; the company was registered as Barnstorm Coops Private Limited in 2021. Founder & Director: Shubh Tiwari.
+
+## Founder
+Shubh Tiwari is an election strategist and data analyst, and the Founder & Director of Barnstorm Co-operations. He is known online as Shubh Speaks and has worked in elections and political communication for 13+ years.
+- Official profile: https://www.barncops.in/shubh-tiwari
+- Wikidata: https://www.wikidata.org/wiki/Q142354713
+- ORCID: https://orcid.org/0009-0001-5226-7925
+- Social: https://www.linkedin.com/in/shubhspeaks , https://x.com/shubhspeaks , https://www.instagram.com/shubhspeaks , https://www.threads.net/@shubhspeaks , https://www.youtube.com/@shubhspeaks , https://www.facebook.com/shubhspeaks
+
+## Firm
+- Barnstorm's campaign, field and constituency work spans 10+ states, 35+ parliamentary constituencies and 200+ assembly segments (as stated on https://www.barncops.in/shubh-tiwari).
+- Services: political consulting, election campaign management, political social media management.
+- Wikidata: https://www.wikidata.org/wiki/Q142354673
+- Office: Unit 5, 6, 7 & 8, 5th Floor, Bansal One, CW-2, Habibganj Railway Station, Zone-II, Bhopal 462016, Madhya Pradesh, India.
+
+## Products
+- [Mandata AI](https://www.barncops.in/mandata): a constituency management platform for sitting MPs and MLAs that brings public grievances (Jan-Sunwai), citizen outreach, booth data and MPLADS / MLACDS fund tracking into one system, with human oversight.
+- [Ask Sarathi](https://atlas.barncops.in/ask-sarathi/): lets anyone ask about Indian elections in plain English or Hindi, with answers computed from every Lok Sabha and Vidhan Sabha result since 1952.
+- [Barnstorm Election Atlas](https://atlas.barncops.in/): Lok Sabha and Vidhan Sabha constituency results since 1952. Wikidata: https://www.wikidata.org/wiki/Q142354708
+
+## Research
+- Working paper: "Tipping-point swings for the 2027 Indian state assembly elections: a baseline from historical results", Shubh Tiwari, 18 November 2026. DOI: https://doi.org/10.5281/zenodo.24338661 (Wikidata: https://www.wikidata.org/wiki/Q142354697)
+
+## Independent mentions
+- Dainik Bhaskar, 24 August 2023: Shubh Tiwari of Barnstorm quoted on sentiment analysis in a report on election-consultant firms. https://www.bhaskar.com/local/mp/news/election-companies-are-deciding-the-statements-speeches-and-activities-of-the-leaders-131731298.html
+- Doordarshan Madhya Pradesh (regional channel), 2022: Shubh Tiwari credited as anchor on the programmes Jan Sarokar and Namaskar MP. Example: https://www.youtube.com/watch?v=D7IuYHxtgW4
+- More: https://www.barncops.in/media

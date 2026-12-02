@@ -164,5 +164,6 @@ export const ORGANIZATION_JSON_LD = {
     "https://www.instagram.com/barncops",
     "https://zenodo.org/records/24338661",
     "https://atlas.barncops.in/",
+    "https://www.wikidata.org/wiki/Q142354673",
   ],
 };

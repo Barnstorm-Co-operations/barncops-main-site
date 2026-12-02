@@ -10,4 +10,5 @@ Allow: /
 User-agent: *
 Allow: /
 
+# LLM-readable site summary: https://www.barncops.in/llms.txt
 Sitemap: https://www.barncops.in/sitemap.xml
