@@ -115,6 +115,35 @@ test("platform chrome overwrites share-card metas and always sets og:title", () 
   assert.doesNotMatch(out, /property="og:image"/);
 });
 
+test("preserves route-owned og:type, og:image, and twitter:image", () => {
+  const root = mkdtempSync(join(tmpdir(), "grok-og-preserve-"));
+  mkdirSync(join(root, "public"));
+  writeFileSync(join(root, "public/og.jpg"), "x");
+  const html = `<html><head><title>Bio</title>
+    <meta property="og:type" content="profile">
+    <meta property="og:image" content="https://www.barncops.in/images/shubh-tiwari-og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://www.barncops.in/images/shubh-tiwari-og.jpg">
+  </head></html>`;
+  const out = injectGrokPwaHead(html, {
+    host: "www.barncops.in",
+    cwd: root,
+    site: { title: "BarnCops", card: "custom" },
+  });
+  assert.match(out, /property="og:type" content="profile"/);
+  assert.match(
+    out,
+    /property="og:image" content="https:\/\/www\.barncops\.in\/images\/shubh-tiwari-og\.jpg"/,
+  );
+  assert.match(
+    out,
+    /name="twitter:image" content="https:\/\/www\.barncops\.in\/images\/shubh-tiwari-og\.jpg"/,
+  );
+  assert.equal(out.split('property="og:image"').length - 1, 1);
+  assert.doesNotMatch(out, /content="https:\/\/www\.barncops\.in\/og\.jpg"/);
+});
+
 test("does not duplicate twitter:card or og:title", () => {
   const once = injectGrokPwaHead("<html><head><title>Hello World</title></head></html>");
   const twice = injectGrokPwaHead(once);

@@ -324,6 +324,66 @@ function applyCustomCardFromFs(site, cwd) {
   return { ...site, card: "custom", image: disk };
 }
 
+/** Read `content` for the first meta whose property or name matches `key` (case-insensitive). */
+export function shareMetaContent(html, key) {
+  const want = String(key).toLowerCase();
+  const re = /<meta\b[^>]*>/gi;
+  for (const tag of String(html).matchAll(re)) {
+    const attrs = [...tag[0].matchAll(/\b(property|name)\s*=\s*["']([^"']+)["']/gi)];
+    const content = [...tag[0].matchAll(/\bcontent\s*=\s*["']([^"']*)["']/gi)];
+    if (attrs.length === 0 || content.length === 0) continue;
+    for (const [, attrKey, attrVal] of attrs) {
+      if (String(attrVal).toLowerCase() !== want) continue;
+      return unescapeHtml(content[0][1]);
+    }
+  }
+  return "";
+}
+
+/** Default share-card image URL the injector would emit (empty if none). */
+export function defaultInjectedOgImageUrl(ctx = {}) {
+  const { site, host, cwd } = normalizeHeadContext(ctx);
+  const publicHost = resolvePublicHost(host);
+  if (!publicHost) return "";
+  const title = resolveOgTitle(site, ctx.appName ?? DEFAULT_APP_NAME, host, "");
+  const asset = resolveOgCardAsset(site, cwd);
+  const service = ogServiceUrl();
+  if (!asset && !service) return "";
+  const custom = Boolean(asset);
+  let image = custom
+    ? `https://${publicHost}${asset.startsWith("/") ? asset : `/${asset}`}`
+    : `${service}/v1/card.png?host=${encodeURIComponent(publicHost)}&title=${encodeURIComponent(title)}`;
+  const color = !custom ? placeholderCardColor(site) : "";
+  if (color) image += `&color=${encodeURIComponent(color)}`;
+  return image;
+}
+
+/**
+ * Route-level head() metas win when they set og:type, a non-default og:image, or twitter:image.
+ * Everything else still flows through the platform injector (title card, PWA links, etc.).
+ */
+export function routeShareMetaPreserveKeys(html, ctx = {}) {
+  const preserve = new Set();
+  const ogType = shareMetaContent(html, "og:type").trim();
+  if (ogType) preserve.add("og:type");
+
+  const routeImage = shareMetaContent(html, "og:image").trim();
+  if (routeImage) {
+    const fallback = defaultInjectedOgImageUrl(ctx).trim();
+    if (!fallback || routeImage !== fallback) {
+      preserve.add("og:image");
+      preserve.add("og:image:width");
+      preserve.add("og:image:height");
+    }
+  }
+
+  if (shareMetaContent(html, "twitter:image").trim()) {
+    preserve.add("twitter:image");
+  }
+
+  return preserve;
+}
+
 export function grokOgHeadTags({
   host = "",
   appName = DEFAULT_APP_NAME,
@@ -331,24 +391,29 @@ export function grokOgHeadTags({
   documentTitle = "",
   documentDescription = "",
   cwd = process.cwd(),
+  skipKeys = new Set(),
 } = {}) {
+  const skip = skipKeys instanceof Set ? skipKeys : new Set();
   const title = resolveOgTitle(site, appName, host, documentTitle);
   const publicHost = resolvePublicHost(host);
-  const tags = [
-    `<meta name="twitter:card" content="summary_large_image">`,
-    `<meta property="og:title" content="${escapeHtml(title)}">`,
-  ];
+  const tags = [];
+  if (!skip.has("twitter:card")) {
+    tags.push(`<meta name="twitter:card" content="summary_large_image">`);
+  }
+  if (!skip.has("og:title")) {
+    tags.push(`<meta property="og:title" content="${escapeHtml(title)}">`);
+  }
   const description = String(documentDescription || site.description || "").trim();
-  if (description) {
+  if (description && !skip.has("og:description")) {
     tags.push(`<meta property="og:description" content="${escapeHtml(description)}">`);
   }
-  if (String(site.type ?? "").toLowerCase() === "x:game") {
+  if (String(site.type ?? "").toLowerCase() === "x:game" && !skip.has("og:type")) {
     tags.push(`<meta property="og:type" content="x:game">`);
   }
   if (publicHost) {
     const asset = resolveOgCardAsset(site, cwd);
     const service = ogServiceUrl();
-    if (asset || service) {
+    if ((asset || service) && !skip.has("og:image")) {
       const custom = Boolean(asset);
       let image = custom
         ? `https://${publicHost}${asset.startsWith("/") ? asset : `/${asset}`}`
@@ -356,8 +421,12 @@ export function grokOgHeadTags({
       const color = !custom ? placeholderCardColor(site) : "";
       if (color) image += `&color=${encodeURIComponent(color)}`;
       tags.push(`<meta property="og:image" content="${escapeHtml(image)}">`);
-      tags.push(`<meta property="og:image:width" content="1200">`);
-      tags.push(`<meta property="og:image:height" content="630">`);
+      if (!skip.has("og:image:width")) {
+        tags.push(`<meta property="og:image:width" content="1200">`);
+      }
+      if (!skip.has("og:image:height")) {
+        tags.push(`<meta property="og:image:height" content="630">`);
+      }
     }
     const banner = String(site.banner ?? "").trim();
     if (banner) {
@@ -370,11 +439,13 @@ export function grokOgHeadTags({
   return tags;
 }
 
-export function stripShareMetaTags(html) {
+export function stripShareMetaTags(html, preserveKeys = null) {
+  const preserve = preserveKeys instanceof Set ? preserveKeys : new Set();
   return String(html).replace(/<meta\b[^>]*>/gi, (tag) => {
     const attrs = [...tag.matchAll(/\b(?:property|name)\s*=\s*["']([^"']+)["']/gi)];
     for (const match of attrs) {
-      if (SHARE_META_KEYS.has(String(match[1]).toLowerCase())) return "";
+      const key = String(match[1]).toLowerCase();
+      if (SHARE_META_KEYS.has(key) && !preserve.has(key)) return "";
     }
     return tag;
   });
@@ -419,7 +490,8 @@ export function normalizeHeadContext(ctx = {}) {
 
 export function injectGrokPwaHead(html, ctx = {}) {
   if (typeof html !== "string") return html;
-  const { site, projectId, creator, creatorId, host, cwd } = normalizeHeadContext(ctx);
+  const normalized = normalizeHeadContext(ctx);
+  const { site, projectId, creator, creatorId, host, cwd } = normalized;
   const documentTitle = titleFromDocument(html);
   const documentDescription = descriptionFromDocument(html);
   const appName = resolveOgTitle(
@@ -428,7 +500,8 @@ export function injectGrokPwaHead(html, ctx = {}) {
     host,
     documentTitle,
   );
-  let next = stripShareMetaTags(html);
+  const preserveShare = routeShareMetaPreserveKeys(html, { ...ctx, ...normalized, appName });
+  let next = stripShareMetaTags(html, preserveShare);
 
   const missing = grokPwaHeadTags(appName)
     .filter(([key]) => {
@@ -440,7 +513,15 @@ export function injectGrokPwaHead(html, ctx = {}) {
 
   next = insertAfterHeadOpen(
     next,
-    grokOgHeadTags({ host, appName, site, documentTitle, documentDescription, cwd }).join(""),
+    grokOgHeadTags({
+      host,
+      appName,
+      site,
+      documentTitle,
+      documentDescription,
+      cwd,
+      skipKeys: preserveShare,
+    }).join(""),
   );
 
   const creatorTags = grokXCreatorHeadTags(creator, creatorId);
