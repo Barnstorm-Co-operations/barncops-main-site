@@ -77,6 +77,28 @@ const DD_VIDEOS: Video[] = [
   },
 ];
 
+/** Midnight IST on the calendar upload date (Schema.org datetime with timezone). */
+function uploadDateIso(date: string): string {
+  return `${date}T00:00:00+05:30`;
+}
+
+function youtubeThumbnail(videoId: string): string {
+  return `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+}
+
+function videoDescription(video: Video): string {
+  if (video.publisher === "dd") {
+    const role =
+      video.role === "Anchor"
+        ? "anchor"
+        : video.role === "Co-anchor (credited as 'Shubh')"
+          ? "co-anchor (credited as 'Shubh')"
+          : video.role.toLowerCase();
+    return `Episode of ${video.name} on Doordarshan Madhya Pradesh in which Shubh Tiwari appeared as ${role}.`;
+  }
+  return `Daily Line episode in which Shubh Tiwari appeared as a guest: ${video.name}.`;
+}
+
 const DAILY_LINE_VIDEOS: Video[] = [
   {
     id: "5tnBJxqOPVc",
@@ -124,9 +146,10 @@ function videoObject(video: Video) {
   return {
     "@type": "VideoObject",
     name: video.name,
-    uploadDate: video.uploadDate,
+    description: videoDescription(video),
+    thumbnailUrl: youtubeThumbnail(video.id),
+    uploadDate: uploadDateIso(video.uploadDate),
     duration: video.duration,
-    url: `https://www.youtube.com/watch?v=${video.id}`,
     embedUrl: `https://www.youtube.com/embed/${video.id}`,
     ...(video.publisher === "dd"
       ? { publisher: DD_PUBLISHER, actor: { "@id": PERSON_ID } }
