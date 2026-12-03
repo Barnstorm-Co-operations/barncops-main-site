@@ -23,6 +23,8 @@ const DAILY_LINE_PUBLISHER = {
   url: "https://www.youtube.com/@DailyLineLive",
 };
 
+type Segment = { start: number; end: number; label: string };
+
 type Video = {
   id: string;
   name: string;
@@ -32,6 +34,35 @@ type Video = {
   durationLabel: string;
   role: string;
   publisher: "dd" | "daily";
+  thumbnailSlug: string;
+  segments?: Segment[];
+  iframeTitle: string;
+};
+
+/** Add a slug when the matching file is in public/images/media/ (1280×720 JPG, HTTP 200). */
+const LIVE_CUSTOM_THUMBNAILS = new Set<string>();
+
+const SEGMENTS_BY_ID: Record<string, Segment[]> = {
+  "5tnBJxqOPVc": [
+    { start: 0, end: 290, label: "0:00–4:50" },
+    { start: 1172, end: 1623, label: "19:32–27:03" },
+    { start: 1957, end: 2025, label: "32:37–33:45" },
+    { start: 2235, end: 2330, label: "37:15–38:50" },
+  ],
+  SsndLPKVebk: [
+    { start: 460, end: 754, label: "7:40–12:34" },
+    { start: 1100, end: 1172, label: "18:20–19:32" },
+    { start: 2228, end: 2510, label: "37:08–41:50" },
+    { start: 2600, end: 2632, label: "43:20–43:52" },
+  ],
+  "5LZm934v1Mw": [
+    { start: 389, end: 734, label: "6:29–12:14" },
+    { start: 1239, end: 1368, label: "20:39–22:48" },
+    { start: 1515, end: 1616, label: "25:15–26:56" },
+    { start: 1963, end: 2261, label: "32:43–37:41" },
+    { start: 2769, end: 3215, label: "46:09–53:35" },
+    { start: 3465, end: 3690, label: "57:45–1:01:30" },
+  ],
 };
 
 const DD_VIDEOS: Video[] = [
@@ -44,6 +75,8 @@ const DD_VIDEOS: Video[] = [
     durationLabel: "20 min 25 sec",
     role: "Anchor",
     publisher: "dd",
+    thumbnailSlug: "ddmp-jan-sarokar-2022",
+    iframeTitle: "Shubh Tiwari on Doordarshan Madhya Pradesh — Jan Sarokar",
   },
   {
     id: "Vt-TmNoDqE8",
@@ -54,6 +87,8 @@ const DD_VIDEOS: Video[] = [
     durationLabel: "51 min 31 sec",
     role: "Co-anchor (credited as 'Shubh')",
     publisher: "dd",
+    thumbnailSlug: "ddmp-namaskar-mp-vidhik-sahayata-2022",
+    iframeTitle: "Shubh Tiwari on Doordarshan Madhya Pradesh — Namaskar MP (legal aid)",
   },
   {
     id: "CKCtyEGw74g",
@@ -64,6 +99,8 @@ const DD_VIDEOS: Video[] = [
     durationLabel: "56 min 43 sec",
     role: "Co-anchor (credited as 'Shubh')",
     publisher: "dd",
+    thumbnailSlug: "ddmp-namaskar-mp-paryavaran-2022",
+    iframeTitle: "Shubh Tiwari on Doordarshan Madhya Pradesh — Namaskar MP (environment)",
   },
   {
     id: "D7IuYHxtgW4",
@@ -74,16 +111,79 @@ const DD_VIDEOS: Video[] = [
     durationLabel: "54 min 37 sec",
     role: "Anchor",
     publisher: "dd",
+    thumbnailSlug: "ddmp-namaskar-mp-4-july-2022",
+    iframeTitle: "Shubh Tiwari on Doordarshan Madhya Pradesh — Namaskar MP, 4 July 2022",
   },
 ];
 
-/** Midnight IST on the calendar upload date (Schema.org datetime with timezone). */
+const DAILY_LINE_VIDEOS: Video[] = [
+  {
+    id: "5tnBJxqOPVc",
+    name: "Assembly election 2023 | मध्यप्रदेश और छत्तीसगढ़ मे किसकी बनेगी सरकार | DailyLine",
+    uploadDate: "2023-11-15",
+    dateLabel: "15 November 2023",
+    duration: "PT39M27S",
+    durationLabel: "39 min 27 sec",
+    role: "Guest",
+    publisher: "daily",
+    thumbnailSlug: "daily-line-mp-chhattisgarh-election-2023",
+    iframeTitle: "Shubh Tiwari on Daily Line — MP and Chhattisgarh election 2023",
+    segments: SEGMENTS_BY_ID["5tnBJxqOPVc"],
+  },
+  {
+    id: "SsndLPKVebk",
+    name: "Madhya Pradesh और Rajasthan में CM Face पर फंसा पेंच,टेंशन में BJP-Congress? | Election 2023",
+    uploadDate: "2023-10-16",
+    dateLabel: "16 October 2023",
+    duration: "PT44M39S",
+    durationLabel: "44 min 39 sec",
+    role: "Guest",
+    publisher: "daily",
+    thumbnailSlug: "daily-line-mp-rajasthan-cm-face-2023",
+    iframeTitle: "Shubh Tiwari on Daily Line — MP and Rajasthan CM face, Election 2023",
+    segments: SEGMENTS_BY_ID.SsndLPKVebk,
+  },
+  {
+    id: "5LZm934v1Mw",
+    name: "Assembly Election 2023: Madhya Pradesh-Chhattisgarh Election में किसकी सरकार ? | Daily Debate",
+    uploadDate: "2023-11-17",
+    dateLabel: "17 November 2023",
+    duration: "PT67M28S",
+    durationLabel: "67 min 28 sec",
+    role: "Guest",
+    publisher: "daily",
+    thumbnailSlug: "daily-debate-mp-chhattisgarh-election-2023",
+    iframeTitle: "Shubh Tiwari on Daily Line — MP–Chhattisgarh Daily Debate 2023",
+    segments: SEGMENTS_BY_ID["5LZm934v1Mw"],
+  },
+  {
+    id: "mh2seWrZQIg",
+    name: "Loksabha Election 2024 से पहले  PM Modi का प्लान MP | Daily Debate",
+    uploadDate: "2023-09-26",
+    dateLabel: "26 September 2023",
+    duration: "PT36M46S",
+    durationLabel: "36 min 46 sec",
+    role: "Guest",
+    publisher: "daily",
+    thumbnailSlug: "daily-debate-loksabha-2024-modi-plan-mp",
+    iframeTitle: "Shubh Tiwari on Daily Line — Lok Sabha 2024 and Madhya Pradesh",
+  },
+];
+
 function uploadDateIso(date: string): string {
   return `${date}T00:00:00+05:30`;
 }
 
 function youtubeThumbnail(videoId: string): string {
   return `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+}
+
+function thumbnailUrlForSchema(video: Video): string | string[] {
+  const yt = youtubeThumbnail(video.id);
+  if (LIVE_CUSTOM_THUMBNAILS.has(video.thumbnailSlug)) {
+    return [`${SITE}/images/media/${video.thumbnailSlug}.jpg`, yt];
+  }
+  return yt;
 }
 
 function videoDescription(video: Video): string {
@@ -99,55 +199,22 @@ function videoDescription(video: Video): string {
   return `Daily Line episode in which Shubh Tiwari appeared as a guest: ${video.name}.`;
 }
 
-const DAILY_LINE_VIDEOS: Video[] = [
-  {
-    id: "5tnBJxqOPVc",
-    name: "Assembly election 2023 | मध्यप्रदेश और छत्तीसगढ़ मे किसकी बनेगी सरकार | DailyLine",
-    uploadDate: "2023-11-15",
-    dateLabel: "15 November 2023",
-    duration: "PT39M27S",
-    durationLabel: "39 min 27 sec",
-    role: "Guest",
-    publisher: "daily",
-  },
-  {
-    id: "SsndLPKVebk",
-    name: "Madhya Pradesh और Rajasthan में CM Face पर फंसा पेंच,टेंशन में BJP-Congress? | Election 2023",
-    uploadDate: "2023-10-16",
-    dateLabel: "16 October 2023",
-    duration: "PT44M39S",
-    durationLabel: "44 min 39 sec",
-    role: "Guest",
-    publisher: "daily",
-  },
-  {
-    id: "5LZm934v1Mw",
-    name: "Assembly Election 2023: Madhya Pradesh-Chhattisgarh Election में किसकी सरकार ? | Daily Debate",
-    uploadDate: "2023-11-17",
-    dateLabel: "17 November 2023",
-    duration: "PT67M28S",
-    durationLabel: "67 min 28 sec",
-    role: "Guest",
-    publisher: "daily",
-  },
-  {
-    id: "mh2seWrZQIg",
-    name: "Loksabha Election 2024 से पहले  PM Modi का प्लान MP | Daily Debate | Daily Debtae",
-    uploadDate: "2023-09-26",
-    dateLabel: "26 September 2023",
-    duration: "PT36M46S",
-    durationLabel: "36 min 46 sec",
-    role: "Guest",
-    publisher: "daily",
-  },
-];
+function clipSchema(segments: Segment[], videoId: string) {
+  return segments.map((seg, index) => ({
+    "@type": "Clip",
+    name: `Shubh Tiwari segment ${index + 1} (${seg.label})`,
+    startOffset: seg.start,
+    endOffset: seg.end,
+    url: `https://www.youtube.com/watch?v=${videoId}&t=${seg.start}s`,
+  }));
+}
 
 function videoObject(video: Video) {
-  return {
+  const base = {
     "@type": "VideoObject",
     name: video.name,
     description: videoDescription(video),
-    thumbnailUrl: youtubeThumbnail(video.id),
+    thumbnailUrl: thumbnailUrlForSchema(video),
     uploadDate: uploadDateIso(video.uploadDate),
     duration: video.duration,
     embedUrl: `https://www.youtube.com/embed/${video.id}`,
@@ -155,7 +222,13 @@ function videoObject(video: Video) {
       ? { publisher: DD_PUBLISHER, actor: { "@id": PERSON_ID } }
       : { publisher: DAILY_LINE_PUBLISHER, contributor: { "@id": PERSON_ID } }),
   };
+  if (video.segments?.length) {
+    return { ...base, hasPart: clipSchema(video.segments, video.id) };
+  }
+  return base;
 }
+
+const ALL_VIDEOS = [...DD_VIDEOS, ...DAILY_LINE_VIDEOS];
 
 const pressArticle = {
   "@type": "NewsArticle",
@@ -169,7 +242,7 @@ const pressArticle = {
   mentions: { "@id": PERSON_ID },
 };
 
-const items = [pressArticle, ...DD_VIDEOS.map(videoObject), ...DAILY_LINE_VIDEOS.map(videoObject)];
+const items = [pressArticle, ...ALL_VIDEOS.map(videoObject)];
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -186,6 +259,83 @@ const jsonLd = {
     })),
   },
 };
+
+function embedSrc(video: Video): string {
+  const base = `https://www.youtube-nocookie.com/embed/${video.id}`;
+  if (video.segments?.length) {
+    const first = video.segments[0];
+    return `${base}?start=${first.start}&end=${first.end}&rel=0`;
+  }
+  return `${base}?rel=0`;
+}
+
+function initialIframeTitle(video: Video): string {
+  if (video.segments?.length) {
+    const first = video.segments[0];
+    return `${video.iframeTitle}, part 1 (${first.label})`;
+  }
+  return video.iframeTitle;
+}
+
+function MediaVideoArticle({ video }: { video: Video }) {
+  const watchUrl = `https://www.youtube.com/watch?v=${video.id}`;
+  return (
+    <article className="media-video space-y-4" data-youtube-id={video.id}>
+      <h3 className="text-base font-medium text-fg sm:text-lg">{video.name}</h3>
+      <p className="text-sm text-muted">
+        {video.dateLabel} · {video.durationLabel} · {video.role}
+      </p>
+
+      <div className="media-player w-full overflow-hidden rounded-sm border border-border bg-black" style={{ aspectRatio: "16 / 9" }}>
+        <iframe
+          id={`player-${video.id}`}
+          title={initialIframeTitle(video)}
+          src={embedSrc(video)}
+          width={1280}
+          height={720}
+          loading="lazy"
+          className="h-full w-full"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+          referrerPolicy="strict-origin-when-cross-origin"
+        />
+      </div>
+
+      {video.segments && video.segments.length > 0 ? (
+        <>
+          <p className="text-sm text-muted">Shubh Tiwari&apos;s segments in this episode:</p>
+          <ul className="media-parts flex flex-wrap gap-2">
+            {video.segments.map((seg, index) => (
+              <li key={seg.start}>
+                <button
+                  type="button"
+                  data-start={String(seg.start)}
+                  data-end={String(seg.end)}
+                  aria-pressed={index === 0 ? "true" : "false"}
+                  className="rounded-sm border border-border bg-bg px-3 py-1.5 text-sm text-fg transition-colors hover:bg-slate-800/80 aria-pressed:border-teal-400/60 aria-pressed:bg-slate-800"
+                >
+                  Part {index + 1} ({seg.label})
+                </button>
+                <a
+                  className="part-fallback sr-only"
+                  href={`https://www.youtube.com/watch?v=${video.id}&t=${seg.start}s`}
+                >
+                  {seg.label} on YouTube
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : null}
+
+      <p>
+        <a href={watchUrl} className="text-fg underline-offset-4 hover:underline" rel="noopener noreferrer" target="_blank">
+          Watch full episode on YouTube
+        </a>
+      </p>
+    </article>
+  );
+}
 
 export const Route = createFileRoute("/media")({
   head: () => ({
@@ -208,28 +358,6 @@ export const Route = createFileRoute("/media")({
   component: MediaPage,
 });
 
-function VideoList({ videos }: { videos: Video[] }) {
-  return (
-    <ul className="space-y-6">
-      {videos.map((video) => (
-        <li key={video.id}>
-          <a
-            href={`https://www.youtube.com/watch?v=${video.id}`}
-            className="text-fg underline-offset-4 hover:underline"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            {video.name}
-          </a>
-          <p className="mt-1 text-sm text-muted">
-            {video.dateLabel} · {video.durationLabel} · {video.role}
-          </p>
-        </li>
-      ))}
-    </ul>
-  );
-}
-
 function MediaPage() {
   return (
     <main>
@@ -246,7 +374,7 @@ function MediaPage() {
       </section>
 
       <section className="border-b border-border">
-        <div className="relative z-10 mx-auto max-w-3xl space-y-8 px-6 py-16 text-sm leading-relaxed text-muted sm:text-base md:px-12 md:py-24">
+        <div className="relative z-10 mx-auto max-w-3xl space-y-12 px-6 py-16 text-sm leading-relaxed text-muted sm:text-base md:px-12 md:py-24">
           <div>
             <h2 className="type-section text-fg">Press: Dainik Bhaskar</h2>
             <p className="mt-4">24 August 2023 · योगेश पाण्डे</p>
@@ -265,22 +393,23 @@ function MediaPage() {
             </p>
           </div>
 
-          <div>
+          <div className="space-y-10">
             <h2 className="type-section text-fg">Public broadcaster: Doordarshan Madhya Pradesh</h2>
-            <p className="mt-4">4 episodes, 2022</p>
-            <div className="mt-4">
-              <VideoList videos={DD_VIDEOS} />
-            </div>
+            <p className="text-muted">4 episodes, 2022</p>
+            {DD_VIDEOS.map((video) => (
+              <MediaVideoArticle key={video.id} video={video} />
+            ))}
           </div>
 
-          <div>
+          <div className="space-y-10">
             <h2 className="type-section text-fg">Daily Line debates (guest, 2023)</h2>
-            <div className="mt-4">
-              <VideoList videos={DAILY_LINE_VIDEOS} />
-            </div>
+            {DAILY_LINE_VIDEOS.map((video) => (
+              <MediaVideoArticle key={video.id} video={video} />
+            ))}
           </div>
         </div>
       </section>
+      <script src="/media-parts.js" defer />
     </main>
   );
 }
