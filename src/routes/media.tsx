@@ -39,8 +39,13 @@ type Video = {
   iframeTitle: string;
 };
 
-/** Add a slug when the matching file is in public/images/media/ (1280×720 JPG, HTTP 200). */
-const LIVE_CUSTOM_THUMBNAILS = new Set<string>();
+/** Slugs with a 1280×720 JPG in public/images/media/ (add slug when a new file ships). */
+const LIVE_CUSTOM_THUMBNAILS = new Set<string>([
+  "ddmp-jan-sarokar-2022",
+  "ddmp-namaskar-mp-vidhik-sahayata-2022",
+  "ddmp-namaskar-mp-paryavaran-2022",
+  "ddmp-namaskar-mp-4-july-2022",
+]);
 
 const SEGMENTS_BY_ID: Record<string, Segment[]> = {
   "5tnBJxqOPVc": [
