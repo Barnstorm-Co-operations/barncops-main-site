@@ -58,60 +58,31 @@ function Home() {
         <div className="relative mx-auto flex min-h-[88dvh] max-w-7xl flex-col justify-end px-4 pb-14 pt-28 sm:px-6 sm:pb-20">
           <p className="eyebrow">{t("heroKicker")}</p>
           <h1 className="type-hero mt-5 max-w-5xl text-fg">{t("heroTitle")}</h1>
-          <div className="lg:flex lg:items-end lg:gap-12">
-            <div className="min-w-0 flex-1">
-              <p className="mt-6 max-w-2xl text-base leading-relaxed text-fg/90 sm:text-lg">
-                <Rich text={t("heroLede")} />
-              </p>
-              <div className="relative z-10 mt-8 flex w-full flex-col gap-3 sm:flex-row">
-                <Button asChild size="lg">
-                  <Link to="/contact">{t("ctaBrief")}</Link>
-                </Button>
-                <Button asChild variant="strike" size="lg">
-                  <Link to="/mandata">{t("ctaPlatform")}</Link>
-                </Button>
-                <WhatsAppCta prominent />
-              </div>
-              <div className="relative z-10 mt-6 flex items-center gap-4">
-                <Link to="/shubh-tiwari" className="shrink-0 lg:hidden">
-                  <img
-                    src={FOUNDER.photo}
-                    alt={t("founderPortraitAlt")}
-                    width={120}
-                    height={120}
-                    loading="eager"
-                    decoding="async"
-                    className="size-[120px] rounded-full border border-white/15 object-cover"
-                  />
-                </Link>
-                <p className="font-mono text-xs leading-relaxed tracking-wide text-fg/90 sm:text-sm">
-                  {t("heroProof")}
-                </p>
-              </div>
-              <p className="relative z-10 mt-6 text-sm text-fg/90">
-                {HERO_SERVICE_LINKS.map((item, i) => (
-                  <Fragment key={item.to}>
-                    {i > 0 ? " · " : null}
-                    <Link to={item.to} className="text-fg underline-offset-4 hover:underline">
-                      {item.label}
-                    </Link>
-                  </Fragment>
-                ))}
-              </p>
-            </div>
-            <Link to="/shubh-tiwari" className="relative z-10 hidden w-[280px] shrink-0 lg:block">
-              <img
-                src={FOUNDER.photo}
-                alt={t("founderPortraitAlt")}
-                width={280}
-                height={280}
-                loading="eager"
-                fetchPriority="high"
-                decoding="async"
-                className="block size-[280px] rounded-xl border border-white/15 object-cover shadow-2xl"
-              />
-            </Link>
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-fg/90 sm:text-lg">
+            <Rich text={t("heroLede")} />
+          </p>
+          <div className="relative z-10 mt-8 flex w-full flex-col gap-3 sm:flex-row">
+            <Button asChild size="lg">
+              <Link to="/contact">{t("ctaBrief")}</Link>
+            </Button>
+            <Button asChild variant="strike" size="lg">
+              <Link to="/mandata">{t("ctaPlatform")}</Link>
+            </Button>
+            <WhatsAppCta prominent />
           </div>
+          <p className="relative z-10 mt-6 font-mono text-xs leading-relaxed tracking-wide text-fg/90 sm:text-sm">
+            {t("heroProof")}
+          </p>
+          <p className="relative z-10 mt-6 text-sm text-fg/90">
+            {HERO_SERVICE_LINKS.map((item, i) => (
+              <Fragment key={item.to}>
+                {i > 0 ? " · " : null}
+                <Link to={item.to} className="text-fg underline-offset-4 hover:underline">
+                  {item.label}
+                </Link>
+              </Fragment>
+            ))}
+          </p>
         </div>
       </section>
 
