@@ -25,6 +25,7 @@ const jsonLd = {
   "@id": PAGE_URL + "#app",
   name: "Mandata.ai",
   applicationCategory: "BusinessApplication",
+  operatingSystem: "Web",
   url: PAGE_URL,
   description: DESCRIPTION,
   publisher: {
