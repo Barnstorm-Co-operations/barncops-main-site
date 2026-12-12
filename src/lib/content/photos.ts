@@ -106,7 +106,7 @@ export const PHOTOS = {
     alt: "Political Intelligence meeting with MLA Parmod Kumar Vij and constituency team in Panipat City, 2022",
     caption: {
       en: "Political Intelligence (PI) meeting with MLA Parmod Kumar Vij and constituency team, Panipat City · 2022",
-      hi: "विधायक परमोद कुमार विज और क्षेत्रीय टीम के साथ पॉलिटिकल इंटेलिजेंस (PI) बैठक, पानीपत सिटी · 2022",
+      hi: "विधायक प्रमोद कुमार विज और क्षेत्रीय टीम के साथ पॉलिटिकल इंटेलिजेंस (PI) बैठक, पानीपत सिटी · 2022",
     },
   },
   rahulTeam: {
@@ -116,8 +116,8 @@ export const PHOTOS = {
     height: 200,
     alt: "Campaign team members gathered for a group photo on the front steps of an office building",
     caption: {
-      en: "National campaign team with Rahul Gandhi · 2019 Lok Sabha Election",
-      hi: "राहुल गांधी के साथ राष्ट्रीय अभियान टीम · 2019 लोकसभा चुनाव",
+      en: "National campaign team · 2019 Lok Sabha Election",
+      hi: "राष्ट्रीय अभियान टीम · 2019 लोकसभा चुनाव",
     },
   },
   tharoorCwc: {
