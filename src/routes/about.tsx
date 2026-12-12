@@ -157,7 +157,7 @@ function About() {
           <h2 id="about-team" className="type-section mt-3 max-w-3xl text-slate-100">
             {photoCopy.teamTitle}
           </h2>
-          <PhotoCard photo={PHOTOS.smmTeam} className="mt-10" />
+          <PhotoCard photo={PHOTOS.smmTeam} fadeTop className="mt-10" />
 
           <h3 className="mt-16 font-display text-2xl tracking-tight text-slate-100">
             {photoCopy.multiCycleTitle}

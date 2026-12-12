@@ -69,7 +69,7 @@ export const PHOTOS = {
     src: "/images/team/team-smm-jk-haryana-2024",
     widths: [480, 900],
     width: 900,
-    height: 345,
+    height: 395,
     alt: "Barnstorm Co-operations political social media team for the 2024 Jammu & Kashmir and Haryana assembly elections",
     caption: {
       en: "Social media team — Jammu & Kashmir and Haryana Assembly Elections · 2024",

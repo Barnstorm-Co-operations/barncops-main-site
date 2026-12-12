@@ -13,6 +13,7 @@ export const Route = createFileRoute("/political-social-media-management")({
         <div className="flex flex-col gap-8 lg:flex-row lg:items-start">
           <PhotoCard
             photo={PHOTOS.smmTeam}
+            fadeTop
             sizes="(min-width: 1024px) 60vw, calc(100vw - 48px)"
             className="lg:flex-1"
           />
