@@ -1,21 +1,28 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useRouterState } from "@tanstack/react-router";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { useEffect, useRef, useState, type FocusEvent, type ReactNode } from "react";
 import { LangToggle } from "@/components/layout/lang-toggle";
 import { Mark } from "@/components/layout/mark";
 import { RosterLink } from "@/components/layout/roster-dialog";
 import { Button } from "@/components/ui/button";
-import { ATLAS_DELIMITATION_BILL, NAV, SERVICES_NAV } from "@/lib/content/nav";
+import { ATLAS_NAV, COMPANY_NAV, SERVICES_NAV } from "@/lib/content/nav";
 import { cn } from "@/lib/cn";
-import { useT, type DictKey } from "@/lib/i18n";
+import { useT } from "@/lib/i18n";
 
-function navHash(item: (typeof NAV)[number]) {
-  return "hash" in item && typeof item.hash === "string" ? item.hash : undefined;
-}
+const ITEM =
+  "inline-flex shrink-0 items-center whitespace-nowrap text-sm text-slate-700 no-underline transition-colors duration-150 hover:text-slate-950";
+const MENU_ITEM =
+  "block px-4 py-2.5 text-sm text-slate-700 no-underline transition-colors duration-150 hover:bg-slate-200/60 hover:text-slate-950";
+const DRAWER_LINK = "flex min-h-11 items-center text-lg text-fg no-underline";
 
 export function SiteHeader({ compact = false }: { compact?: boolean }) {
   const [open, setOpen] = useState(false);
   const t = useT();
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -48,13 +55,13 @@ export function SiteHeader({ compact = false }: { compact?: boolean }) {
             onClick={() => setOpen(false)}
           >
             <Mark tone="navy" className="h-8 w-10" />
-            <span className="whitespace-nowrap font-display text-sm tracking-tight text-slate-950 sm:text-base">
+            <span className="hidden whitespace-nowrap font-display text-sm tracking-tight text-slate-950 min-[1100px]:inline sm:text-base">
               Barnstorm Co-operations
             </span>
           </Link>
 
           <nav
-            className="hidden flex-nowrap items-center gap-4 lg:flex xl:gap-5"
+            className="hidden flex-nowrap items-center gap-5 lg:flex xl:gap-6"
             aria-label="Primary"
           >
             <NavMenu id="services-menu" label="Services">
@@ -73,38 +80,16 @@ export function SiteHeader({ compact = false }: { compact?: boolean }) {
                 ))
               }
             </NavMenu>
-            {NAV.map((item) =>
-              item.badge ? (
-                <Link
-                  key={item.labelKey}
-                  to={item.to}
-                  hash={navHash(item)}
-                  hashScrollIntoView
-                  className="badge-glow inline-flex h-8 shrink-0 items-center whitespace-nowrap bg-accent px-3 font-mono text-xs tracking-wide text-accent-fg no-underline transition-opacity duration-150 hover:opacity-90"
-                  activeProps={{ className: "opacity-100" }}
-                >
-                  {t(item.labelKey as DictKey)}
-                </Link>
-              ) : (
-                <Link
-                  key={item.labelKey}
-                  to={item.to}
-                  hash={navHash(item)}
-                  hashScrollIntoView
-                  className="inline-flex shrink-0 items-center whitespace-nowrap text-sm text-slate-700 no-underline transition-colors duration-150 hover:text-slate-950"
-                  activeProps={{ className: "text-slate-950" }}
-                >
-                  {t(item.labelKey as DictKey)}
-                </Link>
-              ),
-            )}
+            <Link
+              to="/mandata"
+              className={ITEM}
+              activeProps={{ className: "text-slate-950" }}
+            >
+              {t("mandataNav")}
+            </Link>
             <NavMenu id="atlas-menu" label={t("electionAtlas")}>
               {(close) =>
-                [
-                  { href: "https://atlas.barncops.in/elections/", label: t("electionAtlas") },
-                  { href: "https://atlas.barncops.in/ask-sarathi/", label: t("atlasAsk") },
-                  ATLAS_DELIMITATION_BILL,
-                ].map((item) => (
+                ATLAS_NAV.map((item) => (
                   <li key={item.href}>
                     <a href={item.href} onClick={close} className={MENU_ITEM}>
                       {item.label}
@@ -113,12 +98,33 @@ export function SiteHeader({ compact = false }: { compact?: boolean }) {
                 ))
               }
             </NavMenu>
-            <RosterLink className="inline-flex shrink-0 items-center whitespace-nowrap text-sm text-slate-700 no-underline transition-colors duration-150 hover:text-slate-950">
-              {t("roster")}
-            </RosterLink>
+            <Link
+              to="/insights"
+              className={ITEM}
+              activeProps={{ className: "text-slate-950" }}
+            >
+              {t("insights")}
+            </Link>
+            <RosterLink className={ITEM}>{t("roster")}</RosterLink>
+            <NavMenu id="company-menu" label="Company">
+              {(close) =>
+                COMPANY_NAV.map((item) => (
+                  <li key={item.to}>
+                    <Link
+                      to={item.to}
+                      onClick={close}
+                      className={MENU_ITEM}
+                      activeProps={{ className: "text-slate-950" }}
+                    >
+                      {item.label}
+                    </Link>
+                  </li>
+                ))
+              }
+            </NavMenu>
           </nav>
 
-          <div className="hidden items-center gap-2 lg:flex">
+          <div className="hidden items-center gap-3 lg:flex">
             <LangToggle ink />
             <Button asChild size="sm">
               <Link to="/contact">{t("engage")}</Link>
@@ -166,70 +172,52 @@ export function SiteHeader({ compact = false }: { compact?: boolean }) {
           className="mx-auto flex h-full max-w-7xl flex-col overflow-y-auto px-4 pb-8 pt-4 sm:px-6"
           aria-label="Mobile"
         >
-          <div className="border-b border-border pb-3 pt-2">
-            <p className="eyebrow" id="mobile-services-label">
-              Services
-            </p>
-            <ul className="mt-1" aria-labelledby="mobile-services-label">
+          <div className="flex-1 space-y-2">
+            <DrawerGroup title="Services" defaultOpen>
               {SERVICES_NAV.map((item) => (
-                <li key={item.to}>
-                  <Link
-                    to={item.to}
-                    onClick={() => setOpen(false)}
-                    className="flex min-h-11 items-center font-display text-xl text-fg no-underline"
-                  >
-                    {item.label}
-                  </Link>
-                </li>
+                <Link
+                  key={item.to}
+                  to={item.to}
+                  onClick={() => setOpen(false)}
+                  className={DRAWER_LINK}
+                >
+                  {item.label}
+                </Link>
               ))}
-            </ul>
-          </div>
-          {NAV.map((item) => (
-            <Link
-              key={item.labelKey}
-              to={item.to}
-              hash={navHash(item)}
-              hashScrollIntoView
-              onClick={() => setOpen(false)}
-              className="flex min-h-12 items-center border-b border-border no-underline"
-            >
-              {item.badge ? (
-                <span className="badge-glow bg-accent px-3 py-1 font-mono text-xl tracking-wide text-accent-fg">
-                  {t(item.labelKey as DictKey)}
-                </span>
-              ) : (
-                <span className="font-display text-2xl text-fg">{t(item.labelKey as DictKey)}</span>
-              )}
+            </DrawerGroup>
+            <Link to="/mandata" onClick={() => setOpen(false)} className={cn(DRAWER_LINK, "border-b border-border font-medium")}>
+              {t("mandataNav")}
             </Link>
-          ))}
-          <a
-            href="https://atlas.barncops.in/elections/"
-            onClick={() => setOpen(false)}
-            className="flex min-h-12 items-center border-b border-border font-display text-2xl text-fg no-underline"
-          >
-            {t("electionAtlas")}
-          </a>
-          <a
-            href="https://atlas.barncops.in/ask-sarathi/"
-            onClick={() => setOpen(false)}
-            className="flex min-h-12 items-center border-b border-border font-display text-2xl text-fg no-underline"
-          >
-            {t("atlasAsk")}
-          </a>
-          <a
-            href={ATLAS_DELIMITATION_BILL.href}
-            onClick={() => setOpen(false)}
-            className="flex min-h-12 items-center border-b border-border font-display text-2xl text-fg no-underline"
-          >
-            {ATLAS_DELIMITATION_BILL.label}
-          </a>
-          <RosterLink
-            onOpen={() => setOpen(false)}
-            className="flex min-h-12 items-center border-b border-border text-left font-display text-2xl text-fg no-underline"
-          >
-            {t("roster")}
-          </RosterLink>
-          <div className="mt-6 flex items-center justify-between gap-3">
+            <DrawerGroup title={t("electionAtlas")}>
+              {ATLAS_NAV.map((item) => (
+                <a key={item.href} href={item.href} onClick={() => setOpen(false)} className={DRAWER_LINK}>
+                  {item.label}
+                </a>
+              ))}
+            </DrawerGroup>
+            <Link to="/insights" onClick={() => setOpen(false)} className={cn(DRAWER_LINK, "border-b border-border font-medium")}>
+              {t("insights")}
+            </Link>
+            <RosterLink
+              onOpen={() => setOpen(false)}
+              className={cn(DRAWER_LINK, "border-b border-border font-medium")}
+            >
+              {t("roster")}
+            </RosterLink>
+            <DrawerGroup title="Company">
+              {COMPANY_NAV.map((item) => (
+                <Link
+                  key={item.to}
+                  to={item.to}
+                  onClick={() => setOpen(false)}
+                  className={DRAWER_LINK}
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </DrawerGroup>
+          </div>
+          <div className="mt-6 flex items-center justify-between gap-3 border-t border-border pt-4">
             <LangToggle />
             <Button asChild>
               <Link to="/contact" onClick={() => setOpen(false)}>
@@ -243,8 +231,25 @@ export function SiteHeader({ compact = false }: { compact?: boolean }) {
   );
 }
 
-const MENU_ITEM =
-  "block px-4 py-2.5 text-sm text-slate-700 no-underline transition-colors duration-150 hover:bg-slate-200/60 hover:text-slate-950";
+function DrawerGroup({
+  title,
+  children,
+  defaultOpen = false,
+}: {
+  title: string;
+  children: ReactNode;
+  defaultOpen?: boolean;
+}) {
+  return (
+    <details className="border-b border-border" open={defaultOpen || undefined}>
+      <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between text-lg font-medium text-fg [&::-webkit-details-marker]:hidden">
+        {title}
+        <ChevronDown className="size-4 shrink-0 opacity-70" aria-hidden />
+      </summary>
+      <div className="space-y-1 pb-3 pl-2">{children}</div>
+    </details>
+  );
+}
 
 /** Disclosure menu; the links stay in the SSR HTML (only hidden) so crawlers see them. */
 function NavMenu({
@@ -282,7 +287,13 @@ function NavMenu({
   };
 
   return (
-    <div ref={root} className="relative" onBlur={onBlur}>
+    <div
+      ref={root}
+      className="relative"
+      onBlur={onBlur}
+      onMouseEnter={() => setOpen(true)}
+      onMouseLeave={() => setOpen(false)}
+    >
       <button
         type="button"
         aria-expanded={open}
@@ -296,8 +307,8 @@ function NavMenu({
           aria-hidden
         />
       </button>
-      <div id={id} className={cn("absolute left-0 top-full mt-3", open ? "block" : "hidden")}>
-        <ul className="w-72 border border-slate-300/80 bg-slate-50 py-2 shadow-[0_8px_30px_rgba(11,31,58,0.12)]">
+      <div id={id} className={cn("absolute left-0 top-full mt-3 min-w-[260px]", open ? "block" : "hidden")}>
+        <ul className="border border-slate-300/80 bg-slate-50 py-2 shadow-[0_8px_30px_rgba(11,31,58,0.12)]">
           {children(() => setOpen(false))}
         </ul>
       </div>

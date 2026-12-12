@@ -164,6 +164,10 @@ export const politicalConsulting: ServicePageCopy = {
           kind: "p",
           text: "Most seats are not won across the whole constituency. They are won in a set of booths where turnout, a small swing or one community moves the margin. That is why we built the [Barnstorm Election Atlas](https://atlas.barncops.in/) — every Lok Sabha and Vidhan Sabha result since 1952 — and [Ask Sarathi](https://atlas.barncops.in/ask-sarathi/), which answers election questions in plain English or Hindi. Every recommendation we make starts from that evidence.",
         },
+        {
+          kind: "p",
+          text: "For the next cycle, start with the [2027 elections](https://atlas.barncops.in/upcoming/) calendar and the [Delimitation 2026](https://atlas.barncops.in/delimitation/) seat scenarios — both change how a state is fought before the first booth list is printed.",
+        },
       ],
     },
     {
@@ -414,6 +418,10 @@ export const electionCampaignManagement: ServicePageCopy = {
         {
           kind: "p",
           text: "The booth file should not reset on counting day. With [Mandata AI](/mandata), the same households and booths carry Jan-Sunwai grievances, citizen outreach and MPLADS / MLACDS tracking once the seat is won. Want to understand a seat's history first? Explore it on the [Election Atlas](https://atlas.barncops.in/) or [Ask Sarathi](https://atlas.barncops.in/ask-sarathi/).",
+        },
+        {
+          kind: "p",
+          text: "Two early 2027 calendars we already track for race command: [Uttar Pradesh 2027](https://atlas.barncops.in/upcoming/uttar-pradesh-2027/) and [Punjab 2027](https://atlas.barncops.in/upcoming/punjab-2027/).",
         },
       ],
     },
