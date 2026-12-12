@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { AssemblyMarquee } from "@/components/firm/assembly-marquee";
 import { IndiaFootprint } from "@/components/map/india-footprint";
+import { Rich } from "@/components/firm/rich-text";
 import { IMPACT } from "@/lib/content/firm";
 import { cn } from "@/lib/cn";
 import { useT } from "@/lib/i18n";
@@ -42,7 +43,7 @@ export function ImpactWall({ intro = true }: { intro?: boolean }) {
             <p className="eyebrow">{t("footprintKicker")}</p>
             <h2 className="type-section mt-3 max-w-4xl text-fg">{t("impactSeoTitle")}</h2>
             <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
-              {t("impactLede")}
+              <Rich text={t("impactLede")} />
             </p>
           </>
         ) : null}
@@ -75,7 +76,9 @@ export function ImpactWall({ intro = true }: { intro?: boolean }) {
 
       <div className="border-t border-border bg-surface">
         <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-10 sm:flex-row sm:items-center sm:justify-between sm:px-6 sm:py-12">
-          <p className="max-w-2xl text-base leading-relaxed text-fg">{t("impactBanner")}</p>
+          <p className="max-w-2xl text-base leading-relaxed text-fg">
+            <Rich text={t("impactBanner")} />
+          </p>
           <Button asChild variant="accent" size="lg" className="badge-glow shrink-0">
             <Link to="/mandata">{t("impactCta")}</Link>
           </Button>

@@ -7,6 +7,8 @@ import { FaqBlock } from "@/components/firm/faq-block";
 import { CloseCta } from "@/components/firm/close-cta";
 import { MandateFile } from "@/components/firm/mandate-file";
 import { ReadMore, firstTwoSentences } from "@/components/firm/read-more";
+import { PhotoCard } from "@/components/firm/photo-card";
+import { PHOTOS } from "@/lib/content/photos";
 import { ENGAGEMENTS, SERVICES } from "@/lib/content/services";
 import { CASES } from "@/lib/content/cases";
 import { ADVISORY_FAQS } from "@/lib/content/faqs";
@@ -57,14 +59,11 @@ function Advisory() {
         title={t("advisoryHeroTitle")}
         lede={t("advisoryHeroLede")}
         media={
-          <img
-            src="/images/field/advisory-desk.jpg"
-            alt="War-room briefing over constituency maps"
-            className="h-auto w-full rounded-xl object-cover shadow-2xl"
-            width={1600}
-            height={756}
-            loading="eager"
-            fetchPriority="high"
+          <PhotoCard
+            photo={PHOTOS.briefingShivraj}
+            sizes="(min-width: 1024px) 50vw, calc(100vw - 48px)"
+            eager
+            className="mx-auto"
           />
         }
       >
@@ -325,7 +324,7 @@ function DeskSection({
   return (
     <section id={id} className="scroll-mt-16 border-b border-border">
       <div className="mx-auto grid max-w-7xl lg:grid-cols-2">
-        <div className={flip ? "lg:order-2" : undefined}>{mock}</div>
+        <div className={flip ? "min-w-0 lg:order-2" : "min-w-0"}>{mock}</div>
         <div className="flex flex-col justify-center relative z-10 px-6 py-16 md:px-12 md:py-24">
           <p className="eyebrow">{kicker}</p>
           <h2 className="type-section mt-3 text-fg">{title}</h2>

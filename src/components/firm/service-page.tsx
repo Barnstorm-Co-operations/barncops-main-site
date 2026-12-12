@@ -1,8 +1,8 @@
-import { Fragment, type ReactNode } from "react";
-import { Link } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 import { WhatsAppCta } from "@/components/contact/whatsapp-cta";
 import { FaqBlock } from "@/components/firm/faq-block";
 import { PageHero } from "@/components/layout/page-hero";
+import { CopyLink, Rich } from "@/components/firm/rich-text";
 import { Button } from "@/components/ui/button";
 import type { ServiceBlock, ServicePageCopy } from "@/lib/content/service-pages";
 import { breadcrumbJsonLd, faqJsonLd, jsonLdScript, pageHead, serviceJsonLd } from "@/lib/seo";
@@ -30,7 +30,7 @@ export function servicePageHead(copy: ServicePageCopy) {
   };
 }
 
-export function ServicePage({ copy }: { copy: ServicePageCopy }) {
+export function ServicePage({ copy, feature }: { copy: ServicePageCopy; feature?: ReactNode }) {
   const [primary, ...secondary] = copy.hero.ctas;
   return (
     <main>
@@ -58,6 +58,12 @@ export function ServicePage({ copy }: { copy: ServicePageCopy }) {
           ))}
         </div>
       </PageHero>
+
+      {feature ? (
+        <section className="border-b border-border">
+          <div className="relative z-10 mx-auto max-w-7xl px-6 py-12 md:px-12 md:py-16">{feature}</div>
+        </section>
+      ) : null}
 
       {copy.sections.map((section) => (
         <section key={section.title} className="border-b border-border">
@@ -178,72 +184,4 @@ function Block({ block }: { block: ServiceBlock }) {
         </div>
       );
   }
-}
-
-const INLINE = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g;
-
-/** Renders the copy's inline markdown: **bold** and [label](href). */
-function Rich({ text }: { text: string }) {
-  const out: ReactNode[] = [];
-  let last = 0;
-  for (const m of text.matchAll(INLINE)) {
-    const at = m.index ?? 0;
-    if (at > last) out.push(text.slice(last, at));
-    if (m[1] !== undefined) {
-      out.push(
-        <strong key={at} className="font-medium text-slate-100">
-          <Rich text={m[1]} />
-        </strong>,
-      );
-    } else {
-      out.push(
-        <CopyLink
-          key={at}
-          href={m[3]}
-          className="text-slate-100 underline underline-offset-4 hover:text-white"
-        >
-          {m[2]}
-        </CopyLink>,
-      );
-    }
-    last = at + m[0].length;
-  }
-  if (last < text.length) out.push(text.slice(last));
-  return (
-    <>
-      {out.map((node, i) => (
-        <Fragment key={i}>{node}</Fragment>
-      ))}
-    </>
-  );
-}
-
-function CopyLink({
-  href,
-  className,
-  children,
-}: {
-  href: string;
-  className?: string;
-  children: ReactNode;
-}) {
-  if (/^https?:\/\//.test(href)) {
-    return (
-      <a href={href} className={className}>
-        {children}
-      </a>
-    );
-  }
-  if (href === "/contact") {
-    return (
-      <Link to="/contact" search={{ need: "advisory" }} className={className}>
-        {children}
-      </Link>
-    );
-  }
-  return (
-    <Link to={href as "/"} className={className}>
-      {children}
-    </Link>
-  );
 }

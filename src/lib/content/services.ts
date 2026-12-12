@@ -7,7 +7,7 @@ export const SERVICES = [
       "Political strategy consulting written as a document a booth agent can execute and a principal can remember.",
     does: "Win-number architecture, coalition math, contrast, surrogate discipline, and one-page Friday memos for principals.",
     for: "Candidates and party leadership who need election campaign consulting, not a slogan workshop.",
-    improves: "Whether the next 72 hours have a line the field can argue with — and whether the war-room is still improvising.",
+    improves: "Whether the next 72 hours have a line the field can argue with, and whether the war-room is still improvising.",
     details: [
       "Win-number architecture and coalition math",
       "Narrative spine, contrast, and permission structures",
@@ -22,7 +22,7 @@ export const SERVICES = [
     summary:
       "Booth management strategy at the grain of the actual roll: universes, scripts, quality, and nightly reconciliation.",
     does: "Booth universe design against the roll, turf quality, persuasion sequenced before turnout, booth micro-targeting.",
-    for: "Campaigns that treat booth-level intelligence as the unit of the race, not a ground-team folklore file.",
+    for: "Campaigns that plan around booth-level intelligence and keep it as a written booth record.",
     improves: "ID quality, walkable turf, and whether Monday morning still matches the sheet the booth agent is holding.",
     details: [
       "Booth universe design against the actual roll",
@@ -36,9 +36,9 @@ export const SERVICES = [
     kicker: "03",
     title: "Digital perception & social command",
     summary:
-      "Political campaign analytics and rapid response on a 72-hour clock, written back to the booth file — not a content calendar.",
+      "Political campaign analytics and rapid response on a 72-hour cycle, recorded back into the booth file.",
     does: "Perception audits, opposition books, short-form testing with a kill criterion, rapid-response desks.",
-    for: "Principals whose digital command must survive contact with a roll, not just a reel.",
+    for: "Leaders who want their digital campaign checked against booth-level voter data.",
     improves: "Whether a stale claim dies before it hardens, and whether digital output maps to booths.",
     details: [
       "Qualitative and tracker programs",
@@ -54,7 +54,7 @@ export const SERVICES = [
     summary:
       "Political war-room management for the last thirty days: named decision rights, rapid response, one Friday memo.",
     does: "War-room cadence, paid and earned as one channel, crisis protocols with named decision rights.",
-    for: "Races that need a room that runs, not a war-room photograph.",
+    for: "Races that need a war-room that works every day.",
     improves: "Decision rights, response time, and whether the last month is logistics or panic.",
     details: [
       "War-room operating cadence",
@@ -70,7 +70,7 @@ export const SERVICES = [
     summary:
       "Political outreach operations treated as a single system — lists, creative, conversion, write-back to the constituency graph.",
     does: "Acquisition, nurture, conversion architecture, relational programs, integration with the Mandata.ai graph.",
-    for: "Campaigns and parties that need outreach with write-back, not a vendor stack held together by screenshots.",
+    for: "Campaigns and parties that need voter outreach where every contact is recorded back to the booth file.",
     improves: "Whether a digital contact becomes a household in the file.",
     details: [
       "Acquisition, nurture, and conversion architecture",
@@ -105,7 +105,7 @@ export const ENGAGEMENTS = [
     includes:
       "Full advisory seat: narrative strategy, booth design, digital perception, political war-room management, and a Mandata.ai instance when the graph must persist.",
     choose:
-      "Choose this when the clock is real and the theory of the race does not yet exist — or the last ninety days need named command.",
+      "Choose this when the clock is real and the theory of the race does not yet exist, or the last ninety days need named command.",
     body: "A full advisory seat: strategy, booth design, perception, war-room, and a Mandata.ai instance. For campaigns that need a room and a map at once.",
   },
   {
@@ -125,7 +125,7 @@ export const ENGAGEMENTS = [
     includes:
       "Mandata.ai under your operators: constituency graph, grievance workflows, citizen connect, fund tracking, access control, nightly briefing.",
     choose:
-      "Choose this when you already have a room and need a constituency operating system underneath it — not another visiting consultant.",
+      "Choose this when you already have a team and need a constituency management system to support it.",
     body: "Mandata.ai for campaigns, parties, and public offices that already have a consulting bench and need the graph underneath it.",
   },
 ] as const;

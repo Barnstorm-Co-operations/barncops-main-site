@@ -19,7 +19,7 @@ export function BriefMock({ className }: { className?: string }) {
         <div className="bg-[#0a192f] p-4 sm:col-span-7">
           <p className="eyebrow">Theory of the race</p>
           <p className="mt-3 font-display text-xl tracking-tight text-fg">
-            Permission to govern — not a slogan.
+            Permission to govern, not a slogan.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-muted">
             Contrast is they talk, we deliver. The booth already knows the line. Repeat it until

@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Rich } from "@/components/firm/rich-text";
 import { cn } from "@/lib/cn";
 
 export function PageHero({
@@ -28,7 +29,9 @@ export function PageHero({
           <p className="eyebrow">{kicker}</p>
           <h1 className="type-page mt-4 max-w-4xl text-slate-100">{title}</h1>
           {lede ? (
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">{lede}</p>
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
+              <Rich text={lede} />
+            </p>
           ) : null}
           {children}
         </div>

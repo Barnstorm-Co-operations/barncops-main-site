@@ -2,7 +2,7 @@ export const MODULES = [
   {
     id: "graph",
     title: "Constituency graph",
-    body: "Booths, households, and institutions as a living constituency intelligence layer — not a CSV that went stale on Friday.",
+    body: "Booths, households and local institutions in one constituency intelligence record that field teams keep updated.",
     who: "Campaign desks, constituency offices, party operations teams.",
     improves: "A single operating picture: who lives where, which booth, which grievance, which sanctioned work.",
   },
@@ -16,7 +16,7 @@ export const MODULES = [
   {
     id: "connect",
     title: "Citizen connect",
-    body: "A citizen connect platform against the graph: permissioned outreach for presence, scheme camps, and household contact — not a blast list.",
+    body: "Permission-based voter outreach for visits, scheme camps and household contact, linked to the booth and household record.",
     who: "Communications and field, under role-based send rights.",
     improves: "Outreach that can be audited, scoped to a universe, and revoked.",
   },
@@ -32,7 +32,7 @@ export const MODULES = [
     title: "Booth intelligence",
     body: "Booth-level intelligence: net favorability, turnout, and weekly contacts at booth grain, with nightly field write-back.",
     who: "Campaign command and sitting offices that still think in booths.",
-    improves: "Which booths moved — and what to do before noon.",
+    improves: "Which booths moved, and what to do before noon.",
   },
   {
     id: "briefing",
@@ -47,7 +47,7 @@ export const OS_STATS = [
   {
     label: "Citizens on licensed instances",
     value: "18.2M",
-    def: "Households and electors currently on licensed Mandata.ai instances in the sample operating set — not a national claim.",
+    def: "Households and electors currently on licensed Mandata AI instances in the sample operating set. This is not a national figure.",
   },
   {
     label: "Median Jan-Sunwai first response",
@@ -74,7 +74,7 @@ export const PLATFORM_WHO = {
     },
     {
       title: "Sitting MLAs",
-      body: "MLA constituency management at assembly grain — MLACDS tracking, grievance workflows, presence against the map.",
+      body: "MLA constituency management at assembly grain: MLACDS tracking, grievance workflows, presence against the map.",
     },
     {
       title: "Constituency offices",
@@ -82,7 +82,7 @@ export const PLATFORM_WHO = {
     },
     {
       title: "Party operations teams",
-      body: "A political operations platform for India: common graph, named access, audit trail — under the party’s own bench.",
+      body: "A political operations platform for India: common graph, named access, audit trail, under the party’s own bench.",
     },
     {
       title: "Campaign command structures",
@@ -100,7 +100,7 @@ export const PLATFORM_WHO = {
     },
     {
       title: "बैठे विधायक",
-      body: "विधानसभा स्तर पर विधायक क्षेत्रीय प्रबंधन — MLACDS ट्रैकिंग, शिकायत वर्कफ़्लो, मानचित्र के विरुद्ध उपस्थिति।",
+      body: "विधानसभा स्तर पर विधायक क्षेत्रीय प्रबंधन: MLACDS ट्रैकिंग, शिकायत वर्कफ़्लो, मानचित्र के विरुद्ध उपस्थिति।",
     },
     {
       title: "क्षेत्रीय कार्यालय",
@@ -108,7 +108,7 @@ export const PLATFORM_WHO = {
     },
     {
       title: "पार्टी ऑपरेशन्स टीमें",
-      body: "भारत के लिए राजनीतिक ऑपरेशन्स प्लेटफ़ॉर्म: साझा ग्राफ़, नामित पहुँच, ऑडिट ट्रेल — पार्टी की अपनी बेंच के नीचे।",
+      body: "भारत के लिए राजनीतिक ऑपरेशन्स प्लेटफ़ॉर्म: साझा ग्राफ़, नामित पहुँच, ऑडिट ट्रेल, पार्टी की अपनी बेंच के नीचे।",
     },
     {
       title: "अभियान कमांड संरचनाएँ",
