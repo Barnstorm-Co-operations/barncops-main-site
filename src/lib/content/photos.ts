@@ -81,7 +81,7 @@ export const PHOTOS = {
     widths: [420],
     width: 420,
     height: 315,
-    alt: "Two-day political social media training workshop for state team in Mumbai, 2019",
+    alt: "Two-day political social media training workshop for a state team in Mumbai, 2019",
     caption: {
       en: "Two-day state social media training workshop, Mumbai · 2019",
       hi: "दो दिवसीय राज्य सोशल मीडिया प्रशिक्षण कार्यशाला, मुंबई · 2019",
@@ -99,14 +99,14 @@ export const PHOTOS = {
     },
   },
   panipatPi: {
-    src: "/images/team/panipat-pi-meeting-2024",
+    src: "/images/team/panipat-pi-meeting-2022",
     widths: [380],
     width: 380,
     height: 214,
-    alt: "Political Intelligence meeting with Parmod Kumar Vij and constituency team ahead of the 2024 Haryana Assembly Election",
+    alt: "Political Intelligence meeting with MLA Parmod Kumar Vij and constituency team in Panipat City, 2022",
     caption: {
-      en: "Political Intelligence (PI) meeting ahead of Haryana Assembly Election, Panipat City · 2024",
-      hi: "हरियाणा विधानसभा चुनाव से पहले पॉलिटिकल इंटेलिजेंस (PI) बैठक, पानीपत सिटी · 2024",
+      en: "Political Intelligence (PI) meeting with MLA Parmod Kumar Vij and constituency team, Panipat City · 2022",
+      hi: "विधायक परमोद कुमार विज और क्षेत्रीय टीम के साथ पॉलिटिकल इंटेलिजेंस (PI) बैठक, पानीपत सिटी · 2022",
     },
   },
   rahulTeam: {
@@ -137,8 +137,8 @@ export const PHOTO_SECTIONS = {
   en: {
     groundKicker: "Field work",
     groundTitle: "On the ground",
-    multiCycleKicker: "Panipat City, Haryana",
-    multiCycleTitle: "Multi-cycle constituency work",
+    multiCycleKicker: "Haryana",
+    multiCycleTitle: "Years of constituency work, Panipat City",
     crossPartyKicker: "Campaign history",
     crossPartyTitle: "National campaign work",
     teamKicker: "The team",
@@ -147,8 +147,8 @@ export const PHOTO_SECTIONS = {
   hi: {
     groundKicker: "फ़ील्ड कार्य",
     groundTitle: "ज़मीन पर",
-    multiCycleKicker: "पानीपत सिटी, हरियाणा",
-    multiCycleTitle: "कई चुनाव चक्रों में क्षेत्रीय काम",
+    multiCycleKicker: "हरियाणा",
+    multiCycleTitle: "पानीपत सिटी में वर्षों का क्षेत्रीय काम",
     crossPartyKicker: "अभियान इतिहास",
     crossPartyTitle: "राष्ट्रीय अभियानों में काम",
     teamKicker: "टीम",
