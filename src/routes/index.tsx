@@ -325,7 +325,7 @@ function Home() {
                   href={item.href}
                   className="text-sm text-slate-200 no-underline hover:text-white"
                 >
-                  {item.label}
+                  {item.label.replace(/ 2027$/, " election 2027")}
                 </a>
               </li>
             ))}

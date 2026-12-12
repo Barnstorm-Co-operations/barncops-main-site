@@ -1,7 +1,12 @@
 import { Link } from "@tanstack/react-router";
 import { Mark, Wordmark } from "@/components/layout/mark";
-import { ATLAS_2027, ATLAS_DELIMITATION, FOOTER_NAV, SERVICE_PAGES } from "@/lib/content/nav";
+import {
+  ATLAS_2027,
+  ATLAS_DELIMITATION,
+  FOOTER_NAV,
+} from "@/lib/content/nav";
 import { BHOPAL_ADDRESS_TEXT, FIRM, SOCIAL } from "@/lib/content/firm";
+import { ROSTER_EMAIL } from "@/lib/content/roster";
 import { useT, type DictKey } from "@/lib/i18n";
 
 export function SiteFooter() {
@@ -9,7 +14,7 @@ export function SiteFooter() {
   return (
     <footer className="border-t border-border bg-surface">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12">
-        <div className="lg:col-span-4">
+        <div className="lg:col-span-3">
           <div className="flex items-center gap-2">
             <Mark className="h-8 w-10" />
             <Wordmark />
@@ -21,14 +26,6 @@ export function SiteFooter() {
           <address className="mt-3 max-w-sm text-sm not-italic leading-relaxed text-muted">
             <span className="text-fg">{t("bhopalOffice")}:</span> {BHOPAL_ADDRESS_TEXT}
           </address>
-          <p className="mt-4">
-            <Link
-              to="/shubh-tiwari"
-              className="text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
-            >
-              Founder: Shubh Tiwari
-            </Link>
-          </p>
           <p className="eyebrow mt-8">{t("social")}</p>
           <ul className="mt-4 flex items-center gap-2">
             {SOCIAL.map((s) => (
@@ -47,58 +44,61 @@ export function SiteFooter() {
           </ul>
         </div>
 
-        <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-8 lg:grid-cols-5">
-          <nav aria-label="Services">
-            <p className="eyebrow">Services</p>
+        <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-9 lg:grid-cols-5">
+          <FooterLinks title="Services" items={FOOTER_NAV.services} />
+          <div>
+            <FooterLinks title="Mandata AI" items={FOOTER_NAV.mandata} />
+          </div>
+          <div>
+            <p className="eyebrow">{t("atlasCol")}</p>
             <ul className="mt-4 space-y-2">
-              {SERVICE_PAGES.map((item) => (
+              {FOOTER_NAV.atlas.map((item) => (
+                <li key={item.href}>
+                  <a
+                    href={item.href}
+                    className="text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+              {ATLAS_2027.map((item) => (
+                <li key={item.href}>
+                  <a
+                    href={item.href}
+                    className="text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <FooterLinks title="Company" items={FOOTER_NAV.company} />
+            <p className="mt-2 text-sm text-muted">
+              Hiring:{" "}
+              <a
+                href={`mailto:${ROSTER_EMAIL}`}
+                className="text-muted no-underline transition-colors duration-150 hover:text-fg"
+              >
+                {ROSTER_EMAIL}
+              </a>
+            </p>
+          </div>
+          <div>
+            <p className="eyebrow">{t("legal")}</p>
+            <ul className="mt-4 space-y-2">
+              {FOOTER_NAV.legal.map((item) => (
                 <li key={item.to}>
                   <Link
                     to={item.to}
                     className="text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
                   >
-                    {item.label}
+                    {t(item.labelKey as DictKey)}
                   </Link>
                 </li>
               ))}
-            </ul>
-          </nav>
-          <FooterCol title={t("practice")} items={FOOTER_NAV.practice} />
-          <FooterCol title={t("atlasCol")} items={FOOTER_NAV.atlas} />
-          <div>
-            <FooterCol title={t("firm")} items={FOOTER_NAV.firm} />
-            <Link
-              to="/roster"
-              className="mt-2 inline-block text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
-            >
-              {t("rosterCareers")}
-            </Link>
-            <Link
-              to="/media"
-              className="mt-2 block text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
-            >
-              Media
-            </Link>
-          </div>
-          <div>
-            <p className="eyebrow">{t("legal")}</p>
-            <ul className="mt-4 space-y-2">
-              <li>
-                <Link
-                  to="/privacy"
-                  className="text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
-                >
-                  {t("privacy")}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/terms"
-                  className="text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
-                >
-                  {t("terms")}
-                </Link>
-              </li>
               <li>
                 <a
                   href="/llms.txt"
@@ -118,7 +118,7 @@ export function SiteFooter() {
           className="mx-auto max-w-7xl px-4 py-8 sm:px-6"
         >
           <p className="eyebrow">Election Atlas: 2027 elections</p>
-          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+          <ul className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
             {[...ATLAS_2027, ATLAS_DELIMITATION].map((item) => (
               <li key={item.href}>
                 <a
@@ -143,7 +143,7 @@ export function SiteFooter() {
               to="/mandata"
               className="text-subtle no-underline transition-colors duration-150 hover:text-fg"
             >
-              {FIRM.product} by BarnCops
+              Mandata AI by BarnCops
             </Link>
           </p>
         </div>
@@ -152,39 +152,38 @@ export function SiteFooter() {
   );
 }
 
-function FooterCol({
+function FooterLinks({
   title,
   items,
 }: {
   title: string;
-  items: readonly { labelKey: string; to?: string; href?: string }[];
+  items: readonly { label: string; to?: string; href?: string }[];
 }) {
-  const t = useT();
   return (
-    <div>
+    <nav aria-label={title}>
       <p className="eyebrow">{title}</p>
       <ul className="mt-4 space-y-2">
         {items.map((item) => (
-          <li key={item.labelKey}>
+          <li key={item.to ?? item.href ?? item.label}>
             {item.href ? (
               <a
                 href={item.href}
                 className="text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
               >
-                {t(item.labelKey as DictKey)}
+                {item.label}
               </a>
             ) : (
               <Link
                 to={item.to ?? "/"}
                 className="text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
               >
-                {t(item.labelKey as DictKey)}
+                {item.label}
               </Link>
             )}
           </li>
         ))}
       </ul>
-    </div>
+    </nav>
   );
 }
 

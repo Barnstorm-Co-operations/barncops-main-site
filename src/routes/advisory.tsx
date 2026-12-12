@@ -90,6 +90,16 @@ function Advisory() {
                 <p>{firstTwoSentences(t("advisoryBody1")).extra}</p>
               ) : null}
               <p>{t("advisoryBody2")}</p>
+              <p>
+                Seat maps after the Second Bill are tracked on the{" "}
+                <a
+                  href="https://atlas.barncops.in/delimitation/bill-2026/"
+                  className="text-slate-100 underline decoration-white/30 underline-offset-4 hover:decoration-white"
+                >
+                  Delimitation Bill 2026 tracker
+                </a>
+                .
+              </p>
             </ReadMore>
           </div>
         </div>

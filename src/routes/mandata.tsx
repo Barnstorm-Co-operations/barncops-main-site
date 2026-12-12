@@ -107,6 +107,16 @@ function Mandata() {
           <p className="eyebrow">{t("platformWhoKicker")}</p>
           <h2 className="type-section mt-3 max-w-3xl text-fg">{t("platformWhoTitle")}</h2>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">{t("platformWhoLede")}</p>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
+            For seat history and live election questions before a deployment, use{" "}
+            <a
+              href="https://atlas.barncops.in/ask-sarathi/"
+              className="text-fg underline decoration-border underline-offset-4 hover:decoration-fg"
+            >
+              Ask Sarathi
+            </a>
+            .
+          </p>
           <div className="mt-10 grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
             {who.map((item) => (
               <article key={item.title} className="bg-bg p-6">
