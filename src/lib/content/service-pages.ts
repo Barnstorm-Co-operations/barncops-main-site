@@ -41,7 +41,7 @@ export const politicalConsulting: ServicePageCopy = {
   h1: "Political consulting company in India, built on booth-level data",
   hero: {
     paragraphs: [
-      "BarnCops (Barnstorm Co-operations) is a political consulting firm based in Bhopal, with studios in New Delhi and Hyderabad. It is led by founder and director [Shubh Tiwari](/shubh-tiwari), who has 13+ years in elections and political communication. Since 2019 we have worked with candidates, sitting MLAs and MPs, and party units on political strategy, booth-level intelligence, digital perception and war-room management — and, after the result, on running the constituency.",
+      "BarnCops (Barnstorm Co-operations) is a political consulting firm based in Bhopal, with studios in New Delhi and Hyderabad. It is led by founder and director [Shubh Tiwari](/shubh-tiwari), who has 13+ years in elections and political communication. Since 2019 we have worked with candidates, sitting MLAs and MPs, and party units on political strategy, booth-level intelligence, digital perception and war-room management, and, after the result, on running the constituency.",
     ],
     stats:
       "Since 2019 · 10+ states · 35+ parliamentary constituencies · 200+ assembly segments · 90 million+ elector records processed",
@@ -69,7 +69,7 @@ export const politicalConsulting: ServicePageCopy = {
           items: [
             "**Where do I stand today?** A seat diagnosis built from past results, booth-wise vote shares, turnout and the local issue map. Our [Election Atlas](https://atlas.barncops.in/) holds every Lok Sabha and Vidhan Sabha result since 1952, so the diagnosis starts from the full record of your seat.",
             "**Which voters and booths decide this seat?** Booth universes built against the actual electoral roll, and the set of booths where the margin is really decided.",
-            "**What is the line?** The theory of the race — win number, contrast, and a message the field can repeat — written on one page so a principal can remember it and a booth agent can execute it.",
+            "**What is the line?** The theory of the race (win number, contrast, and a message the field can repeat), written on one page so a principal can remember it and a booth agent can execute it.",
             "**Who does what, every day?** A war room with named decision rights, a rapid-response desk and a weekly decision memo for the principal.",
             "**What happens after counting day?** A plan to govern and stay visible, so the next election does not start from zero.",
           ],
@@ -85,7 +85,7 @@ export const politicalConsulting: ServicePageCopy = {
             "**1. Confidential intake.** You send a brief: geography, timeline, who is in the room and whether you need advisory, [Mandata AI](/mandata) or both.",
             "**2. Strategic diagnostic.** A director reads it. If there is no fit, we say so. If there is, we name the problem in operating terms.",
             "**3. Mandate definition.** A 30-minute principals-only call, then a one-page proposal.",
-            "**4. Operating cadence.** Decision rights, the weekly memo, nightly booth write-back and — if licensed — a Mandata AI instance under named roles.",
+            "**4. Operating cadence.** Decision rights, the weekly memo, nightly booth write-back and (if licensed) a Mandata AI instance under named roles.",
             "**5. Embedded execution.** A named strategic chair sits in your war room for the length of the mandate. Principals get the next 72 hours, not an archive.",
           ],
         },
@@ -97,12 +97,12 @@ export const politicalConsulting: ServicePageCopy = {
         {
           kind: "ul",
           items: [
-            "**Narrative strategy** — win-number architecture, coalition math, contrast and surrogate discipline.",
-            "**Booth-level intelligence** — booth universes against the roll, walkable turf, persuasion sequenced before turnout, nightly reconciliation.",
-            "**Digital perception and social command** — perception audits, opposition books, short-form testing and a rapid-response desk on a 72-hour clock. See [political social media management](/political-social-media-management).",
-            "**Ground war room** — named decision rights, paid and earned media run as one channel, crisis protocols. See [election campaign management](/election-campaign-management).",
-            "**Digital organizing** — outreach lists, creative and conversion that write back to the constituency file.",
-            "**Officeholder operations** — Jan-Sunwai, presence and MPLADS / MLACDS tracking for sitting MPs and MLAs.",
+            "**Narrative strategy**: win-number architecture, coalition math, contrast and surrogate discipline.",
+            "**Booth-level intelligence**: booth universes against the roll, walkable turf, persuasion sequenced before turnout, nightly reconciliation.",
+            "**Digital perception and social command**: perception audits, opposition books, short-form testing and a rapid-response desk on a 72-hour clock. See [political social media management](/political-social-media-management).",
+            "**Ground war room**: named decision rights, paid and earned media run as one channel, crisis protocols. See [election campaign management](/election-campaign-management).",
+            "**Digital organizing**: outreach lists, creative and conversion that write back to the constituency file.",
+            "**Officeholder operations**: Jan-Sunwai, presence and MPLADS / MLACDS tracking for sitting MPs and MLAs.",
           ],
         },
       ],
@@ -139,12 +139,12 @@ export const politicalConsulting: ServicePageCopy = {
         {
           kind: "ul",
           items: [
-            "**Bharatiya Janata Party** — campaign engineering partner; **BJP Madhya Pradesh** (ground war room and booth file) and **BJP Jammu & Kashmir** (strategic campaign architecture)",
-            "**Indian Youth Congress** — the Haath Uthao national youth mobilisation in the 2019 Lok Sabha election",
-            "**Shri Shivraj Singh Chouhan** — narrative command and high-frequency media sentiment analysis during critical electoral phases",
-            "**Panipat City (Haryana)** — two-cycle urban campaign command with a tracking layer later productised as Mandata AI",
-            "**Adarsh Nagar (Delhi)** — booth micro-targeting that tied social media to ground work",
-            "**Jammu & Kashmir** — an opposition war room across 25 target assembly seats",
+            "**Bharatiya Janata Party**: campaign engineering partner; **BJP Madhya Pradesh** (ground war room and booth file) and **BJP Jammu & Kashmir** (strategic campaign architecture)",
+            "**Indian Youth Congress**: the Haath Uthao national youth mobilisation in the 2019 Lok Sabha election",
+            "**Shri Shivraj Singh Chouhan**: narrative command and high-frequency media sentiment analysis during critical electoral phases",
+            "**Panipat City (Haryana)**: two-cycle urban campaign command with a tracking layer later productised as Mandata AI",
+            "**Adarsh Nagar (Delhi)**: booth micro-targeting that tied social media to ground work",
+            "**Jammu & Kashmir**: an opposition war room across 25 target assembly seats",
           ],
         },
         {
@@ -153,7 +153,7 @@ export const politicalConsulting: ServicePageCopy = {
         },
         {
           kind: "p",
-          text: "Seats we have worked on include Panipat City, Haryana (two consecutive urban assembly cycles); Adarsh Nagar, Delhi; six Lok Sabha seats in Madhya Pradesh — Bhopal, Indore, Gwalior, Jabalpur, Guna and Vidisha — and selected assembly segments there, including Bhopal Dakshin-Paschim, Bhopal Madhya, Govindpura, Indore-1, Lashkar and Katangi, across the 2018 and 2023 assembly elections and the 2019 and 2024 Lok Sabha elections; and 25 target assembly seats in Jammu & Kashmir.",
+          text: "Seats we have worked on include Panipat City, Haryana (two consecutive urban assembly cycles); Adarsh Nagar, Delhi; six Lok Sabha seats in Madhya Pradesh (Bhopal, Indore, Gwalior, Jabalpur, Guna and Vidisha) and selected assembly segments there, including Bhopal Dakshin-Paschim, Bhopal Madhya, Govindpura, Indore-1, Lashkar and Katangi, across the 2018 and 2023 assembly elections and the 2019 and 2024 Lok Sabha elections; and 25 target assembly seats in Jammu & Kashmir.",
         },
       ],
     },
@@ -162,11 +162,11 @@ export const politicalConsulting: ServicePageCopy = {
       blocks: [
         {
           kind: "p",
-          text: "Most seats are not won across the whole constituency. They are won in a set of booths where turnout, a small swing or one community moves the margin. That is why we built the [Barnstorm Election Atlas](https://atlas.barncops.in/) — every Lok Sabha and Vidhan Sabha result since 1952 — and [Ask Sarathi](https://atlas.barncops.in/ask-sarathi/), which answers election questions in plain English or Hindi. Every recommendation we make starts from that evidence.",
+          text: "Most seats are not won across the whole constituency. They are won in a set of booths where turnout, a small swing or one community moves the margin. That is why we built the [Barnstorm Election Atlas](https://atlas.barncops.in/) (every Lok Sabha and Vidhan Sabha result since 1952) and [Ask Sarathi](https://atlas.barncops.in/ask-sarathi/), which answers election questions in plain English or Hindi. Every recommendation we make starts from that evidence.",
         },
         {
           kind: "p",
-          text: "For the next cycle, start with the [2027 elections](https://atlas.barncops.in/upcoming/) calendar and the [Delimitation 2026](https://atlas.barncops.in/delimitation/) seat scenarios — both change how a state is fought before the first booth list is printed.",
+          text: "For the next cycle, start with the [2027 elections](https://atlas.barncops.in/upcoming/) calendar and the [Delimitation 2026](https://atlas.barncops.in/delimitation/) seat scenarios. Both change how a state is fought before the first booth list is printed.",
         },
       ],
     },
@@ -189,9 +189,9 @@ export const politicalConsulting: ServicePageCopy = {
         {
           kind: "ul",
           items: [
-            "**Race command (90–180 days)** — a full advisory seat for candidates and party units inside a live or coming cycle: narrative strategy, booth design, digital perception, war-room management, and a Mandata AI instance where the file must persist.",
-            "**Governing retainer (12 months)** — for sitting MPs and MLAs: officeholder operations, Jan-Sunwai workflows, MPLADS / MLACDS tracking, citizen connect and the platform.",
-            "**Platform only (annual licence)** — Mandata AI under your own team, for parties and large offices that already have a consulting bench.",
+            "**Race command (90–180 days)**: a full advisory seat for candidates and party units inside a live or coming cycle: narrative strategy, booth design, digital perception, war-room management, and a Mandata AI instance where the file must persist.",
+            "**Governing retainer (12 months)**: for sitting MPs and MLAs: officeholder operations, Jan-Sunwai workflows, MPLADS / MLACDS tracking, citizen connect and the platform.",
+            "**Platform only (annual licence)**: Mandata AI under your own team, for parties and large offices that already have a consulting bench.",
           ],
         },
         {
@@ -312,7 +312,7 @@ export const electionCampaignManagement: ServicePageCopy = {
             ],
             [
               "Digital and social media",
-              "Perception audits, short-form content, rapid response — see [political social media management](/political-social-media-management)",
+              "Perception audits, short-form content, rapid response (see [political social media management](/political-social-media-management))",
             ],
             [
               "Polling day",
@@ -331,7 +331,7 @@ export const electionCampaignManagement: ServicePageCopy = {
       blocks: [
         {
           kind: "p",
-          text: "Surveys and focus groups are a separate, named service. We run them from booth-level surveys down to household and cluster level, and use the findings for issue mapping and voter feedback — so the war room is deciding from field data, not folklore.",
+          text: "Surveys and focus groups are a separate, named service. We run them from booth-level surveys down to household and cluster level, and use the findings for issue mapping and voter feedback, so the war room is deciding from field data, not folklore.",
         },
       ],
     },
@@ -340,7 +340,7 @@ export const electionCampaignManagement: ServicePageCopy = {
       blocks: [
         {
           kind: "p",
-          text: "On polling day we put booth agents on the ground, run a polling-day war room (control room), and give the team our own app to monitor voting at the booth and generate voter slips — a voter ID lookup for the booth team, not an official voter ID.",
+          text: "On polling day we put booth agents on the ground, run a polling-day war room (control room), and give the team our own app to monitor voting at the booth and generate voter slips: a voter ID lookup for the booth team, not an official voter ID.",
         },
       ],
     },
@@ -385,10 +385,10 @@ export const electionCampaignManagement: ServicePageCopy = {
         {
           kind: "ul",
           items: [
-            "**Indian Youth Congress, 2019 Lok Sabha** — the Haath Uthao national youth mobilisation, with a data structure usable at parliamentary-constituency level",
-            "**BJP Madhya Pradesh** — ground war room and booth file",
-            "**Jammu & Kashmir** — an opposition war room across 25 target assembly seats: counter-narrative, media disruption and booth mobilisation as one file",
-            "**Madhya Pradesh** — 6 Lok Sabha seats and 30 assembly segments across the 2018 and 2023 assembly and the 2019 and 2024 Lok Sabha elections",
+            "**Indian Youth Congress, 2019 Lok Sabha**: the Haath Uthao national youth mobilisation, with a data structure usable at parliamentary-constituency level",
+            "**BJP Madhya Pradesh**: ground war room and booth file",
+            "**Jammu & Kashmir**: an opposition war room across 25 target assembly seats: counter-narrative, media disruption and booth mobilisation as one file",
+            "**Madhya Pradesh**: 6 Lok Sabha seats and 30 assembly segments across the 2018 and 2023 assembly and the 2019 and 2024 Lok Sabha elections",
           ],
         },
         {
@@ -497,8 +497,8 @@ export const politicalSocialMediaManagement: ServicePageCopy = {
   h1: "Political social media management for leaders and campaigns",
   hero: {
     paragraphs: [
-      "BarnCops (Barnstorm Co-operations) manages social media and digital perception for MLAs, MPs, candidates and party units. The practice is led by [Shubh Tiwari](/shubh-tiwari), who has 13+ years in elections and political communication. Our content starts from the constituency — the work done, the issues raised, the booths that matter — and the results are written back to the booth file, not left in a monthly reach report.",
-      "Shubh's research on social media management in politics started years ago, around 2013–14, when most campaigns had not yet begun using social media.",
+      "BarnCops (Barnstorm Co-operations) manages social media and digital perception for MLAs, MPs, candidates and party units. The practice is led by [Shubh Tiwari](/shubh-tiwari), who has 13+ years in elections and political communication. Our content starts from the constituency: the work done, the issues raised and the booths that matter. Results are written back to the booth file and are not left in a monthly reach report.",
+      "Shubh's research on social media management in politics started years ago, around 2013–14, before most campaigns had started using social media.",
     ],
     stats: null,
     ctas: [
@@ -515,12 +515,12 @@ export const politicalSocialMediaManagement: ServicePageCopy = {
         {
           kind: "ul",
           items: [
-            "**Social platforms** — Facebook, Instagram, X and YouTube: daily content, short-form video, live coverage and comment management",
-            "**Perception audits** — where the leader stands online today, and the opposition book",
-            "**Sentiment and media monitoring** — high-frequency tracking of coverage, mentions and opposition narratives",
-            "**Rapid response** — a desk that kills stale or false claims before they harden",
-            "**Digital organizing** — outreach lists, creative and conversion that write back to the constituency file",
-            "**WhatsApp** — messaging and narrative; we build and run WhatsApp channels and group networks for clients",
+            "**Social platforms**: Facebook, Instagram, X and YouTube: daily content, short-form video, live coverage and comment management",
+            "**Perception audits**: where the leader stands online today, and the opposition book",
+            "**Sentiment and media monitoring**: high-frequency tracking of coverage, mentions and opposition narratives",
+            "**Rapid response**: a desk that kills stale or false claims before they harden",
+            "**Digital organizing**: outreach lists, creative and conversion that write back to the constituency file",
+            "**WhatsApp**: messaging and narrative; we build and run WhatsApp channels and group networks for clients",
           ],
         },
       ],
@@ -539,7 +539,7 @@ export const politicalSocialMediaManagement: ServicePageCopy = {
       blocks: [
         {
           kind: "p",
-          text: "Political media moves faster than a monthly plan. We run digital perception on a 72-hour clock: the day's coverage and sentiment set the line for the next cycle of speeches, surrogates and short-form video. Short-form content is tested with a kill criterion, so what does not work is dropped quickly.",
+          text: "Political media moves faster than a monthly plan. We run digital perception on a 72-hour clock: the day's coverage and sentiment set the line for the next cycle of speeches, surrogates and short-form video. Short-form content is tested with a kill criterion, so content that underperforms is dropped quickly.",
         },
         {
           kind: "p",
@@ -561,7 +561,7 @@ export const politicalSocialMediaManagement: ServicePageCopy = {
       blocks: [
         {
           kind: "p",
-          text: "A false claim or a viral clip needs an answer within hours. Our response protocol is simple: verify, draft, approve, publish — using facts from the [Election Atlas](https://atlas.barncops.in/) and the leader's own record. Nothing is published without a named approver.",
+          text: "A false claim or a viral clip needs an answer within hours. Our response protocol is simple: verify, draft, approve, publish, using facts from the [Election Atlas](https://atlas.barncops.in/) and the leader's own record. Nothing is published without a named approver.",
         },
       ],
     },

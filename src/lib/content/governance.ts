@@ -2,23 +2,23 @@ export const GOVERNANCE = {
   en: {
     kicker: "Operating controls",
     title: "Governance, access, and accountability",
-    lede: "Mandata.ai holds political and constituency data that can damage a principal if it leaks, drifts, or is used without authority. Barnstorm Co-operations treats access as an operating problem: who may see, who may send, who may close a case, and what the log will show on Monday. This is office-level discipline, not a legal appendix.",
+    lede: "Mandata.ai holds political and constituency data that can damage a principal if it leaks, drifts, or is used without authority. Barnstorm Co-operations sets clear access rules: who may see data, who may send messages, who may close a case, and what the activity log records.",
     items: [
       {
         title: "Role-based access",
-        body: "Principal, chief of staff, booth in-charge, grievance desk — named roles, not a shared password. Sensitive races are compartmented. A constituency management platform that anyone can open is not a platform.",
+        body: "Each user has a named role, such as principal, chief of staff, booth in-charge or grievance desk, with their own login. Sensitive races are kept separate.",
       },
       {
         title: "Permissioned outreach",
-        body: "Citizen connect is not a blast list. Send rights are granted, scoped to a universe, and revocable. Unpermissioned outreach does not leave the console.",
+        body: "Outreach messages can be sent only by users with permission, limited to an approved list, and that permission can be withdrawn.",
       },
       {
         title: "Activity history",
-        body: "Case notes, assignments, outreach, and fund-status changes write an audit trail. Accountability is a log a chief of staff can read, not a meeting that never happened.",
+        body: "Case notes, assignments, outreach and fund-status changes are recorded in an activity log that a chief of staff can review.",
       },
       {
         title: "Human oversight",
-        body: "Assistance may rank, route, and draft briefings. It does not publish, sanction, or close a case without a named operator. Models are staff, not oracles.",
+        body: "Automated assistance can rank, route and draft briefings. It does not publish, sanction or close a case without a named staff member.",
       },
       {
         title: "Workflow governance",
@@ -37,23 +37,23 @@ export const GOVERNANCE = {
   hi: {
     kicker: "ऑपरेटिंग नियंत्रण",
     title: "शासन, पहुँच, और जवाबदेही",
-    lede: "Mandata.ai राजनीतिक और क्षेत्रीय डेटा रखता है। बार्नस्टॉर्म को-ऑपरेशन्स पहुँच को ऑपरेटिंग समस्या मानता है: कौन देखे, कौन भेजे, कौन केस बंद करे, सोमवार को लॉग क्या दिखाए। यह कार्यालय अनुशासन है, कानूनी परिशिष्ट नहीं।",
+    lede: "Mandata.ai राजनीतिक और क्षेत्रीय डेटा रखता है। बार्नस्टॉर्म को-ऑपरेशन्स पहुँच के साफ़ नियम तय करता है: कौन डेटा देख सकता है, कौन संदेश भेज सकता है, कौन केस बंद कर सकता है, और गतिविधि लॉग में क्या दर्ज होता है।",
     items: [
       {
         title: "भूमिका-आधारित पहुँच",
-        body: "प्रिंसिपल, चीफ़ ऑफ़ स्टाफ़, बूथ प्रभारी, शिकायत डेस्क — नामित भूमिकाएँ, साझा पासवर्ड नहीं। संवेदनशील दौड़ अलग रखी जाती हैं।",
+        body: "हर उपयोगकर्ता की एक नामित भूमिका होती है, जैसे प्रिंसिपल, चीफ़ ऑफ़ स्टाफ़, बूथ प्रभारी या शिकायत डेस्क, और उसका अपना लॉगिन। संवेदनशील चुनाव अलग रखे जाते हैं।",
       },
       {
         title: "अनुमति-युक्त आउटरीच",
-        body: "नागरिक संपर्क ब्लास्ट लिस्ट नहीं। भेजने का अधिकार दिया, सीमित, और निरस्त किया जाता है। बिना अनुमति आउटरीच कंसोल से बाहर नहीं जाता।",
+        body: "संपर्क संदेश केवल अनुमति वाले उपयोगकर्ता भेज सकते हैं, स्वीकृत सूची तक सीमित, और यह अनुमति वापस ली जा सकती है।",
       },
       {
         title: "गतिविधि इतिहास",
-        body: "केस नोट, असाइनमेंट, आउटरीच, निधि-स्थिति — ऑडिट ट्रेल। जवाबदेही एक लॉग है, मीटिंग नहीं।",
+        body: "केस नोट, असाइनमेंट, आउटरीच और निधि-स्थिति में बदलाव एक गतिविधि लॉग में दर्ज होते हैं, जिसे चीफ़ ऑफ़ स्टाफ़ देख सकता है।",
       },
       {
         title: "मानव निगरानी",
-        body: "सहायता रैंक, रूट, ड्राफ्ट कर सकती है। बिना नामित ऑपरेटर के केस बंद नहीं होता। मॉडल स्टाफ़ हैं, देववाणी नहीं।",
+        body: "स्वचालित सहायता प्राथमिकता तय करने, शिकायतें आगे भेजने और ब्रीफिंग का मसौदा तैयार करने में मदद कर सकती है। नामित स्टाफ़ सदस्य के बिना यह न कुछ प्रकाशित करती है, न स्वीकृत करती है, न केस बंद करती है।",
       },
       {
         title: "वर्कफ़्लो शासन",
@@ -79,11 +79,11 @@ export const WORKFLOWS = {
     },
     {
       title: "Constituency visibility",
-      body: "Which booths moved, which cases breached, which works are stuck — one operating picture for the principal, not five vendor dashboards.",
+      body: "Which booths moved, which cases crossed their deadline and which works are stuck, shown together in one view for the leader.",
     },
     {
       title: "Outreach planning",
-      body: "Citizen connect against the graph, permissioned by role. Presence and scheme camps as planned work, not blasts from a shared phone.",
+      body: "Citizen connect with role-based permissions. Visits and scheme camps are planned work, recorded against the booth and household record.",
     },
     {
       title: "Field write-back",
@@ -91,7 +91,7 @@ export const WORKFLOWS = {
     },
     {
       title: "Fund-tracking visibility",
-      body: "MPLADS tracking and MLACDS tracking: sanctioned, stalled, visible on the ground — against ward and work, not a spreadsheet in a drawer.",
+      body: "MPLADS tracking for MPs and MLACDS tracking for MLAs, by ward and work: what is sanctioned, what is stalled and what is visible on the ground.",
     },
     {
       title: "Campaign-to-governance continuity",
@@ -105,11 +105,11 @@ export const WORKFLOWS = {
     },
     {
       title: "क्षेत्रीय दृश्यता",
-      body: "कौन से बूथ हिले, कौन से केस टूटे, कौन से कार्य अटके — प्रिंसिपल के लिए एक चित्र, पाँच वेंडर डैशबोर्ड नहीं।",
+      body: "कौन से बूथ बदले, कौन से केस समय-सीमा पार कर गए और कौन से कार्य अटके, सब नेता के लिए एक ही दृश्य में।",
     },
     {
       title: "आउटरीच योजना",
-      body: "ग्राफ़ के विरुद्ध अनुमति-युक्त नागरिक संपर्क। साझा फ़ोन से ब्लास्ट नहीं।",
+      body: "भूमिका-आधारित अनुमतियों के साथ नागरिक संपर्क। दौरे और योजना शिविर नियोजित काम हैं, जो बूथ और घर के रिकॉर्ड में दर्ज होते हैं।",
     },
     {
       title: "फ़ील्ड राइट-बैक",
@@ -117,7 +117,7 @@ export const WORKFLOWS = {
     },
     {
       title: "निधि-ट्रैकिंग दृश्यता",
-      body: "MPLADS / MLACDS: स्वीकृत, अटका, ज़मीन पर दिखता — दराज की शीट नहीं।",
+      body: "सांसदों के लिए MPLADS ट्रैकिंग और विधायकों के लिए MLACDS ट्रैकिंग, वार्ड और कार्य के हिसाब से: क्या स्वीकृत है, क्या अटका है और क्या ज़मीन पर दिखता है।",
     },
     {
       title: "अभियान-से-शासन निरंतरता",

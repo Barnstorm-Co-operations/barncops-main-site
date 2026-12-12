@@ -39,12 +39,14 @@ export const DICT = {
     heroKicker: "Political consulting firm in India · Since 2019",
     heroTitle: "Political campaign consulting and constituency intelligence for candidates, MPs, MLAs, and party leadership.",
     heroLede:
-      "Barnstorm Co-operations is a political consulting firm in India. Election campaign management at booth grain — then Mandata.ai, the constituency management platform for data-driven constituency governance and citizen feedback analysis.",
+      "Barnstorm Co-operations is a political consulting firm in India. We run election campaign management booth by booth, from field surveys and booth teams to the constituency war-room. After the result, [Mandata AI](/mandata) helps MPs and MLAs manage constituency work, Jan-Sunwai grievances and citizen feedback.",
     heroFirmLabel: "Barnstorm Co-operations",
     heroFirmLine: "Political consulting and constituency operations.",
     heroProductLabel: "Mandata.ai",
     heroProductLine: "Data-driven constituency governance and citizen feedback analysis.",
     heroScale: "Since 2019 · 10+ states · 200+ assembly segments · 35+ parliamentary constituencies · 90M+ elector records",
+    founderPortraitAlt: "Shubh Tiwari, Founder & Director, Barnstorm Co-operations",
+    heroProof: "13+ years · 10+ states · 35+ parliamentary constituencies · 200+ assembly segments",
     ctaBrief: "Request a confidential brief",
     ctaPlatform: "Explore Mandata.ai",
     ctaMandate: "Discuss a mandate",
@@ -59,7 +61,7 @@ export const DICT = {
       "Political strategy consulting as an embedded seat: win number, narrative, and a war-room a booth agent can execute against.",
     arsenal2Title: "Digital perception & campaign analytics",
     arsenal2Body:
-      "Sentiment, rapid response, and short-form on a 72-hour clock — written back to the booth file, not a content calendar.",
+      "Sentiment, rapid response, and short-form on a 72-hour clock, written back to the booth file, not a content calendar.",
     arsenal3Title: "Booth-level intelligence",
     arsenal3Body: "Booth management strategy and booth micro-targeting against the actual roll. Nightly reconciliation — logistics, not folklore.",
     arsenal4Title: "Mandata.ai constituency OS",
@@ -70,7 +72,7 @@ export const DICT = {
     statStates: "States in the operating footprint",
     statPcs: "Parliamentary constituencies supported",
     statAcs: "Assembly segments covered",
-    statSince: "Founded — institutional practice",
+    statSince: "Founded: institutional practice",
     statAcsEngineered: "Assembly segments covered",
     statPcsSecured: "Parliamentary constituencies supported",
     statStatesMastered: "States in the operating footprint",
@@ -85,9 +87,9 @@ export const DICT = {
       "Madhya Pradesh, Delhi, Maharashtra, Rajasthan, Haryana, Assam, Odisha, Telangana, Goa, Puducherry, Jammu & Kashmir.",
     impactSeoTitle: "A political consulting firm in India with booth-level intelligence and constituency operations.",
     impactLede:
-      "Operating files associated with Barnstorm Co-operations engagements since 2019 include on the order of 90 million electors, work across 200+ assembly segments and 35+ parliamentary constituencies, written into Mandata.ai so governing does not start from zero on counting day. The booth is a coordinate. The voter is a graph.",
+      "Since 2019, Barnstorm Co-operations engagements have covered work across 200+ assembly segments and 35+ parliamentary constituencies, with operating files covering on the order of 90 million electors. This booth-wise record carries over into [Mandata AI](/mandata), so constituency work after counting day starts from existing data.",
     impactBanner:
-      "This footprint now sits on Mandata.ai — data-driven constituency governance and citizen feedback analysis for MPs and MLAs who still have to govern on Monday.",
+      "This record now sits in [Mandata AI](/mandata), which helps MPs and MLAs manage constituency work and citizen feedback after the election.",
     impactCta: "Explore Mandata.ai",
     impactFootnote:
       "Figures reflect cumulative campaign, field, and constituency operating footprint across Barnstorm Co-operations engagements since 2019.",
@@ -125,14 +127,14 @@ export const DICT = {
     founderName: "Shubh Tiwari",
     founderTitle: "Founder & Director",
     founderBio:
-      "Shubh Tiwari is a veteran political intelligence strategist and deep-tech innovator with 13+ years of high-stakes electoral engineering. Having commanded and led complex state and national campaigns across India—including landmark electoral operations in Andhra Pradesh, Karnataka, and major national policy forums—Shubh has built a reputation for sharp, data-driven political execution. As the National Strategic Consultant for the Indian Youth Congress during the 2019 Lok Sabha elections, he conceptualized and executed high-impact nationwide frameworks like the Haath Uthao campaign across 100+ constituencies. Following the 2019 general elections, Shubh started Barnstorm as individual projects. The company was registered as Barnstorm Coops Private Limited in 2021, and its work spans 10+ states, 35+ parliamentary constituencies, and 200+ assembly segments. His strategic portfolio includes advising heavyweights across the political spectrum, from national parties like the BJP and Indian Youth Congress to top-tier officeholders, including Shri Shivraj Singh Chouhan, Union Minister, Agriculture & Farmers’ Welfare and Rural Development · former Chief Minister, Madhya Pradesh, Telangana Chief Minister Shri Revanth Reddy, and key regional leaders.",
+      "Shubh Tiwari is an election strategist and data analyst with 13+ years in elections and political communication. He has worked on state and national campaigns across India, including electoral operations in Andhra Pradesh and Karnataka. As National Strategic Consultant for the Indian Youth Congress in the 2019 Lok Sabha election, he designed and ran the Haath Uthao campaign across 100+ constituencies. Following the 2019 general elections, Shubh started Barnstorm as individual projects. The company was registered as Barnstorm Coops Private Limited in 2021, and its work spans 10+ states, 35+ parliamentary constituencies, and 200+ assembly segments. He has advised parties and leaders across the political spectrum, including national parties such as the BJP and the Indian Youth Congress, and officeholders including Shri Shivraj Singh Chouhan, Union Minister, Agriculture & Farmers’ Welfare and Rural Development · former Chief Minister, Madhya Pradesh, Telangana Chief Minister Shri Revanth Reddy, and key regional leaders.",
     founderBioHome:
-      "Shubh Tiwari started Barnstorm as individual projects after the 2019 Lok Sabha; the company was registered in 2021. 13+ years of high-stakes electoral operations — including the Indian Youth Congress Haath Uthao framework — now sits as a firm across 10+ states, 35+ parliamentary constituencies, and 200+ assembly segments, advising parties and officeholders including Shri Shivraj Singh Chouhan, Union Minister, Agriculture & Farmers’ Welfare and Rural Development · former Chief Minister, Madhya Pradesh, and Shri A. Revanth Reddy.",
+      "Shubh Tiwari started Barnstorm as individual projects after the 2019 Lok Sabha, and the company was registered in 2021. With 13+ years in electoral operations, including the Indian Youth Congress Haath Uthao campaign, he now leads a firm working across 10+ states, 35+ parliamentary constituencies and 200+ assembly segments, advising parties and officeholders including Shri Shivraj Singh Chouhan, Union Minister, Agriculture & Farmers’ Welfare and Rural Development · former Chief Minister, Madhya Pradesh, and Shri A. Revanth Reddy.",
     founderReadProfile: "Read leadership profile",
     visionKicker: "The ideation of Mandata.ai",
     visionTitle: "From Bharat Janadesh to a constituency operating system.",
     visionBody:
-      "Recognizing the friction between high-octane campaign strategies and day-to-day legislative governance, Shubh conceptualized Mandata.ai—evolving from his pioneering digital blueprint, the Bharat Janadesh App. Traditional politics ends on counting day; true governance begins the next morning. Mandata.ai bridges this gap by functioning as a constituency operating system for sitting MPs and MLAs, with role-based access, activity history, and human oversight — booth analytics, Jan-Sunwai queues, and MPLADS/MLACDS tracking on one permissioned file.",
+      "Shubh saw that campaign work and day-to-day constituency governance were handled separately. He built [Mandata AI](/mandata) to connect the two, developing it from his earlier Bharat Janadesh App. Politics does not end on counting day; governance begins the next morning. [Mandata AI](/mandata) helps sitting MPs and MLAs manage booth data, Jan-Sunwai grievances and MPLADS/MLACDS tracking in one place, with role-based access, activity history and human oversight.",
 
     gatewayKicker: "Product · Mandata.ai",
     gatewayTitle: "The constituency operating system.",
@@ -146,7 +148,6 @@ export const DICT = {
 
     pillarAdvisoryKicker: "Barnstorm Co-operations Advisory · The Room",
     pillarAdvisoryTitle: "Election campaign consulting as an embedded war-room seat",
-    pillarAdvisorySub: "A seat, not a slide deck.",
     pillarAdvisoryBody:
       "Booth-level intelligence, narrative strategy, digital perception, and political war-room management. Principals get one-page decision memos. Field gets a sentence it can execute. Then the same operators have to govern.",
     pillarAdvisoryCta: "See advisory",
@@ -192,16 +193,16 @@ export const DICT = {
     footerWork: "Selected work",
     footerBrief: "Start a brief",
 
-    advisoryHeroTitle: "A seat, not a slide deck.",
+    advisoryHeroTitle: "Election campaign consulting: a strategist inside your war-room",
     advisoryHeroLede:
-      "Barnstorm Co-operations advisory is election campaign consulting as an embedded strategic chair — political strategy, booth-level intelligence, digital perception, and war-room command. Principals get one-page decision memos. Field gets a sentence it can execute. Mandata.ai sits underneath when the constituency graph has to persist after counting day.",
+      "Barnstorm Co-operations advisory is election campaign consulting with a strategist working inside your team. It covers political strategy, booth-level intelligence, digital perception and war-room management. Leaders get one-page decision memos, and field teams get clear instructions. After counting day, [Mandata AI](/mandata) keeps the constituency record for continued work.",
     advisoryCta: "Request a confidential brief",
     advisoryHow: "What advisory means at Barnstorm Co-operations",
-    advisorySeat: "An embedded strategic seat. Not a visiting consultant.",
+    advisorySeat: "A strategist who works with your team through the campaign",
     advisoryBody1:
-      "A seat, not a slide deck: one-page decision memos for principals — win number, contrast, kill rule. Field gets booth universes and a quality rule for bad IDs. Perception is built for the next 72 hours, not the archive. This is election campaign consulting that still has to survive a booth sheet.",
+      "Leaders get one-page decision memos covering the win number, contrast and message priorities. Field teams get booth lists and clear checks for bad voter IDs. We plan perception for the next 72 hours and check it against booth-level feedback.",
     advisoryBody2:
-      "Barnstorm Co-operations works with candidates, sitting MPs and MLAs, party caucuses, and — when the brief is real — investors in civic infrastructure. Nonpartisan as a vendor. Partisan as the client requires. We will not sit both sides of a race.",
+      "Barnstorm Co-operations works with candidates, sitting MPs and MLAs, and party caucuses. We work for the client's side and will not sit on both sides of the same race.",
     narrativeKicker: "01 · Narrative strategy",
     narrativeTitle: "Political strategy consulting, on one page.",
     narrativeBody:
@@ -209,11 +210,11 @@ export const DICT = {
     digitalKicker: "02 · Digital perception",
     digitalTitle: "Social command written back to the booth file.",
     digitalBody:
-      "Sentiment, reel velocity, and rapid response on a 72-hour clock — political campaign analytics that change tomorrow’s line. Short-form with a kill criterion. A desk that kills stale claims before they harden.",
+      "Sentiment, reel velocity, and rapid response on a 72-hour clock: political campaign analytics that change tomorrow’s line. Short-form with a kill criterion. A desk that kills stale claims before they harden.",
     boothDeskKicker: "03 · Booth-level intelligence",
     boothDeskTitle: "Booth management strategy and micro-targeting.",
     boothDeskBody:
-      "Universes against the actual roll, turf with a quality rule, persuasion sequenced before turnout. Nightly reconciliation — logistics, not folklore.",
+      "Booth lists built from the actual electoral roll, field areas checked for quality, and persuasion work planned before turnout. Booth data is updated every night.",
     deskEnter: "Enter this desk",
     practices: "Practices",
     practicesTitle: "Six operating pillars of election campaign consulting",
@@ -231,7 +232,7 @@ export const DICT = {
     forCampaigns: "For campaigns",
     forCampaignsTitle: "Political campaign analytics at booth grain.",
     forCampaignsBody:
-      "The booth file has to argue back. Booth universes, contacts, and IDs write to the same graph as Jan-Sunwai and paid. At 7 a.m. the file names which booths moved — and what to do before noon.",
+      "The booth file has to argue back. Booth universes, contacts, and IDs write to the same graph as Jan-Sunwai and paid. At 7 a.m. the file names which booths moved, and what to do before noon.",
     forOffice: "For officeholders",
     forOfficeTitle: "MP and MLA constituency management after counting day.",
     forOfficeBody:
@@ -341,13 +342,12 @@ export const DICT = {
     mConShort: "Contacts",
 
     aboutKicker: "The Agency",
-    aboutTitle: "The Executive Architect & Vision",
+    aboutTitle: "About Barnstorm Co-operations: political consulting led by founder Shubh Tiwari",
     aboutLede:
       "Barnstorm Co-operations started in 2019 as individual projects; the company was registered in 2021. Data-driven election campaign management. Booth-level intelligence, then an operating system for the morning after counting day.",
     principles: "Principles",
     principlesTitle: "What we will not pretend.",
     structure: "Structure",
-    structureTitle: "Two engines, one partnership.",
     structureBody1:
       "Advisory is full-cycle political consulting: booth, narrative, perception, war-room. Platform is Mandata.ai, licensed to MPs, MLAs, parties, and firms that already have a bench. Many clients buy both.",
     structureBody2:
@@ -360,8 +360,8 @@ export const DICT = {
     home: "Home",
     faqKicker: "Questions principals actually ask",
     faqHomeTitle: "Political consulting, constituency intelligence, and how the work is bought",
-    faqAdvTitle: "Election campaign consulting — the seat",
-    faqPlatTitle: "Constituency operating system — the graph",
+    faqAdvTitle: "Election campaign consulting: the seat",
+    faqPlatTitle: "Constituency operating system: the graph",
     faqContactTitle: "Contact",
     faqGovTitle: "Access and accountability",
     closeKicker: "Engage",
@@ -369,7 +369,7 @@ export const DICT = {
     closeHomeBody:
       "Candidates, sitting MPs and MLAs, party caucuses. A director at Barnstorm Co-operations reads every intake. If there is no fit, we say so.",
     closeAdvTitle: "Request a confidential brief for an advisory seat.",
-    closeAdvBody: "Election campaign consulting as an embedded mandate — political strategy, booth-level intelligence, war-room. Say so if the clock is already against the file.",
+    closeAdvBody: "Election campaign consulting as an embedded mandate: political strategy, booth-level intelligence, war-room. Say so if the clock is already against the file.",
     closePlatTitle: "Request a platform walkthrough.",
     closePlatBody: "Mandata.ai for MP and MLA constituency management, with governance, access, and accountability a serious office can sit with.",
     workContext: "Context",
@@ -391,16 +391,16 @@ export const DICT = {
     whyAdvTitle: "Why principals choose Barnstorm Co-operations advisory",
     whoAdvKicker: "Who this is for",
     whoAdvTitle: "Who advisory sits with",
-    whoAdv1: "Candidates in active races who need election campaign consulting, not a slogan workshop.",
+    whoAdv1: "Candidates in active races who need election campaign consulting and hands-on campaign planning.",
     whoAdv2: "Sitting MPs and MLAs managing constituency operations as a second campaign.",
     whoAdv3: "Party caucuses and leadership teams that need political war-room management.",
-    whoAdv4: "Political principals who want an embedded strategic seat, not a visiting consultant.",
+    whoAdv4: "Political leaders who want a strategist working alongside their team.",
     moduleWho: "Who uses it",
     moduleImproves: "What visibility it improves",
     platformWhatKicker: "What it is",
-    platformWhatTitle: "What Mandata.ai is — a constituency operating system, not a blast list.",
+    platformWhatTitle: "What Mandata AI is: a constituency management platform for MPs, MLAs and campaign teams",
     platformWhatBody:
-      "Mandata.ai is not a marketing cloud and not an unsupervised bot. It is a political operations platform for India: households, booths, cases, outreach, and sanctioned works under permissioned access. Campaigns use it as the booth file that argues back. Officeholders use it as Jan-Sunwai workflow management, citizen connect, and fund discipline.",
+      "[Mandata AI](/mandata) is a political operations platform for India. It keeps households, booths, grievance cases, voter outreach and sanctioned works in one place, with permission-based access. Campaign teams use it as their booth file. MPs and MLAs use it for Jan-Sunwai grievances, citizen connect and fund tracking.",
     platformWhoKicker: "Who it is for",
     platformWhoTitle: "Sitting MPs, MLAs, constituency offices, and party operations.",
     forParties: "For parties",
@@ -527,12 +527,14 @@ export const DICT = {
     heroKicker: "भारत में राजनीतिक परामर्श संस्था · 2019 से",
     heroTitle: "उम्मीदवारों, सांसदों, विधायकों और पार्टी नेतृत्व के लिए राजनीतिक अभियान परामर्श और क्षेत्रीय इंटेलिजेंस।",
     heroLede:
-      "बार्नस्टॉर्म को-ऑपरेशन्स भारत की राजनीतिक परामर्श संस्था है। बूथ स्तर पर चुनाव अभियान प्रबंधन — फिर Mandata.ai, डेटा-चालित क्षेत्रीय शासन और नागरिक प्रतिक्रिया विश्लेषण का क्षेत्रीय प्रबंधन प्लेटफ़ॉर्म।",
+      "बार्नस्टॉर्म को-ऑपरेशन्स भारत की एक राजनीतिक परामर्श संस्था है। हम चुनाव अभियान प्रबंधन बूथ-दर-बूथ चलाते हैं: फ़ील्ड सर्वे और बूथ टीमों से लेकर क्षेत्रीय वॉर-रूम तक। नतीजे के बाद [Mandata AI](/mandata) सांसदों और विधायकों को क्षेत्र का काम, जन-सुनवाई की शिकायतें और नागरिकों की प्रतिक्रिया संभालने में मदद करता है।",
     heroFirmLabel: "बार्नस्टॉर्म को-ऑपरेशन्स",
     heroFirmLine: "राजनीतिक परामर्श और क्षेत्रीय संचालन।",
     heroProductLabel: "Mandata.ai",
     heroProductLine: "डेटा-चालित क्षेत्रीय शासन और नागरिक प्रतिक्रिया विश्लेषण।",
     heroScale: "2019 से · 10+ राज्य · 200+ विधानसभा खंड · 35+ लोकसभा क्षेत्र · 90M+ निर्वाचक रिकॉर्ड",
+    founderPortraitAlt: "शुभ तिवारी, संस्थापक और निदेशक, बार्नस्टॉर्म को-ऑपरेशन्स",
+    heroProof: "13+ वर्ष · 10+ राज्य · 35+ संसदीय क्षेत्र · 200+ विधानसभा खंड",
     ctaBrief: "गोपनीय ब्रीफ का अनुरोध",
     ctaPlatform: "Mandata.ai देखें",
 
@@ -553,7 +555,7 @@ export const DICT = {
     statStates: "ऑपरेटिंग पदचिह्न में राज्य",
     statPcs: "समर्थित लोकसभा क्षेत्र",
     statAcs: "आच्छादित विधानसभा खंड",
-    statSince: "स्थापना — संस्थागत प्रैक्टिस",
+    statSince: "स्थापना: संस्थागत प्रैक्टिस",
     statAcsEngineered: "आच्छादित विधानसभा खंड",
     statPcsSecured: "समर्थित लोकसभा क्षेत्र",
     statStatesMastered: "ऑपरेटिंग पदचिह्न में राज्य",
@@ -568,9 +570,9 @@ export const DICT = {
       "मध्य प्रदेश, दिल्ली, महाराष्ट्र, राजस्थान, हरियाणा, असम, ओडिशा, तेलंगाना, गोवा, पुदुचेरी, जम्मू-कश्मीर।",
     impactSeoTitle: "बूथ-स्तरीय इंटेलिजेंस और क्षेत्रीय संचालन वाली भारत की राजनीतिक परामर्श संस्था।",
     impactLede:
-      "2019 से बार्नस्टॉर्म को-ऑपरेशन्स एंगेजमेंट्स से जुड़ी ऑपरेटिंग फ़ाइलों में लगभग 9 करोड़ निर्वाचक, 200+ विधानसभा खंड और 35+ लोकसभा क्षेत्र शामिल हैं — Mandata.ai में लिखे, ताकि गिनती के दिन शासन शून्य से न शुरू हो। बूथ एक निर्देशांक है। मतदाता एक ग्राफ़।",
+      "2019 से बार्नस्टॉर्म को-ऑपरेशन्स के काम में 200+ विधानसभा खंड और 35+ लोकसभा क्षेत्र शामिल रहे हैं, और ऑपरेटिंग फ़ाइलों में लगभग 9 करोड़ मतदाता दर्ज हैं। यह बूथ-वार रिकॉर्ड [Mandata AI](/mandata) में जाता है, ताकि गिनती के बाद क्षेत्र का काम मौजूदा डेटा से शुरू हो।",
     impactBanner:
-      "यह पदचिह्न अब Mandata.ai पर बैठता है — सांसदों और विधायकों के लिए डेटा-चालित क्षेत्रीय शासन और नागरिक प्रतिक्रिया विश्लेषण, जिन्हें सोमवार को शासन करना होता है।",
+      "यह रिकॉर्ड अब [Mandata AI](/mandata) में है, जो चुनाव के बाद सांसदों और विधायकों को क्षेत्र का काम और नागरिकों की प्रतिक्रिया संभालने में मदद करता है।",
     impactCta: "Mandata.ai देखें",
     impactStates:
       "मध्य प्रदेश · दिल्ली · महाराष्ट्र · राजस्थान · हरियाणा · असम · ओडिशा · तेलंगाना · गोवा · पुदुचेरी · जम्मू-कश्मीर",
@@ -606,11 +608,11 @@ export const DICT = {
     founderName: "शुभ तिवारी",
     founderTitle: "संस्थापक और निदेशक",
     founderBio:
-      "शुभ तिवारी एक अनुभवी राजनीतिक इंटेलिजेंस रणनीतिकार और डीप-टेक नवप्रवर्तक हैं, जिनके पास 13+ वर्षों का उच्च-दांव चुनावी इंजीनियरिंग अनुभव है। आंध्र प्रदेश, कर्नाटक और राष्ट्रीय नीति मंचों सहित भारत भर के जटिल राज्य और राष्ट्रीय अभियानों का नेतृत्व करने के बाद उन्होंने डेटा-चालित निष्पादन की प्रतिष्ठा बनाई। 2019 लोकसभा चुनावों में इंडियन यूथ कांग्रेस के राष्ट्रीय रणनीतिक सलाहकार के रूप में उन्होंने हाथ उठाओ जैसे राष्ट्रव्यापी ढाँचे 100+ क्षेत्रों में चलाए। 2019 के आम चुनावों के बाद उन्होंने बार्नस्टॉर्म को व्यक्तिगत परियोजनाओं के रूप में शुरू किया। कंपनी 2021 में Barnstorm Coops Private Limited के रूप में रजिस्टर हुई, और काम 10+ राज्यों, 35+ लोकसभा क्षेत्रों और 200+ विधानसभा खंडों तक है। उनके पोर्टफोलियो में भाजपा और इंडियन यूथ कांग्रेस से लेकर श्री शिवराज सिंह चौहान, केंद्रीय मंत्री, कृषि एवं किसान कल्याण और ग्रामीण विकास · मध्य प्रदेश के पूर्व मुख्यमंत्री, तेलंगाना के मुख्यमंत्री श्री रेवंत रेड्डी, और प्रमुख क्षेत्रीय नेता शामिल हैं।",
+      "शुभ तिवारी चुनाव रणनीतिकार और डेटा विश्लेषक हैं, जिनके पास चुनाव और राजनीतिक संचार में 13+ वर्षों का अनुभव है। उन्होंने भारत भर में राज्य और राष्ट्रीय अभियानों पर काम किया है, जिनमें आंध्र प्रदेश और कर्नाटक के चुनावी अभियान शामिल हैं। 2019 लोकसभा चुनाव में भारतीय युवा कांग्रेस के राष्ट्रीय रणनीतिक सलाहकार के रूप में उन्होंने 100+ क्षेत्रों में हाथ उठाओ अभियान बनाया और चलाया। 2019 के आम चुनावों के बाद उन्होंने बार्नस्टॉर्म को व्यक्तिगत परियोजनाओं के रूप में शुरू किया। कंपनी 2021 में Barnstorm Coops Private Limited के रूप में रजिस्टर हुई, और काम 10+ राज्यों, 35+ लोकसभा क्षेत्रों और 200+ विधानसभा खंडों तक है। उन्होंने अलग-अलग राजनीतिक विचारधाराओं के दलों और नेताओं को सलाह दी है, जिनमें भाजपा और भारतीय युवा कांग्रेस जैसे राष्ट्रीय दल, और श्री शिवराज सिंह चौहान, केंद्रीय मंत्री, कृषि एवं किसान कल्याण और ग्रामीण विकास · मध्य प्रदेश के पूर्व मुख्यमंत्री, तेलंगाना के मुख्यमंत्री श्री रेवंत रेड्डी, और प्रमुख क्षेत्रीय नेता शामिल हैं।",
     visionKicker: "Mandata.ai की कल्पना",
-    visionTitle: "भारत जनदेश से क्षेत्रीय ऑपरेटिंग सिस्टम तक।",
+    visionTitle: "भारत जनादेश से क्षेत्रीय ऑपरेटिंग सिस्टम तक।",
     visionBody:
-      "अभियान रणनीति और दैनिक विधायी शासन के बीच के घर्षण को पहचानते हुए शुभ ने Mandata.ai की कल्पना की — उनके डिजिटल ब्लूप्रिंट भारत जनदेश ऐप से विकसित। पारंपरिक राजनीति गिनती के दिन खत्म होती है; असली शासन अगली सुबह शुरू होता है। Mandata.ai बैठे सांसदों और विधायकों के लिए एक क्षेत्रीय ऑपरेटिंग सिस्टम है — भूमिका-आधारित पहुँच, गतिविधि इतिहास, और मानवीय निगरानी के साथ बूथ एनालिटिक्स, जन-सुनवाई कतारें, और MPLADS/MLACDS ट्रैकिंग एक अनुमति-प्राप्त फ़ाइल पर।",
+      "शुभ ने देखा कि अभियान का काम और रोज़ का क्षेत्रीय शासन अलग-अलग चलते थे। दोनों को जोड़ने के लिए उन्होंने अपने पहले ऐप 'भारत जनादेश' के आधार पर [Mandata AI](/mandata) विकसित किया। राजनीति गिनती के दिन खत्म नहीं होती; शासन अगली सुबह शुरू होता है। [Mandata AI](/mandata) बैठे सांसदों और विधायकों को बूथ डेटा, जन-सुनवाई की शिकायतें और MPLADS/MLACDS ट्रैकिंग एक जगह संभालने में मदद करता है, भूमिका-आधारित पहुँच, गतिविधि इतिहास और मानवीय निगरानी के साथ।",
 
     gatewayKicker: "उत्पाद · Mandata.ai",
     gatewayTitle: "क्षेत्रीय ऑपरेटिंग सिस्टम।",
@@ -624,7 +626,6 @@ export const DICT = {
 
     pillarAdvisoryKicker: "बार्नस्टॉर्म को-ऑपरेशन्स सलाह · कक्ष",
     pillarAdvisoryTitle: "एम्बेडेड वॉर-रूम सीट के रूप में चुनाव अभियान परामर्श",
-    pillarAdvisorySub: "स्लाइड डेक नहीं, एक सीट।",
     pillarAdvisoryBody:
       "बूथ-स्तरीय इंटेलिजेंस, कथा रणनीति, डिजिटल परसेप्शन, और राजनीतिक वॉर-रूम प्रबंधन। प्रिंसिपलों को एक-पेज मेमो। फ़ील्ड को एक वाक्य। फिर उन्हीं ऑपरेटरों को शासन करना होता है।",
     pillarAdvisoryCta: "सलाह देखें",
@@ -670,16 +671,16 @@ export const DICT = {
     footerWork: "चयनित कार्य",
     footerBrief: "ब्रीफ भेजें",
 
-    advisoryHeroTitle: "स्लाइड डेक नहीं, एक सीट।",
+    advisoryHeroTitle: "चुनाव अभियान परामर्श: आपके वॉर-रूम के अंदर एक रणनीतिकार",
     advisoryHeroLede:
-      "बार्नस्टॉर्म को-ऑपरेशन्स सलाह चुनाव अभियान परामर्श है — एम्बेडेड रणनीतिक कुर्सी: राजनीतिक रणनीति, बूथ-स्तरीय इंटेलिजेंस, डिजिटल परसेप्शन, वॉर-रूम कमांड। प्रिंसिपलों को एक-पेज मेमो। फ़ील्ड को एक वाक्य। गिनती के बाद ग्राफ़ जब टिकना हो तो Mandata.ai नीचे बैठता है।",
+      "बार्नस्टॉर्म को-ऑपरेशन्स की सलाह सेवा ऐसा चुनाव अभियान परामर्श है जिसमें एक रणनीतिकार आपकी टीम के अंदर काम करता है। इसमें राजनीतिक रणनीति, बूथ-स्तरीय इंटेलिजेंस, डिजिटल परसेप्शन और वॉर-रूम प्रबंधन शामिल हैं। नेताओं को एक पेज के निर्णय मेमो मिलते हैं, और फ़ील्ड टीमों को साफ़ निर्देश। गिनती के बाद [Mandata AI](/mandata) आगे के काम के लिए क्षेत्र का रिकॉर्ड रखता है।",
     advisoryCta: "गोपनीय ब्रीफ का अनुरोध",
     advisoryHow: "बार्नस्टॉर्म को-ऑपरेशन्स में सलाह का अर्थ",
-    advisorySeat: "एम्बेडेड रणनीतिक सीट। विजिटिंग कंसल्टेंट नहीं।",
+    advisorySeat: "एक रणनीतिकार जो पूरे अभियान में आपकी टीम के साथ काम करता है",
     advisoryBody1:
-      "स्लाइड डेक नहीं, एक सीट: प्रिंसिपलों के लिए एक-पेज मेमो — विजय संख्या, कंट्रास्ट, हत्या-नियम। फ़ील्ड को बूथ यूनिवर्स और खराब ID का नियम। परसेप्शन अगले 72 घंटों के लिए, संग्रह के लिए नहीं। यह चुनाव अभियान परामर्श है जो बूथ शीट के संपर्क में टिकता है।",
+      "नेताओं को एक पेज के निर्णय मेमो मिलते हैं, जिनमें विजय संख्या, कंट्रास्ट और संदेश की प्राथमिकताएँ होती हैं। फ़ील्ड टीमों को बूथ सूचियाँ और गलत वोटर ID की जाँच मिलती है। हम अगले 72 घंटों के लिए परसेप्शन की योजना बनाते हैं और उसे बूथ-स्तर की प्रतिक्रिया से जाँचते हैं।",
     advisoryBody2:
-      "हम उम्मीदवारों, बैठे सांसदों-विधायकों, पार्टी कॉकस, और — जब ब्रीफ वास्तविक हो — नागरिक अवसंरचना के निवेशकों के साथ काम करते हैं।",
+      "बार्नस्टॉर्म को-ऑपरेशन्स उम्मीदवारों, बैठे सांसदों-विधायकों और पार्टी इकाइयों के साथ काम करता है। हम अपने क्लाइंट के पक्ष में काम करते हैं और एक ही चुनाव में दोनों पक्षों के साथ नहीं बैठते।",
     narrativeKicker: "01 · कथा रणनीति",
     narrativeTitle: "राजनीतिक रणनीति परामर्श, एक पृष्ठ पर।",
     narrativeBody:
@@ -691,7 +692,7 @@ export const DICT = {
     boothDeskKicker: "03 · बूथ-स्तरीय इंटेलिजेंस",
     boothDeskTitle: "बूथ प्रबंधन रणनीति और माइक्रो-टारगेटिंग।",
     boothDeskBody:
-      "वास्तविक रोल के विरुद्ध यूनिवर्स, गुणवत्ता नियम के साथ टर्फ, मतदान से पहले अनुनय। रात की रीकॉन्सिलिएशन — लॉजिस्टिक्स, लोककथा नहीं।",
+      "असली मतदाता सूची से बनी बूथ सूचियाँ, फ़ील्ड सर्वे की गुणवत्ता जाँच, और मतदान से पहले मतदाताओं को समझाने (persuasion) का काम। बूथ डेटा हर रात अपडेट होता है।",
     deskEnter: "यह डेस्क खोलें",
     practices: "डेस्क",
     practicesTitle: "चुनाव अभियान परामर्श के छह ऑपरेटिंग स्तंभ",
@@ -819,13 +820,12 @@ export const DICT = {
     mConShort: "संपर्क",
 
     aboutKicker: "एजेंसी",
-    aboutTitle: "कार्यकारी वास्तुकार और दृष्टि।",
+    aboutTitle: "बार्नस्टॉर्म को-ऑपरेशन्स के बारे में: संस्थापक शुभ तिवारी के नेतृत्व में राजनीतिक परामर्श",
     aboutLede:
       "बार्नस्टॉर्म को-ऑपरेशन्स 2019 में व्यक्तिगत परियोजनाओं के रूप में शुरू हुआ; कंपनी 2021 में रजिस्टर हुई। डेटा-चालित चुनाव अभियान प्रबंधन। बूथ-स्तरीय इंटेलिजेंस, फिर गिनती के अगले दिन का ऑपरेटिंग सिस्टम।",
     principles: "सिद्धांत",
     principlesTitle: "जो हम नहीं दिखाएँगे।",
     structure: "संरचना",
-    structureTitle: "दो इंजन, एक साझेदारी।",
     structureBody1:
       "सलाह पूर्ण-चक्र राजनीतिक परामर्श है। प्लेटफ़ॉर्म Mandata.ai है, सांसदों, विधायकों, पार्टियों के लिए। कई मुवक्किल दोनों लेते हैं।",
     structureBody2:
@@ -843,7 +843,7 @@ export const DICT = {
     impactFootnote:
       "आँकड़े 2019 से बार्नस्टॉर्म को-ऑपरेशन्स एंगेजमेंट्स के संचयी अभियान, फ़ील्ड और क्षेत्रीय ऑपरेटिंग पदचिह्न दर्शाते हैं।",
     founderBioHome:
-      "शुभ तिवारी ने 2019 लोकसभा के बाद बार्नस्टॉर्म को व्यक्तिगत परियोजनाओं के रूप में शुरू किया; कंपनी 2021 में रजिस्टर हुई। 13+ वर्षों का उच्च-दांव चुनावी संचालन — भारतीय युवा कांग्रेस हाथ उठाओ सहित — 10+ राज्य, 35+ लोकसभा क्षेत्र, 200+ विधानसभा खंड।",
+      "शुभ तिवारी ने 2019 लोकसभा चुनाव के बाद बार्नस्टॉर्म को व्यक्तिगत परियोजनाओं के रूप में शुरू किया, और कंपनी 2021 में रजिस्टर हुई। चुनावी काम में 13+ वर्षों के अनुभव के साथ, जिसमें भारतीय युवा कांग्रेस का हाथ उठाओ अभियान भी शामिल है, वे आज 10+ राज्यों, 35+ लोकसभा क्षेत्रों और 200+ विधानसभा खंडों में काम करने वाली संस्था का नेतृत्व करते हैं।",
     founderReadProfile: "लीडरशिप प्रोफ़ाइल पढ़ें",
     faqKicker: "प्रिंसिपल जो प्रश्न वास्तव में पूछते हैं",
     faqHomeTitle: "राजनीतिक परामर्श, क्षेत्रीय इंटेलिजेंस, और कार्य कैसे खरीदा जाता है",
@@ -878,16 +878,16 @@ export const DICT = {
     whyAdvTitle: "प्रिंसिपल बार्नस्टॉर्म को-ऑपरेशन्स सलाह क्यों चुनते हैं",
     whoAdvKicker: "यह किसके लिए है",
     whoAdvTitle: "सलाह किसके साथ बैठती है",
-    whoAdv1: "सक्रिय दौड़ में उम्मीदवार जिन्हें चुनाव अभियान परामर्श चाहिए, नारा कार्यशाला नहीं।",
+    whoAdv1: "सक्रिय चुनाव में उम्मीदवार जिन्हें चुनाव अभियान परामर्श और ज़मीनी अभियान योजना चाहिए।",
     whoAdv2: "बैठे सांसद-विधायक जो क्षेत्रीय संचालन को दूसरा अभियान मानते हैं।",
     whoAdv3: "पार्टी कॉकस और नेतृत्व जिन्हें राजनीतिक वॉर-रूम प्रबंधन चाहिए।",
-    whoAdv4: "एम्बेडेड रणनीतिक सीट चाहने वाले प्रिंसिपल, विजिटिंग कंसल्टेंट नहीं।",
+    whoAdv4: "ऐसे राजनीतिक नेता जो चाहते हैं कि एक रणनीतिकार उनकी टीम के साथ मिलकर काम करे।",
     moduleWho: "कौन उपयोग करता है",
     moduleImproves: "कौन सी दृश्यता सुधरती है",
     platformWhatKicker: "यह क्या है",
-    platformWhatTitle: "Mandata.ai क्या है — क्षेत्रीय ऑपरेटिंग सिस्टम, ब्लास्ट लिस्ट नहीं।",
+    platformWhatTitle: "Mandata AI क्या है: सांसदों, विधायकों और अभियान टीमों के लिए क्षेत्रीय प्रबंधन प्लेटफ़ॉर्म",
     platformWhatBody:
-      "Mandata.ai मार्केटिंग क्लाउड नहीं, अनियंत्रित बॉट नहीं। भारत के लिए राजनीतिक ऑपरेशन्स प्लेटफ़ॉर्म: घर, बूथ, केस, आउटरीच, स्वीकृत कार्य — अनुमति-युक्त पहुँच पर। अभियान इसे बूथ फ़ाइल की तरह उपयोग करते हैं। जनप्रतिनिधि जन-सुनवाई, नागरिक संपर्क और निधि अनुशासन की तरह।",
+      "[Mandata AI](/mandata) भारत के लिए एक राजनीतिक ऑपरेशन्स प्लेटफ़ॉर्म है। यह घर, बूथ, शिकायत के मामले, मतदाता संपर्क और स्वीकृत कार्य एक जगह रखता है, अनुमति-आधारित पहुँच के साथ। अभियान टीमें इसे अपनी बूथ फ़ाइल की तरह उपयोग करती हैं। सांसद और विधायक इसे जन-सुनवाई की शिकायतों, नागरिक संपर्क और निधि ट्रैकिंग के लिए उपयोग करते हैं।",
     platformWhoKicker: "यह किसके लिए है",
     platformWhoTitle: "बैठे सांसद, विधायक, क्षेत्रीय कार्यालय, और पार्टी ऑपरेशन्स।",
     forParties: "पार्टियों के लिए",

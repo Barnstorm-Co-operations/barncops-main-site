@@ -2,19 +2,19 @@ export const SERVE = {
   en: {
     kicker: "Who we sit with",
     title: "Who Barnstorm Co-operations serves",
-    lede: "A political consulting firm in India for principals who treat the race — and the office after it — as one operating problem.",
+    lede: "A political consulting firm in India for candidates, MPs, MLAs and party units who plan the campaign and the work after the result together.",
     items: [
       {
         title: "Candidates in active campaign windows",
-        body: "Election campaign management when the clock is real: win number, booth file, narrative strategy, political war-room. Not a slogan workshop.",
+        body: "Election campaign management for candidates in a live race: win number, booth-wise planning, narrative strategy and a political war-room.",
       },
       {
         title: "Sitting MPs and MLAs",
-        body: "Constituency operations after the oath — Jan-Sunwai workflow management, citizen feedback, MPLADS / MLACDS tracking, booth intelligence that does not reset on counting day.",
+        body: "Constituency work after the oath: Jan-Sunwai grievance handling, citizen feedback, MPLADS / MLACDS tracking and booth-level follow-up that continues after counting day.",
       },
       {
         title: "Party units and central operations",
-        body: "A common constituency graph, named access, and a war-room seat where the race is live. Political operations for India, not a vendor stack.",
+        body: "One shared constituency record with named user access, and a seat in the war-room while the race is live.",
       },
       {
         title: "Constituency offices",
@@ -22,34 +22,34 @@ export const SERVE = {
       },
       {
         title: "Serious principals on high-stakes mandates",
-        body: "Embedded command for institutional political operators and, where the brief is real, investors in civic infrastructure.",
+        body: "Dedicated campaign support for senior political leaders and party organisations handling high-stakes mandates.",
       },
     ],
   },
   hi: {
     kicker: "हम किसके साथ बैठते हैं",
     title: "बार्नस्टॉर्म को-ऑपरेशन्स किसके लिए है",
-    lede: "भारत की एक राजनीतिक परामर्श संस्था — उन प्रिंसिपलों के लिए जो चुनाव और उसके बाद के कार्यालय को एक ही ऑपरेटिंग समस्या मानते हैं।",
+    lede: "भारत की एक राजनीतिक परामर्श संस्था, उन उम्मीदवारों, सांसदों, विधायकों और पार्टी इकाइयों के लिए जो अभियान और नतीजे के बाद के काम की योजना साथ बनाते हैं।",
     items: [
       {
         title: "सक्रिय अभियान खिड़की में उम्मीदवार",
-        body: "जब घड़ी असली हो: विजय संख्या, बूथ फ़ाइल, कथा रणनीति, राजनीतिक वॉर-रूम। नारा कार्यशाला नहीं।",
+        body: "सक्रिय चुनाव में उम्मीदवारों के लिए चुनाव अभियान प्रबंधन: विजय संख्या, बूथ-वार योजना, कथा रणनीति और राजनीतिक वॉर-रूम।",
       },
       {
         title: "बैठे सांसद और विधायक",
-        body: "शपथ के बाद क्षेत्रीय संचालन — जन-सुनवाई वर्कफ़्लो, नागरिक प्रतिक्रिया, MPLADS / MLACDS ट्रैकिंग, बूथ इंटेलिजेंस जो गिनती के दिन रीसेट न हो।",
+        body: "शपथ के बाद क्षेत्र का काम: जन-सुनवाई की शिकायतें, नागरिक प्रतिक्रिया, MPLADS / MLACDS ट्रैकिंग और बूथ-स्तर का फ़ॉलो-अप जो गिनती के बाद भी चलता रहता है।",
       },
       {
         title: "पार्टी इकाइयाँ और केंद्रीय संचालन",
-        body: "साझा क्षेत्रीय ग्राफ़, नामित पहुँच, और जहाँ दौड़ जीवित है वहाँ एक वॉर-रूम सीट।",
+        body: "नामित उपयोगकर्ता पहुँच के साथ एक साझा क्षेत्रीय रिकॉर्ड, और चुनाव के दौरान वॉर-रूम में एक सीट।",
       },
       {
         title: "क्षेत्रीय कार्यालय",
-        body: "शिकायत निवारण, मानचित्र के विरुद्ध उपस्थिति, निधि-ट्रैकिंग दृश्यता, एक फ़ाइल जिसके विरुद्ध डेस्क केस बंद कर सके।",
+        body: "शिकायत निवारण, मानचित्र पर उपस्थिति, निधि-ट्रैकिंग दृश्यता, एक फ़ाइल जिसके विरुद्ध डेस्क केस बंद कर सके।",
       },
       {
         title: "उच्च-दांव वाले गंभीर प्रिंसिपल",
-        body: "संस्थागत राजनीतिक ऑपरेटरों के लिए एम्बेडेड कमांड, और जहाँ ब्रीफ असली हो, नागरिक अवसंरचना के निवेशकों के लिए।",
+        body: "उच्च-दांव वाले जनादेश संभाल रहे वरिष्ठ राजनीतिक नेताओं और पार्टी संगठनों के लिए समर्पित अभियान सहयोग।",
       },
     ],
   },
@@ -59,7 +59,7 @@ export const OFFER = {
   en: {
     kicker: "How the work is bought",
     title: "Advisory, Mandata.ai, or both",
-    lede: "Barnstorm Co-operations is one political consulting firm with two engines. Buy the seat, license the constituency management platform, or sit both — the graph is the same either way.",
+    lede: "Barnstorm Co-operations offers political consulting and the [Mandata AI](/mandata) constituency management platform. You can hire our team for your campaign, license Mandata AI for your office, or use both together.",
     forLabel: "Who it is for",
     incLabel: "What it includes",
     whenLabel: "When to choose it",
@@ -88,7 +88,7 @@ export const OFFER = {
       },
       {
         kicker: "03",
-        kind: "Seat + graph",
+        kind: "Consulting + Mandata AI",
         title: "Combined engagement",
         sig: "The room and the operating system. Campaign-to-governance as one brief.",
         for: "First-time principals, rebuilds, races inside ninety days, and offices that cannot afford a reset on counting day.",
@@ -102,7 +102,7 @@ export const OFFER = {
   hi: {
     kicker: "कार्य कैसे खरीदा जाता है",
     title: "सलाह, Mandata.ai, या दोनों",
-    lede: "बार्नस्टॉर्म को-ऑपरेशन्स एक राजनीतिक परामर्श संस्था, दो इंजन। सीट खरीदें, क्षेत्रीय प्रबंधन प्लेटफ़ॉर्म लाइसेंस करें, या दोनों बैठें — ग्राफ़ एक ही रहता है।",
+    lede: "बार्नस्टॉर्म को-ऑपरेशन्स राजनीतिक परामर्श और [Mandata AI](/mandata) क्षेत्रीय प्रबंधन प्लेटफ़ॉर्म देता है। आप अपने अभियान के लिए हमारी टीम की सेवाएँ ले सकते हैं, अपने कार्यालय के लिए Mandata AI का लाइसेंस ले सकते हैं, या दोनों का साथ में उपयोग कर सकते हैं।",
     forLabel: "किसके लिए",
     incLabel: "क्या शामिल है",
     whenLabel: "कब चुनें",
@@ -131,7 +131,7 @@ export const OFFER = {
       },
       {
         kicker: "03",
-        kind: "सीट + ग्राफ़",
+        kind: "परामर्श + Mandata AI",
         title: "संयुक्त एंगेजमेंट",
         sig: "कक्ष और ऑपरेटिंग सिस्टम। अभियान-से-शासन एक ब्रीफ।",
         for: "पहली बार के प्रिंसिपल, पुनर्निर्माण, नब्बे दिनों के भीतर की दौड़, और वे कार्यालय जो गिनती के दिन रीसेट नहीं सह सकते।",
@@ -154,8 +154,8 @@ export const WHY = {
         body: "Named where the record is public. Silent where the race is live. Barnstorm Co-operations will not sit both sides of a contest. Live files stay inside the room that owns them.",
       },
       {
-        title: "Booth-level intelligence, not folklore",
-        body: "Universes against the actual roll. Nightly reconciliation. Booth micro-targeting a booth agent can argue with — the unit of election campaign management, not a ground-team rumour.",
+        title: "Booth-level intelligence from the electoral roll",
+        body: "We build booth lists from the actual electoral roll and update them every night. Booth teams can check and question the targeting, which keeps election campaign management tied to ground reality.",
       },
       {
         title: "Field-to-command continuity",
@@ -163,11 +163,11 @@ export const WHY = {
       },
       {
         title: "Campaign-to-governance continuity",
-        body: "Counting day is a handoff, not an archive. Jan-Sunwai workflow management, citizen feedback analysis, and MPLADS / MLACDS sit on the household that was just in the race.",
+        body: "After counting day, the campaign record becomes the base for constituency work: Jan-Sunwai grievances, citizen feedback and MPLADS / MLACDS tracking for the same households.",
       },
       {
-        title: "An embedded seat, not a visiting consultant",
-        body: "Political strategy consulting as a named chair in the war-room. Models are staff, not oracles. Execution rhythm for the room, not a forty-slide deck left on the table.",
+        title: "A consultant who works inside your war-room",
+        body: "Our political strategy consultant works as a named member of your war-room. Data supports the team's decisions, and you get a working plan instead of a long presentation.",
       },
     ],
   },
@@ -180,8 +180,8 @@ export const WHY = {
         body: "जहाँ रिकॉर्ड सार्वजनिक है, नाम। जहाँ दौड़ जीवित है, मौन। हम एक ही चुनाव के दोनों पक्ष नहीं बैठते। जीवित फ़ाइल उसी कमरे में रहती है जिसका वह है।",
       },
       {
-        title: "बूथ-स्तरीय इंटेलिजेंस, लोककथा नहीं",
-        body: "वास्तविक रोल के विरुद्ध यूनिवर्स। रात्रिकालीन समाधान। बूथ माइक्रो-टारगेटिंग जिससे बूथ एजेंट बहस कर सके।",
+        title: "मतदाता सूची से बूथ-स्तरीय इंटेलिजेंस",
+        body: "हम असली मतदाता सूची से बूथ सूचियाँ बनाते हैं और उन्हें हर रात अपडेट करते हैं। बूथ टीमें टारगेटिंग को जाँच सकती हैं और उस पर सवाल कर सकती हैं, जिससे चुनाव अभियान प्रबंधन ज़मीनी हकीकत से जुड़ा रहता है।",
       },
       {
         title: "फ़ील्ड से कमांड तक निरंतरता",
@@ -189,11 +189,11 @@ export const WHY = {
       },
       {
         title: "अभियान से शासन तक निरंतरता",
-        body: "गिनती का दिन हैंडऑफ़ है, संग्रह नहीं। जन-सुनवाई, नागरिक प्रतिक्रिया, MPLADS / MLACDS उसी घर पर बैठते हैं जो अभी दौड़ में था।",
+        body: "गिनती के बाद अभियान का रिकॉर्ड क्षेत्र के काम का आधार बनता है: उन्हीं घरों के लिए जन-सुनवाई की शिकायतें, नागरिक प्रतिक्रिया और MPLADS / MLACDS ट्रैकिंग।",
       },
       {
-        title: "एम्बेडेड सीट, विजिटिंग कंसल्टेंट नहीं",
-        body: "वॉर-रूम में नामित कुर्सी के रूप में राजनीतिक रणनीति। मॉडल स्टाफ़ हैं, देववाणी नहीं।",
+        title: "एक सलाहकार जो आपके वॉर-रूम के अंदर काम करता है",
+        body: "हमारा राजनीतिक रणनीति सलाहकार आपके वॉर-रूम के नामित सदस्य के रूप में काम करता है। डेटा टीम के निर्णयों में मदद करता है, और आपको लंबी प्रस्तुति की जगह काम करने लायक योजना मिलती है।",
       },
     ],
   },
@@ -212,7 +212,7 @@ export const PROCESS = {
       {
         n: "02",
         title: "Strategic diagnostic",
-        body: "A director at Barnstorm Co-operations reads it. If there is no fit, we say so. If there is, we name the problem in operating terms — not a capability brochure.",
+        body: "A director at Barnstorm Co-operations reads it. If there is no fit, we say so. If there is, we describe the problem in practical terms.",
       },
       {
         n: "03",
@@ -222,12 +222,12 @@ export const PROCESS = {
       {
         n: "04",
         title: "Operating cadence design",
-        body: "Decision rights, Friday memo, booth write-back, and — if licensed — the Mandata.ai instance under named roles.",
+        body: "Decision rights, Friday memo, booth write-back and, if licensed, the Mandata.ai instance under named roles.",
       },
       {
         n: "05",
         title: "Embedded execution rhythm",
-        body: "The seat is occupied. Field gets a sentence it can argue with. Principals get the next 72 hours, not an archive.",
+        body: "Our strategist works inside your team. Field teams get clear instructions they can question, and leaders get the plan for the next 72 hours.",
       },
     ],
   },
@@ -243,7 +243,7 @@ export const PROCESS = {
       {
         n: "02",
         title: "रणनीतिक डायग्नोस्टिक",
-        body: "बार्नस्टॉर्म को-ऑपरेशन्स का निदेशक पढ़ता है। फ़िट नहीं तो हम कहते हैं। फ़िट हो तो समस्या को ऑपरेटिंग भाषा में नाम देते हैं।",
+        body: "बार्नस्टॉर्म को-ऑपरेशन्स का एक निदेशक इसे पढ़ता है। फ़िट नहीं तो हम कह देते हैं। फ़िट हो तो हम समस्या को व्यावहारिक भाषा में बताते हैं।",
       },
       {
         n: "03",
@@ -258,7 +258,7 @@ export const PROCESS = {
       {
         n: "05",
         title: "एम्बेडेड निष्पादन लय",
-        body: "सीट भरी जाती है। फ़ील्ड को एक वाक्य मिलता है जिससे बहस हो सके। प्रिंसिपल को अगले 72 घंटे मिलते हैं, संग्रह नहीं।",
+        body: "हमारा रणनीतिकार आपकी टीम के अंदर काम करता है। फ़ील्ड टीमों को साफ़ निर्देश मिलते हैं जिन पर वे सवाल कर सकें, और नेताओं को अगले 72 घंटों की योजना।",
       },
     ],
   },

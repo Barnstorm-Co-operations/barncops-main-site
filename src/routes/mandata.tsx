@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { PageHero } from "@/components/layout/page-hero";
 import { IndiaFootprint } from "@/components/map/india-footprint";
 import { OsMock } from "@/components/firm/os-mock";
+import { Rich } from "@/components/firm/rich-text";
 import { FaqBlock } from "@/components/firm/faq-block";
 import { CloseCta } from "@/components/firm/close-cta";
 import { MODULES, OS_STATS, PLATFORM_WHO } from "@/lib/content/platform";
@@ -78,7 +79,7 @@ function Mandata() {
         <div className="mx-auto max-w-7xl relative z-10 px-6 py-16 md:px-12 md:py-24">
           <p className="eyebrow">{t("platformWhatKicker")}</p>
           <h2 className="type-section mt-3 max-w-3xl text-fg">{t("platformWhatTitle")}</h2>
-          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">{t("platformWhatBody")}</p>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted sm:text-base"><Rich text={t("platformWhatBody")} /></p>
         </div>
       </section>
 

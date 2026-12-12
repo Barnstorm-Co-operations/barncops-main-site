@@ -54,20 +54,20 @@ export const IMPACT = [
 
 export const PRINCIPLES = [
   {
-    title: "The room is not the map",
+    title: "Strategy must match the booth sheet",
     body: "Strategy that cannot be located on a booth sheet is a speech. We write both, but we do not confuse them.",
   },
   {
     title: "MPs and MLAs are a different animal",
-    body: "Campaigns end. Governing does not. The same graph that finds a persuadable booth should route a Jan-Sunwai, an MPLADS file, and a funeral wreath.",
+    body: "Campaigns end, but governing continues. The same booth-wise record that identifies persuadable booths can also track Jan-Sunwai grievances and MPLADS files.",
   },
   {
-    title: "Models are staff, not oracles",
+    title: "Data supports decisions; people make them",
     body: "A briefing is useful when a booth agent can argue with it. Ours are designed to be contradicted, then updated that night.",
   },
   {
     title: "The work is the credential",
-    body: "We sit with parties and principals across the spectrum. The file, not the theatre, is what we put on the table.",
+    body: "We work with parties and leaders across the spectrum, and we put the actual booth and constituency record on the table.",
   },
 ] as const;
 

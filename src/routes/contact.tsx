@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { IntakeForm } from "@/components/contact/intake-form";
 import { WhatsAppCta } from "@/components/contact/whatsapp-cta";
-import { IntelligenceFeed } from "@/components/firm/intelligence-feed";
 import { PageHero } from "@/components/layout/page-hero";
 import { FaqBlock } from "@/components/firm/faq-block";
 import { BHOPAL_ADDRESS_TEXT, FIRM } from "@/lib/content/firm";
@@ -125,7 +124,6 @@ function Contact() {
           </aside>
         </div>
       </section>
-      <IntelligenceFeed />
       <FaqBlock kicker={t("faqKicker")} title={t("faqContactTitle")} items={faqs} />
     </main>
   );

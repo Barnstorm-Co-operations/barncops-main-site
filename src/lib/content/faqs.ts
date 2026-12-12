@@ -81,7 +81,7 @@ export const ADVISORY_FAQS = {
     },
     {
       q: "What is political war-room management here?",
-      a: "Named decision rights, a rapid-response desk, paid and earned as one channel, and a Friday memo the field can execute. Not a war-room photograph.",
+      a: "Named decision rights, a rapid-response desk, paid and earned media handled together, and a Friday memo the field team can act on.",
     },
     {
       q: "How fast can a race command stand up?",
@@ -107,7 +107,7 @@ export const ADVISORY_FAQS = {
     },
     {
       q: "यहाँ राजनीतिक वॉर-रूम प्रबंधन क्या है?",
-      a: "नामित निर्णय अधिकार, रैपिड-रिस्पॉन्स डेस्क, पेड और अर्न्ड एक चैनल, शुक्रवार मेमो। वॉर-रूम फ़ोटो नहीं।",
+      a: "नामित निर्णय अधिकार, रैपिड-रिस्पॉन्स डेस्क, पेड और अर्न्ड मीडिया एक साथ, और शुक्रवार का मेमो जिस पर फ़ील्ड टीम काम कर सके।",
     },
     {
       q: "रेस कमांड कितनी जल्दी खड़ा होता है?",
@@ -120,7 +120,7 @@ export const PLATFORM_FAQS = {
   en: [
     {
       q: "Who should use Mandata.ai?",
-      a: "Sitting MPs and MLAs, constituency offices, party operations teams, campaign command structures, and large public-facing political offices that need a constituency operating system — not a blast list.",
+      a: "Sitting MPs and MLAs, constituency offices, party operations teams, campaign teams and large public-facing political offices.",
     },
     {
       q: "Can the platform be used without advisory?",
@@ -136,7 +136,7 @@ export const PLATFORM_FAQS = {
     },
     {
       q: "Is this a political CRM?",
-      a: "It is a constituency management platform with CRM-like outreach — permissioned, logged, and scoped by role. It is a political operations platform for India, not a generic marketing cloud.",
+      a: "It is a constituency management platform with permission-based, logged outreach controlled by user role, built for political operations in India.",
     },
     {
       q: "Where does automated assistance sit?",
@@ -146,7 +146,7 @@ export const PLATFORM_FAQS = {
   hi: [
     {
       q: "Mandata.ai किसे उपयोग करना चाहिए?",
-      a: "बैठे सांसद-विधायक, क्षेत्रीय कार्यालय, पार्टी ऑपरेशन्स, अभियान कमांड, बड़े सार्वजनिक कार्यालय — जिन्हें क्षेत्रीय ऑपरेटिंग सिस्टम चाहिए।",
+      a: "बैठे सांसद-विधायक, क्षेत्रीय कार्यालय, पार्टी ऑपरेशन्स टीमें, अभियान टीमें और बड़े सार्वजनिक राजनीतिक कार्यालय।",
     },
     {
       q: "सलाह के बिना प्लेटफ़ॉर्म चल सकता है?",
@@ -162,7 +162,7 @@ export const PLATFORM_FAQS = {
     },
     {
       q: "क्या यह राजनीतिक CRM है?",
-      a: "अनुमति-युक्त, लॉग्ड आउटरीच वाला क्षेत्रीय प्रबंधन प्लेटफ़ॉर्म। सामान्य मार्केटिंग क्लाउड नहीं।",
+      a: "यह अनुमति-आधारित, लॉग की गई आउटरीच वाला क्षेत्रीय प्रबंधन प्लेटफ़ॉर्म है, जिसे उपयोगकर्ता की भूमिका से नियंत्रित किया जाता है और भारत में राजनीतिक ऑपरेशन्स के लिए बनाया गया है।",
     },
     {
       q: "स्वचालित सहायता कहाँ बैठती है?",
