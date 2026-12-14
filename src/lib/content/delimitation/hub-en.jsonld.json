@@ -45,9 +45,6 @@
       "url": "https://www.barncops.in/delimitation",
       "name": "Delimitation 2026: State-wise Lok Sabha and Assembly Seats",
       "inLanguage": "en-IN",
-      "isPartOf": {
-        "@id": "https://www.barncops.in/#website"
-      },
       "breadcrumb": {
         "@id": "https://www.barncops.in/delimitation#breadcrumb"
       },
