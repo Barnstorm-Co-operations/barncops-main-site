@@ -15,6 +15,7 @@ import { Route as AdvisoryRouteImport } from './routes/advisory'
 import { Route as CareersRouteImport } from './routes/careers'
 import { Route as ConsoleRouteImport } from './routes/console'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DelimitationRouteImport } from './routes/delimitation'
 import { Route as ElectionCampaignManagementRouteImport } from './routes/election-campaign-management'
 import { Route as GovernanceRouteImport } from './routes/governance'
 import { Route as InsightsRouteImport } from './routes/insights'
@@ -36,10 +37,12 @@ import { Route as ApiWaWarmRouteImport } from './routes/api.wa-warm'
 import { Route as ConsoleIndexRouteImport } from './routes/console.index'
 import { Route as ConsoleIntakeRouteImport } from './routes/console.intake'
 import { Route as ConsoleWhatsappRouteImport } from './routes/console.whatsapp'
+import { Route as HiDelimitationRouteImport } from './routes/hi.delimitation'
 import { Route as InsightsIndexRouteImport } from './routes/insights.index'
 import { Route as InsightsSlugRouteImport } from './routes/insights.$slug'
 import { Route as RosterIndexRouteImport } from './routes/roster.index'
 import { Route as RosterRoleRouteImport } from './routes/roster.$role'
+import { Route as ShubhTiwariDelimitationRouteImport } from './routes/shubh-tiwari.delimitation'
 import { Route as AdminWaInboxIndexRouteImport } from './routes/admin.wa-inbox.index'
 import { Route as AdminWaInboxIdRouteImport } from './routes/admin.wa-inbox.$id'
 import { Route as ApiAdminIntakeRouteImport } from './routes/api.admin.intake'
@@ -49,6 +52,7 @@ import { Route as ApiWhatsappNotifyRouteImport } from './routes/api.whatsapp.not
 import { Route as ApiWhatsappSendRouteImport } from './routes/api.whatsapp.send'
 import { Route as ApiWhatsappWebhookRouteImport } from './routes/api.whatsapp.webhook'
 import { Route as ApiXWebhookRouteImport } from './routes/api.x.webhook'
+import { Route as HiShubhTiwariDelimitationRouteImport } from './routes/hi.shubh-tiwari.delimitation'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -78,6 +82,11 @@ const ConsoleRoute = ConsoleRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DelimitationRoute = DelimitationRouteImport.update({
+  id: '/delimitation',
+  path: '/delimitation',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ElectionCampaignManagementRoute =
@@ -187,6 +196,11 @@ const ConsoleWhatsappRoute = ConsoleWhatsappRouteImport.update({
   path: '/whatsapp',
   getParentRoute: () => ConsoleRoute,
 } as any)
+const HiDelimitationRoute = HiDelimitationRouteImport.update({
+  id: '/hi/delimitation',
+  path: '/hi/delimitation',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const InsightsIndexRoute = InsightsIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -206,6 +220,11 @@ const RosterRoleRoute = RosterRoleRouteImport.update({
   id: '/$role',
   path: '/$role',
   getParentRoute: () => RosterRoute,
+} as any)
+const ShubhTiwariDelimitationRoute = ShubhTiwariDelimitationRouteImport.update({
+  id: '/delimitation',
+  path: '/delimitation',
+  getParentRoute: () => ShubhTiwariRoute,
 } as any)
 const AdminWaInboxIndexRoute = AdminWaInboxIndexRouteImport.update({
   id: '/admin/wa-inbox/',
@@ -252,6 +271,12 @@ const ApiXWebhookRoute = ApiXWebhookRouteImport.update({
   path: '/api/x/webhook',
   getParentRoute: () => rootRouteImport,
 } as any)
+const HiShubhTiwariDelimitationRoute =
+  HiShubhTiwariDelimitationRouteImport.update({
+    id: '/hi/shubh-tiwari/delimitation',
+    path: '/hi/shubh-tiwari/delimitation',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -260,6 +285,7 @@ export interface FileRoutesByFullPath {
   '/careers': typeof CareersRoute
   '/console': typeof ConsoleRouteWithChildren
   '/contact': typeof ContactRoute
+  '/delimitation': typeof DelimitationRoute
   '/election-campaign-management': typeof ElectionCampaignManagementRoute
   '/governance': typeof GovernanceRoute
   '/insights': typeof InsightsRouteWithChildren
@@ -270,7 +296,7 @@ export interface FileRoutesByFullPath {
   '/political-social-media-management': typeof PoliticalSocialMediaManagementRoute
   '/privacy': typeof PrivacyRoute
   '/roster': typeof RosterRouteWithChildren
-  '/shubh-tiwari': typeof ShubhTiwariRoute
+  '/shubh-tiwari': typeof ShubhTiwariRouteWithChildren
   '/terms': typeof TermsRoute
   '/track-record': typeof TrackRecordRoute
   '/work': typeof WorkRoute
@@ -280,8 +306,10 @@ export interface FileRoutesByFullPath {
   '/api/wa-warm': typeof ApiWaWarmRoute
   '/console/intake': typeof ConsoleIntakeRoute
   '/console/whatsapp': typeof ConsoleWhatsappRoute
+  '/hi/delimitation': typeof HiDelimitationRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/roster/$role': typeof RosterRoleRoute
+  '/shubh-tiwari/delimitation': typeof ShubhTiwariDelimitationRoute
   '/console/': typeof ConsoleIndexRoute
   '/insights/': typeof InsightsIndexRoute
   '/roster/': typeof RosterIndexRoute
@@ -293,6 +321,7 @@ export interface FileRoutesByFullPath {
   '/api/whatsapp/send': typeof ApiWhatsappSendRoute
   '/api/whatsapp/webhook': typeof ApiWhatsappWebhookRoute
   '/api/x/webhook': typeof ApiXWebhookRoute
+  '/hi/shubh-tiwari/delimitation': typeof HiShubhTiwariDelimitationRoute
   '/admin/wa-inbox/': typeof AdminWaInboxIndexRoute
 }
 export interface FileRoutesByTo {
@@ -301,6 +330,7 @@ export interface FileRoutesByTo {
   '/advisory': typeof AdvisoryRoute
   '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
+  '/delimitation': typeof DelimitationRoute
   '/election-campaign-management': typeof ElectionCampaignManagementRoute
   '/governance': typeof GovernanceRoute
   '/mandata': typeof MandataRoute
@@ -309,7 +339,7 @@ export interface FileRoutesByTo {
   '/political-consulting': typeof PoliticalConsultingRoute
   '/political-social-media-management': typeof PoliticalSocialMediaManagementRoute
   '/privacy': typeof PrivacyRoute
-  '/shubh-tiwari': typeof ShubhTiwariRoute
+  '/shubh-tiwari': typeof ShubhTiwariRouteWithChildren
   '/terms': typeof TermsRoute
   '/track-record': typeof TrackRecordRoute
   '/work': typeof WorkRoute
@@ -319,8 +349,10 @@ export interface FileRoutesByTo {
   '/api/wa-warm': typeof ApiWaWarmRoute
   '/console/intake': typeof ConsoleIntakeRoute
   '/console/whatsapp': typeof ConsoleWhatsappRoute
+  '/hi/delimitation': typeof HiDelimitationRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/roster/$role': typeof RosterRoleRoute
+  '/shubh-tiwari/delimitation': typeof ShubhTiwariDelimitationRoute
   '/console': typeof ConsoleIndexRoute
   '/insights': typeof InsightsIndexRoute
   '/roster': typeof RosterIndexRoute
@@ -332,6 +364,7 @@ export interface FileRoutesByTo {
   '/api/whatsapp/send': typeof ApiWhatsappSendRoute
   '/api/whatsapp/webhook': typeof ApiWhatsappWebhookRoute
   '/api/x/webhook': typeof ApiXWebhookRoute
+  '/hi/shubh-tiwari/delimitation': typeof HiShubhTiwariDelimitationRoute
   '/admin/wa-inbox': typeof AdminWaInboxIndexRoute
 }
 export interface FileRoutesById {
@@ -342,6 +375,7 @@ export interface FileRoutesById {
   '/careers': typeof CareersRoute
   '/console': typeof ConsoleRouteWithChildren
   '/contact': typeof ContactRoute
+  '/delimitation': typeof DelimitationRoute
   '/election-campaign-management': typeof ElectionCampaignManagementRoute
   '/governance': typeof GovernanceRoute
   '/insights': typeof InsightsRouteWithChildren
@@ -352,7 +386,7 @@ export interface FileRoutesById {
   '/political-social-media-management': typeof PoliticalSocialMediaManagementRoute
   '/privacy': typeof PrivacyRoute
   '/roster': typeof RosterRouteWithChildren
-  '/shubh-tiwari': typeof ShubhTiwariRoute
+  '/shubh-tiwari': typeof ShubhTiwariRouteWithChildren
   '/terms': typeof TermsRoute
   '/track-record': typeof TrackRecordRoute
   '/work': typeof WorkRoute
@@ -362,8 +396,10 @@ export interface FileRoutesById {
   '/api/wa-warm': typeof ApiWaWarmRoute
   '/console/intake': typeof ConsoleIntakeRoute
   '/console/whatsapp': typeof ConsoleWhatsappRoute
+  '/hi/delimitation': typeof HiDelimitationRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/roster/$role': typeof RosterRoleRoute
+  '/shubh-tiwari/delimitation': typeof ShubhTiwariDelimitationRoute
   '/console/': typeof ConsoleIndexRoute
   '/insights/': typeof InsightsIndexRoute
   '/roster/': typeof RosterIndexRoute
@@ -375,6 +411,7 @@ export interface FileRoutesById {
   '/api/whatsapp/send': typeof ApiWhatsappSendRoute
   '/api/whatsapp/webhook': typeof ApiWhatsappWebhookRoute
   '/api/x/webhook': typeof ApiXWebhookRoute
+  '/hi/shubh-tiwari/delimitation': typeof HiShubhTiwariDelimitationRoute
   '/admin/wa-inbox/': typeof AdminWaInboxIndexRoute
 }
 export interface FileRouteTypes {
@@ -386,6 +423,7 @@ export interface FileRouteTypes {
     | '/careers'
     | '/console'
     | '/contact'
+    | '/delimitation'
     | '/election-campaign-management'
     | '/governance'
     | '/insights'
@@ -406,8 +444,10 @@ export interface FileRouteTypes {
     | '/api/wa-warm'
     | '/console/intake'
     | '/console/whatsapp'
+    | '/hi/delimitation'
     | '/insights/$slug'
     | '/roster/$role'
+    | '/shubh-tiwari/delimitation'
     | '/console/'
     | '/insights/'
     | '/roster/'
@@ -419,6 +459,7 @@ export interface FileRouteTypes {
     | '/api/whatsapp/send'
     | '/api/whatsapp/webhook'
     | '/api/x/webhook'
+    | '/hi/shubh-tiwari/delimitation'
     | '/admin/wa-inbox/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -427,6 +468,7 @@ export interface FileRouteTypes {
     | '/advisory'
     | '/careers'
     | '/contact'
+    | '/delimitation'
     | '/election-campaign-management'
     | '/governance'
     | '/mandata'
@@ -445,8 +487,10 @@ export interface FileRouteTypes {
     | '/api/wa-warm'
     | '/console/intake'
     | '/console/whatsapp'
+    | '/hi/delimitation'
     | '/insights/$slug'
     | '/roster/$role'
+    | '/shubh-tiwari/delimitation'
     | '/console'
     | '/insights'
     | '/roster'
@@ -458,6 +502,7 @@ export interface FileRouteTypes {
     | '/api/whatsapp/send'
     | '/api/whatsapp/webhook'
     | '/api/x/webhook'
+    | '/hi/shubh-tiwari/delimitation'
     | '/admin/wa-inbox'
   id:
     | '__root__'
@@ -467,6 +512,7 @@ export interface FileRouteTypes {
     | '/careers'
     | '/console'
     | '/contact'
+    | '/delimitation'
     | '/election-campaign-management'
     | '/governance'
     | '/insights'
@@ -487,8 +533,10 @@ export interface FileRouteTypes {
     | '/api/wa-warm'
     | '/console/intake'
     | '/console/whatsapp'
+    | '/hi/delimitation'
     | '/insights/$slug'
     | '/roster/$role'
+    | '/shubh-tiwari/delimitation'
     | '/console/'
     | '/insights/'
     | '/roster/'
@@ -500,6 +548,7 @@ export interface FileRouteTypes {
     | '/api/whatsapp/send'
     | '/api/whatsapp/webhook'
     | '/api/x/webhook'
+    | '/hi/shubh-tiwari/delimitation'
     | '/admin/wa-inbox/'
   fileRoutesById: FileRoutesById
 }
@@ -510,6 +559,7 @@ export interface RootRouteChildren {
   CareersRoute: typeof CareersRoute
   ConsoleRoute: typeof ConsoleRouteWithChildren
   ContactRoute: typeof ContactRoute
+  DelimitationRoute: typeof DelimitationRoute
   ElectionCampaignManagementRoute: typeof ElectionCampaignManagementRoute
   GovernanceRoute: typeof GovernanceRoute
   InsightsRoute: typeof InsightsRouteWithChildren
@@ -520,7 +570,7 @@ export interface RootRouteChildren {
   PoliticalSocialMediaManagementRoute: typeof PoliticalSocialMediaManagementRoute
   PrivacyRoute: typeof PrivacyRoute
   RosterRoute: typeof RosterRouteWithChildren
-  ShubhTiwariRoute: typeof ShubhTiwariRoute
+  ShubhTiwariRoute: typeof ShubhTiwariRouteWithChildren
   TermsRoute: typeof TermsRoute
   TrackRecordRoute: typeof TrackRecordRoute
   WorkRoute: typeof WorkRoute
@@ -528,6 +578,7 @@ export interface RootRouteChildren {
   ApiIntakeRoute: typeof ApiIntakeRoute
   ApiPublicConfigRoute: typeof ApiPublicConfigRoute
   ApiWaWarmRoute: typeof ApiWaWarmRoute
+  HiDelimitationRoute: typeof HiDelimitationRoute
   AdminWaInboxIdRoute: typeof AdminWaInboxIdRoute
   ApiAdminIntakeRoute: typeof ApiAdminIntakeRoute
   ApiAdminWhatsappRoute: typeof ApiAdminWhatsappRoute
@@ -536,6 +587,7 @@ export interface RootRouteChildren {
   ApiWhatsappSendRoute: typeof ApiWhatsappSendRoute
   ApiWhatsappWebhookRoute: typeof ApiWhatsappWebhookRoute
   ApiXWebhookRoute: typeof ApiXWebhookRoute
+  HiShubhTiwariDelimitationRoute: typeof HiShubhTiwariDelimitationRoute
   AdminWaInboxIndexRoute: typeof AdminWaInboxIndexRoute
 }
 
@@ -581,6 +633,13 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/delimitation': {
+      id: '/delimitation'
+      path: '/delimitation'
+      fullPath: '/delimitation'
+      preLoaderRoute: typeof DelimitationRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/election-campaign-management': {
@@ -730,6 +789,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ConsoleWhatsappRouteImport
       parentRoute: typeof ConsoleRoute
     }
+    '/hi/delimitation': {
+      id: '/hi/delimitation'
+      path: '/hi/delimitation'
+      fullPath: '/hi/delimitation'
+      preLoaderRoute: typeof HiDelimitationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/insights/': {
       id: '/insights/'
       path: '/'
@@ -757,6 +823,13 @@ declare module '@tanstack/react-router' {
       fullPath: '/roster/$role'
       preLoaderRoute: typeof RosterRoleRouteImport
       parentRoute: typeof RosterRoute
+    }
+    '/shubh-tiwari/delimitation': {
+      id: '/shubh-tiwari/delimitation'
+      path: '/delimitation'
+      fullPath: '/shubh-tiwari/delimitation'
+      preLoaderRoute: typeof ShubhTiwariDelimitationRouteImport
+      parentRoute: typeof ShubhTiwariRoute
     }
     '/admin/wa-inbox/': {
       id: '/admin/wa-inbox/'
@@ -821,6 +894,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiXWebhookRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/hi/shubh-tiwari/delimitation': {
+      id: '/hi/shubh-tiwari/delimitation'
+      path: '/hi/shubh-tiwari/delimitation'
+      fullPath: '/hi/shubh-tiwari/delimitation'
+      preLoaderRoute: typeof HiShubhTiwariDelimitationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -866,6 +946,18 @@ const RosterRouteChildren: RosterRouteChildren = {
 const RosterRouteWithChildren =
   RosterRoute._addFileChildren(RosterRouteChildren)
 
+interface ShubhTiwariRouteChildren {
+  ShubhTiwariDelimitationRoute: typeof ShubhTiwariDelimitationRoute
+}
+
+const ShubhTiwariRouteChildren: ShubhTiwariRouteChildren = {
+  ShubhTiwariDelimitationRoute: ShubhTiwariDelimitationRoute,
+}
+
+const ShubhTiwariRouteWithChildren = ShubhTiwariRoute._addFileChildren(
+  ShubhTiwariRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
@@ -873,6 +965,7 @@ const rootRouteChildren: RootRouteChildren = {
   CareersRoute: CareersRoute,
   ConsoleRoute: ConsoleRouteWithChildren,
   ContactRoute: ContactRoute,
+  DelimitationRoute: DelimitationRoute,
   ElectionCampaignManagementRoute: ElectionCampaignManagementRoute,
   GovernanceRoute: GovernanceRoute,
   InsightsRoute: InsightsRouteWithChildren,
@@ -883,7 +976,7 @@ const rootRouteChildren: RootRouteChildren = {
   PoliticalSocialMediaManagementRoute: PoliticalSocialMediaManagementRoute,
   PrivacyRoute: PrivacyRoute,
   RosterRoute: RosterRouteWithChildren,
-  ShubhTiwariRoute: ShubhTiwariRoute,
+  ShubhTiwariRoute: ShubhTiwariRouteWithChildren,
   TermsRoute: TermsRoute,
   TrackRecordRoute: TrackRecordRoute,
   WorkRoute: WorkRoute,
@@ -891,6 +984,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiIntakeRoute: ApiIntakeRoute,
   ApiPublicConfigRoute: ApiPublicConfigRoute,
   ApiWaWarmRoute: ApiWaWarmRoute,
+  HiDelimitationRoute: HiDelimitationRoute,
   AdminWaInboxIdRoute: AdminWaInboxIdRoute,
   ApiAdminIntakeRoute: ApiAdminIntakeRoute,
   ApiAdminWhatsappRoute: ApiAdminWhatsappRoute,
@@ -899,6 +993,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiWhatsappSendRoute: ApiWhatsappSendRoute,
   ApiWhatsappWebhookRoute: ApiWhatsappWebhookRoute,
   ApiXWebhookRoute: ApiXWebhookRoute,
+  HiShubhTiwariDelimitationRoute: HiShubhTiwariDelimitationRoute,
   AdminWaInboxIndexRoute: AdminWaInboxIndexRoute,
 }
 export const routeTree = rootRouteImport

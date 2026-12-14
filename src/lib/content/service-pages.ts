@@ -166,7 +166,7 @@ export const politicalConsulting: ServicePageCopy = {
         },
         {
           kind: "p",
-          text: "For the next cycle, start with the [2027 elections](https://atlas.barncops.in/upcoming/) calendar and the [Delimitation 2026](https://atlas.barncops.in/delimitation/) seat scenarios. Both change how a state is fought before the first booth list is printed.",
+          text: "For the next cycle, start with the [2027 elections](https://atlas.barncops.in/upcoming/) calendar and the [Delimitation 2026 hub](https://www.barncops.in/delimitation) seat scenarios. Both change how a state is fought before the first booth list is printed.",
         },
       ],
     },
