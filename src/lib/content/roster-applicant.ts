@@ -45,11 +45,10 @@ export const FORM_OPTION_BY_SLUG: Record<string, string> = {
 export const REQUIRED_EXPERIENCE_BY_SLUG: Record<string, string> = {
   "political-research-analyst":
     "Required experience: 4 to 5 years in political research, election research or similar research work.",
-  "political-data-analyst":
-    "Required experience: 4 to 5 years of field experience in data analysis or election data.",
+  "political-data-analyst": "4–5 years in election data analysis or on-ground field work.",
   "ai-backend-engineer": "Required experience: 2 to 4 years building production Python backends.",
   "cluster-manager-election-field":
-    "Locations open: Bhopal (MP), Haryana, Odisha, Hyderabad (Telangana). Pick your location in the application form.",
+    "Required: at least 2 years of experience. Location: Bhopal, Haryana, Odisha or Hyderabad (Telangana).",
   "political-social-media-manager": "Required experience: 4 to 5 years in social media management.",
   "political-graphic-designer": "Required experience: 4 to 5 years in graphic design.",
   "political-video-editor": "Required experience: 4 to 5 years in video editing.",
