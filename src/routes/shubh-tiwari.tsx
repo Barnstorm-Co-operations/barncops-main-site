@@ -198,7 +198,7 @@ function ShubhTiwariPage() {
           </p>
           <p>
             Before starting Barnstorm, Shubh was an Associate in the Political Intelligence Unit at
-            I-PAC, and served as National Strategic Consultant for the Indian Youth Congress in the 2019
+            I-PAC, and served as National Strategic Consultant for a national youth organisation in the 2019
             Lok Sabha election, where he designed and ran the Haath Uthao campaign across 100+
             constituencies. He was also lead consultant for a 2019 Haryana Assembly campaign.
           </p>

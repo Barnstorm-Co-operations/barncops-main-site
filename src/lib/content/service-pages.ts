@@ -141,7 +141,7 @@ export const politicalConsulting: ServicePageCopy = {
           kind: "ul",
           items: [
             "**Bharatiya Janata Party**: campaign engineering partner; **BJP Madhya Pradesh** (ground war room and booth file) and **BJP Jammu & Kashmir** (strategic campaign architecture)",
-            "**Indian Youth Congress**: the Haath Uthao national youth mobilisation in the 2019 Lok Sabha election",
+            "**A national youth organisation**: the Haath Uthao national youth mobilisation in the 2019 Lok Sabha election",
             "**Shri Shivraj Singh Chouhan**: narrative command and high-frequency media sentiment analysis during critical electoral phases",
             "**Panipat City (Haryana)**: two-cycle urban campaign command with a tracking layer later productised as Mandata AI",
             "**Adarsh Nagar (Delhi)**: booth micro-targeting that tied social media to ground work",
@@ -210,7 +210,7 @@ export const politicalConsulting: ServicePageCopy = {
     },
     {
       q: "Which parties do you work with?",
-      a: "We have worked with parties and principals across the spectrum, including the BJP, the Indian Youth Congress and leaders from several parties. Every engagement starts with a confidential conversation about fit, and we will not sit both sides of the same race.",
+      a: "We have worked with parties and principals across the spectrum, including the BJP, a national youth organisation and leaders from several parties. Every engagement starts with a confidential conversation about fit, and we will not sit both sides of the same race.",
     },
     {
       q: "Which states do you work in?",
@@ -386,7 +386,7 @@ export const electionCampaignManagement: ServicePageCopy = {
         {
           kind: "ul",
           items: [
-            "**Indian Youth Congress, 2019 Lok Sabha**: the Haath Uthao national youth mobilisation, with a data structure usable at parliamentary-constituency level",
+            "**A national youth organisation, 2019 Lok Sabha**: the Haath Uthao national youth mobilisation, with a data structure usable at parliamentary-constituency level",
             "**BJP Madhya Pradesh**: ground war room and booth file",
             "**Jammu & Kashmir**: an opposition war room across 25 target assembly seats: counter-narrative, media disruption and booth mobilisation as one file",
             "**Madhya Pradesh**: 6 Lok Sabha seats and 30 assembly segments across the 2018 and 2023 assembly and the 2019 and 2024 Lok Sabha elections",

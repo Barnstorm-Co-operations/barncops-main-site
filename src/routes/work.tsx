@@ -13,7 +13,7 @@ export const Route = createFileRoute("/work")({
   head: () => ({
     ...pageHead(
       "Political Consulting Mandates | Barnstorm",
-      "Selected election campaign mandates: Panipat Urban, Shivraj Singh Chouhan, Adarsh Nagar, Jammu & Kashmir, and the IYC Haath Uthao programme.",
+      "Selected election campaign mandates: Panipat Urban, Shivraj Singh Chouhan, Adarsh Nagar, Jammu & Kashmir, and the 2019 Haath Uthao youth programme.",
       "/work",
     ),
     scripts: [jsonLdScript(breadcrumbJsonLd([["The Mandates", "/work"]]))],

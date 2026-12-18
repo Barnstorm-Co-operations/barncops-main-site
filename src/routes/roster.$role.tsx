@@ -9,6 +9,8 @@ import {
   REQUIRED_EXPERIENCE_BY_SLUG,
   SCREENING_APPLY_LINE,
   TALENT_POOL_SECTION_COPY,
+  WHO_TALENT_POOL_EXPERIENCED,
+  WHO_TALENT_POOL_INTERN,
   faqPageJsonLd,
   roleFaqs,
   rosterStatus,
@@ -173,16 +175,24 @@ function RolePage() {
             </div>
           ) : null}
 
-          {readBefore ? <ReadBeforeApply block={readBefore} /> : null}
+          {readBefore ? <ReadBeforeApply block={readBefore} talentPool={isTalentPool} /> : null}
 
           <Bullets title="What you will do" items={role.resp} />
           <Bullets title="Must-haves" items={role.must} />
           <Bullets title="Good to have" items={role.good} />
 
           <div className="mt-10">
-            <h2 className="font-display text-2xl tracking-tight text-fg">Who should apply</h2>
+            <h2 className="font-display text-2xl tracking-tight text-fg">
+              {isTalentPool ? "Who should register" : "Who should apply"}
+            </h2>
             <p className={`${PROSE} mt-4`}>
-              {role.who ? (
+              {isTalentPool ? (
+                role.track === "intern" ? (
+                  WHO_TALENT_POOL_INTERN
+                ) : (
+                  WHO_TALENT_POOL_EXPERIENCED
+                )
+              ) : role.who ? (
                 role.who
               ) : role.track === "intern" ? (
                 WHO_INTERN
@@ -227,7 +237,9 @@ function RolePage() {
           </div>
 
           <div id="apply" className="mt-10 scroll-mt-16">
-            <h2 className="font-display text-2xl tracking-tight text-fg">How to apply</h2>
+            <h2 className="font-display text-2xl tracking-tight text-fg">
+              {isTalentPool ? "How to register" : "How to apply"}
+            </h2>
             {isTalentPool ? (
               <p className={`${PROSE} mt-4`}>
                 Register for the Talent Pool through the{" "}

@@ -102,6 +102,12 @@ export const INTERN_TALENT_POOL_NOTICE: Record<
   },
 };
 
+export const WHO_TALENT_POOL_INTERN =
+  "This internship is for students and recent graduates. Most of our analysts started on this track. Already have work experience? See the full-time role instead.";
+
+export const WHO_TALENT_POOL_EXPERIENCED =
+  "We look for experienced writers for this role. Freshers can register too. We shortlist on the experience shown on this page.";
+
 export const INTERN_FAQ = {
   q: "Is this internship open right now?",
   a: "No. This internship is in our talent pool. Join the talent pool and we will contact you when it opens.",
@@ -115,15 +121,15 @@ export const ROLE_APPLICANT_FAQS: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: "Who is hiring Hindi content writers?",
-      a: "Barnstorm Co-operations (BarnCops) hires political content writers who write in Hindi and English for election campaigns. We look for 4 to 5 years of experience and Hindi political or current-affairs writing samples.",
+      a: "Barnstorm Co-operations (BarnCops) works with political content writers who write in Hindi and English for election campaigns. This role is in our Talent Pool for the 2027 election cycle. We look for 4 to 5 years of experience and Hindi political or current-affairs writing samples.",
     },
     {
-      q: "Can I apply if I write blogs or SEO articles?",
-      a: "You can apply, but we shortlist writers with 4 to 5 years of experience, an interest in politics and Hindi political writing samples.",
+      q: "Can I register if I write blogs or SEO articles?",
+      a: "Yes, you can register. We shortlist writers with 4 to 5 years of experience, an interest in politics and Hindi political writing samples.",
     },
     {
-      q: "What do I need to send with my application?",
-      a: "Your CV link, a writing sample link, and the screening answers in the form.",
+      q: "What do I need to send to join the Talent Pool?",
+      a: "Your CV link, a writing sample link, and the answers in the form.",
     },
   ],
   "political-social-media-manager": [
@@ -351,7 +357,7 @@ export const READ_BEFORE_BY_SLUG: Record<string, ReadBeforeBlock> = {
   },
   "political-content-writer": {
     intro:
-      "This is a political content writer job. You will write for election campaigns: social posts, reel scripts, speeches and explainers in Hindi and English, often on the same day news breaks.",
+      "This Talent Pool is for political content writers. When a mandate opens, you will write for election campaigns: social posts, reel scripts, speeches and explainers in Hindi and English, often on the same day news breaks.",
     requirement: "Required experience: 4 to 5 years in content writing.",
     goodFit: [
       "Have 4 to 5 years in content writing.",
@@ -369,7 +375,7 @@ export const READ_BEFORE_BY_SLUG: Record<string, ReadBeforeBlock> = {
       "Cannot share a writing sample link.",
     ],
     footer:
-      "Every application needs the screening answers and a writing sample link. Applications without them are not reviewed.",
+      "Every Talent Pool registration needs the form answers and a writing sample link. Registrations without them are not reviewed.",
   },
   "business-development-associate": {
     intro:
