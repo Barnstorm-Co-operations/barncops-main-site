@@ -95,7 +95,7 @@ function Advisory() {
                   href="/delimitation"
                   className="text-slate-100 underline decoration-white/30 underline-offset-4 hover:decoration-white"
                 >
-                  Delimitation Bill 2026 tracker
+                  Delimitation Act 2026 tracker
                 </a>
                 .
               </p>

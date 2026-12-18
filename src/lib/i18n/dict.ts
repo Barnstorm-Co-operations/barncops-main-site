@@ -126,9 +126,9 @@ export const DICT = {
     founderName: "Shubh Tiwari",
     founderTitle: "Founder & Director",
     founderBio:
-      "Shubh Tiwari is an election strategist and data analyst with 13+ years in elections and political communication. He has worked on state and national campaigns across India, including electoral operations in Andhra Pradesh and Karnataka. As National Strategic Consultant for the Indian Youth Congress in the 2019 Lok Sabha election, he designed and ran the Haath Uthao campaign across 100+ constituencies. Following the 2019 general elections, Shubh started Barnstorm as individual projects. The company was registered as Barnstorm Coops Private Limited in 2021, and its work spans 10+ states, 35+ parliamentary constituencies, and 200+ assembly segments. He has advised parties and leaders across the political spectrum, including national parties such as the BJP and the Indian Youth Congress, and officeholders including Shri Shivraj Singh Chouhan, Union Minister, Agriculture & Farmers’ Welfare and Rural Development · former Chief Minister, Madhya Pradesh, Telangana Chief Minister Shri Revanth Reddy, and key regional leaders.",
+      "Shubh Tiwari is an election strategist and data analyst with 13+ years in elections and political communication. He has worked on state and national campaigns across India, including electoral operations in Andhra Pradesh and Karnataka. As National Strategic Consultant for a national youth organisation in the 2019 Lok Sabha election, he designed and ran the Haath Uthao campaign across 100+ constituencies. Following the 2019 general elections, Shubh started Barnstorm as individual projects. The company was registered as Barnstorm Coops Private Limited in 2021, and its work spans 10+ states, 35+ parliamentary constituencies, and 200+ assembly segments. He has advised parties and leaders across the political spectrum, including the BJP, a national youth organisation, and officeholders including Shri Shivraj Singh Chouhan, Union Minister, Agriculture & Farmers’ Welfare and Rural Development · former Chief Minister, Madhya Pradesh, Telangana Chief Minister Shri Revanth Reddy, and key regional leaders.",
     founderBioHome:
-      "Shubh Tiwari started Barnstorm as individual projects after the 2019 Lok Sabha, and the company was registered in 2021. With 13+ years in electoral operations, including the Indian Youth Congress Haath Uthao campaign, he now leads a firm working across 10+ states, 35+ parliamentary constituencies and 200+ assembly segments, advising parties and officeholders including Shri Shivraj Singh Chouhan, Union Minister, Agriculture & Farmers’ Welfare and Rural Development · former Chief Minister, Madhya Pradesh, and Shri A. Revanth Reddy.",
+      "Shubh Tiwari started Barnstorm as individual projects after the 2019 Lok Sabha, and the company was registered in 2021. With 13+ years in electoral operations, including the 2019 Haath Uthao youth campaign, he now leads a firm working across 10+ states, 35+ parliamentary constituencies and 200+ assembly segments, advising parties and officeholders including Shri Shivraj Singh Chouhan, Union Minister, Agriculture & Farmers’ Welfare and Rural Development · former Chief Minister, Madhya Pradesh, and Shri A. Revanth Reddy.",
     founderReadProfile: "Read leadership profile",
     visionKicker: "The ideation of Mandata.ai",
     visionTitle: "From Bharat Janadesh to a constituency operating system.",
@@ -182,7 +182,7 @@ export const DICT = {
     insightsHeroLede:
       "Booth systems, Jan-Sunwai, MPLADS. Written by people who still have to look a booth agent in the eye the next morning.",
     insightsNote:
-      "The digital space is not a vacuum. Algorithms serve the ground. Whether it is building a custom app for Panipat Urban or structuring data for the 2019 IYC Haath Uthao campaign, tech only wins when it survives contact with a booth sheet.",
+      "The digital space is not a vacuum. Algorithms serve the ground. Whether it is building a custom app for Panipat Urban or structuring data for the 2019 Haath Uthao youth campaign, tech only wins when it survives contact with a booth sheet.",
 
     footerBlurb:
       "Barnstorm Co-operations is a political consulting firm in India since 2019, and the team behind Mandata.ai — a constituency management platform for data-driven constituency governance and citizen feedback analysis.",
@@ -606,7 +606,7 @@ export const DICT = {
     founderName: "शुभ तिवारी",
     founderTitle: "संस्थापक और निदेशक",
     founderBio:
-      "शुभ तिवारी चुनाव रणनीतिकार और डेटा विश्लेषक हैं, जिनके पास चुनाव और राजनीतिक संचार में 13+ वर्षों का अनुभव है। उन्होंने भारत भर में राज्य और राष्ट्रीय अभियानों पर काम किया है, जिनमें आंध्र प्रदेश और कर्नाटक के चुनावी अभियान शामिल हैं। 2019 लोकसभा चुनाव में भारतीय युवा कांग्रेस के राष्ट्रीय रणनीतिक सलाहकार के रूप में उन्होंने 100+ क्षेत्रों में हाथ उठाओ अभियान बनाया और चलाया। 2019 के आम चुनावों के बाद उन्होंने बार्नस्टॉर्म को व्यक्तिगत परियोजनाओं के रूप में शुरू किया। कंपनी 2021 में Barnstorm Coops Private Limited के रूप में रजिस्टर हुई, और काम 10+ राज्यों, 35+ लोकसभा क्षेत्रों और 200+ विधानसभा खंडों तक है। उन्होंने अलग-अलग राजनीतिक विचारधाराओं के दलों और नेताओं को सलाह दी है, जिनमें भाजपा और भारतीय युवा कांग्रेस जैसे राष्ट्रीय दल, और श्री शिवराज सिंह चौहान, केंद्रीय मंत्री, कृषि एवं किसान कल्याण और ग्रामीण विकास · मध्य प्रदेश के पूर्व मुख्यमंत्री, तेलंगाना के मुख्यमंत्री श्री रेवंत रेड्डी, और प्रमुख क्षेत्रीय नेता शामिल हैं।",
+      "शुभ तिवारी चुनाव रणनीतिकार और डेटा विश्लेषक हैं, जिनके पास चुनाव और राजनीतिक संचार में 13+ वर्षों का अनुभव है। उन्होंने भारत भर में राज्य और राष्ट्रीय अभियानों पर काम किया है, जिनमें आंध्र प्रदेश और कर्नाटक के चुनावी अभियान शामिल हैं। 2019 लोकसभा चुनाव में एक राष्ट्रीय युवा संगठन के राष्ट्रीय रणनीतिक सलाहकार के रूप में उन्होंने 100+ क्षेत्रों में हाथ उठाओ अभियान बनाया और चलाया। 2019 के आम चुनावों के बाद उन्होंने बार्नस्टॉर्म को व्यक्तिगत परियोजनाओं के रूप में शुरू किया। कंपनी 2021 में Barnstorm Coops Private Limited के रूप में रजिस्टर हुई, और काम 10+ राज्यों, 35+ लोकसभा क्षेत्रों और 200+ विधानसभा खंडों तक है। उन्होंने अलग-अलग राजनीतिक विचारधाराओं के दलों और नेताओं को सलाह दी है, जिनमें भाजपा, एक राष्ट्रीय युवा संगठन, और श्री शिवराज सिंह चौहान, केंद्रीय मंत्री, कृषि एवं किसान कल्याण और ग्रामीण विकास · मध्य प्रदेश के पूर्व मुख्यमंत्री, तेलंगाना के मुख्यमंत्री श्री रेवंत रेड्डी, और प्रमुख क्षेत्रीय नेता शामिल हैं।",
     visionKicker: "Mandata.ai की कल्पना",
     visionTitle: "भारत जनादेश से क्षेत्रीय ऑपरेटिंग सिस्टम तक।",
     visionBody:
@@ -659,7 +659,7 @@ export const DICT = {
     insightsHeroLede:
       "बूथ सिस्टम, जन-सुनवाई, MPLADS। लिखे उन लोगों ने जिन्हें अगली सुबह बूथ एजेंट की नज़र में जाना होता है।",
     insightsNote:
-      "The digital space is not a vacuum. Algorithms serve the ground. Whether it is building a custom app for Panipat Urban or structuring data for the 2019 IYC Haath Uthao campaign, tech only wins when it survives contact with a booth sheet.",
+      "The digital space is not a vacuum. Algorithms serve the ground. Whether it is building a custom app for Panipat Urban or structuring data for the 2019 Haath Uthao youth campaign, tech only wins when it survives contact with a booth sheet.",
 
     footerBlurb:
       "बार्नस्टॉर्म को-ऑपरेशन्स 2019 से भारत की राजनीतिक परामर्श संस्था है, और Mandata.ai की टीम — डेटा-चालित क्षेत्रीय शासन और नागरिक प्रतिक्रिया विश्लेषण का क्षेत्रीय प्रबंधन प्लेटफ़ॉर्म।",
@@ -841,7 +841,7 @@ export const DICT = {
     impactFootnote:
       "आँकड़े 2019 से बार्नस्टॉर्म को-ऑपरेशन्स एंगेजमेंट्स के संचयी अभियान, फ़ील्ड और क्षेत्रीय ऑपरेटिंग पदचिह्न दर्शाते हैं।",
     founderBioHome:
-      "शुभ तिवारी ने 2019 लोकसभा चुनाव के बाद बार्नस्टॉर्म को व्यक्तिगत परियोजनाओं के रूप में शुरू किया, और कंपनी 2021 में रजिस्टर हुई। चुनावी काम में 13+ वर्षों के अनुभव के साथ, जिसमें भारतीय युवा कांग्रेस का हाथ उठाओ अभियान भी शामिल है, वे आज 10+ राज्यों, 35+ लोकसभा क्षेत्रों और 200+ विधानसभा खंडों में काम करने वाली संस्था का नेतृत्व करते हैं।",
+      "शुभ तिवारी ने 2019 लोकसभा चुनाव के बाद बार्नस्टॉर्म को व्यक्तिगत परियोजनाओं के रूप में शुरू किया, और कंपनी 2021 में रजिस्टर हुई। चुनावी काम में 13+ वर्षों के अनुभव के साथ, जिसमें 2019 का हाथ उठाओ युवा अभियान भी शामिल है, वे आज 10+ राज्यों, 35+ लोकसभा क्षेत्रों और 200+ विधानसभा खंडों में काम करने वाली संस्था का नेतृत्व करते हैं।",
     founderReadProfile: "लीडरशिप प्रोफ़ाइल पढ़ें",
     faqKicker: "प्रिंसिपल जो प्रश्न वास्तव में पूछते हैं",
     faqHomeTitle: "राजनीतिक परामर्श, क्षेत्रीय इंटेलिजेंस, और कार्य कैसे खरीदा जाता है",

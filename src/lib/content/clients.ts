@@ -8,10 +8,9 @@ export const CLIENT_PARTIES = [
     glow: "teal" as const,
   },
   {
-    id: "iyc",
-    name: "Indian Youth Congress",
-    short: "IYC",
-    mark: "/images/clients/iyc-logo.jpg",
+    id: "youth-org",
+    name: "A national youth organisation",
+    short: "Youth organisation",
     note: "Haath Uthao · 2019 Lok Sabha | National youth mobilisation.",
     glow: "strike" as const,
   },

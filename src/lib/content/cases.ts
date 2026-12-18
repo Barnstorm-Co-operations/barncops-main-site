@@ -86,11 +86,11 @@ export const CASES = [
     work: "Operating in a non-governmental ecosystem, engineered a sharp opposition counter-narrative. Executed aggressive media disruption and booth-level ground mobilisation to penetrate hostile turf.",
   },
   {
-    slug: "iyc-haath-uthao",
+    slug: "haath-uthao-2019",
     n: "05",
     title: "National youth mobilisation with a booth-usable data structure",
     placeLabel: "Principal",
-    place: "Indian Youth Congress (IYC)",
+    place: "A national youth organisation",
     practice: "Advisory",
     proofs: ["Campaign strategy", "Booth intelligence", "Field systems"],
     snap: "2019 Lok Sabha. A national youth frame with structured data underneath — usable at a parliamentary constituency, not only as a slogan.",
