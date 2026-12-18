@@ -27,7 +27,17 @@ export function ReadBeforeApply({ block }: { block: ReadBeforeBlock }) {
   );
 }
 
-export function StatusBadge({ children }: { children: string }) {
+export function StatusBadge({ children, open = true }: { children: string; open?: boolean }) {
+  if (!open) {
+    return (
+      <p
+        className="mt-4 inline-block max-w-2xl rounded-md border border-accent/40 bg-accent/10 px-3 py-2 text-sm leading-relaxed text-fg"
+        role="status"
+      >
+        {children}
+      </p>
+    );
+  }
   return (
     <p className="mt-3 font-mono text-xs uppercase tracking-wide text-accent" role="status">
       {children}

@@ -18,6 +18,7 @@ import {
   BHOPAL_ADDRESS_TEXT,
   REMOTE_LINE,
   ROSTER_EMAIL,
+  ROSTER_FORM,
   ROSTER_LINKEDIN,
   ROSTER_URL,
   WHO_INTERN,
@@ -111,7 +112,7 @@ function RolePage() {
   const { role } = Route.useLoaderData();
   const remote = role.loc === "remote_or_bhopal";
   const status = rosterStatus(role.slug);
-  const isTalentPool = status === "talent_pool";
+  const isTalentPool = status !== "open";
   const readBefore = READ_BEFORE_BY_SLUG[role.slug];
   const requiredLine = REQUIRED_EXPERIENCE_BY_SLUG[role.slug];
   const internNotice = INTERN_TALENT_POOL_NOTICE[role.slug];
@@ -124,15 +125,13 @@ function RolePage() {
         title={`${role.job}: ${role.heading ?? role.unit}`}
         lede={`${role.unit} · ${locationText(role)} · ${employmentText(role)}`}
       >
-        <StatusBadge>{statusBadgeText(status)}</StatusBadge>
-        {!isTalentPool && requiredLine ? (
-          <p className={`${PROSE} mt-2 max-w-2xl`}>{requiredLine}</p>
-        ) : null}
+        <StatusBadge open={!isTalentPool}>{statusBadgeText(status)}</StatusBadge>
+        {requiredLine ? <p className={`${PROSE} mt-2 max-w-2xl`}>{requiredLine}</p> : null}
         <div className="mt-8 flex flex-wrap gap-3">
           {isTalentPool ? (
             <Button asChild>
-              <a href={formTalentPool()} target="_blank" rel="noreferrer noopener" data-roster-apply={role.slug}>
-                Join the talent pool
+              <a href={ROSTER_FORM} target="_blank" rel="noreferrer noopener" data-roster-apply={role.slug}>
+                Join the Talent Pool: {role.job}
               </a>
             </Button>
           ) : (
@@ -230,19 +229,17 @@ function RolePage() {
           <div id="apply" className="mt-10 scroll-mt-16">
             <h2 className="font-display text-2xl tracking-tight text-fg">How to apply</h2>
             {isTalentPool ? (
-              <div className={`${PROSE} mt-4 space-y-4`}>
-                <p>
-                  <strong className="text-fg">Join the talent pool</strong>
-                </p>
-                <p>
-                  Use the talent pool form and pick this internship. Add your CV link and one link to your work. Or email
-                  your CV to{" "}
-                  <a href={mailtoFor(`Talent pool: ${role.job}`)} data-roster-apply={role.slug}>
-                    {ROSTER_EMAIL}
-                  </a>{" "}
-                  with the subject &quot;Talent pool: {role.job}&quot;.
-                </p>
-              </div>
+              <p className={`${PROSE} mt-4`}>
+                Register for the Talent Pool through the{" "}
+                <a href={ROSTER_FORM} target="_blank" rel="noreferrer noopener" data-roster-apply={role.slug}>
+                  form
+                </a>
+                . Or email your CV to{" "}
+                <a href={mailtoFor(`Talent pool: ${role.job}`)} data-roster-apply={role.slug}>
+                  {ROSTER_EMAIL}
+                </a>{" "}
+                with the subject &quot;Talent pool: {role.job}&quot;.
+              </p>
             ) : (
               <>
                 <p className={`${PROSE} mt-4`}>

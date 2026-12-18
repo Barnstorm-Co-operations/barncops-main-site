@@ -102,7 +102,7 @@ export function formTalentPool() {
 }
 
 export function includeJobPostingSchema(role: RosterRole) {
-  return rosterStatus(role.slug) !== "talent_pool";
+  return rosterStatus(role.slug) === "open";
 }
 
 export function mailtoFor(subject: string) {

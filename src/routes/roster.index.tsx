@@ -5,6 +5,7 @@ import { PageHero } from "@/components/layout/page-hero";
 import {
   TABLE_EXPERIENCE_BY_SLUG,
   indexBadgeText,
+  isOpenRole,
 } from "@/lib/content/roster-applicant";
 import {
   BHOPAL_ADDRESS_TEXT,
@@ -225,6 +226,15 @@ const TH = "border-b border-border px-4 py-3 text-left font-mono text-xs upperca
 const TD = "border-b border-border px-4 py-4 align-top text-sm leading-relaxed text-muted";
 const ROLE_LINK = "text-fg underline-offset-4 hover:underline";
 
+function RoleBadge({ slug }: { slug: string }) {
+  if (isOpenRole(slug)) {
+    return (
+      <span className="font-mono text-[10px] uppercase tracking-wide text-accent">{indexBadgeText(slug)}</span>
+    );
+  }
+  return <span className="text-xs text-accent">{indexBadgeText(slug)}</span>;
+}
+
 function Roster() {
   return (
     <main>
@@ -269,7 +279,7 @@ function Roster() {
               We are hiring political research analysts, political data analysts, AI backend engineers, field cluster
               managers, a political social media manager and creative staff (graphic designers, video editors and
               content writers), plus a business development associate and a Mandata Deployment Specialist. Internships
-              are in our talent pool for now.
+              and the Political Content Writer role are in our talent pool for now.
             </p>
             <p>If one of those is you, start below. The form takes about eight minutes.</p>
           </div>
@@ -316,9 +326,7 @@ function Roster() {
                     <td className={TD}>
                       {u.roles.map((r, i) => (
                         <span key={r.slug} className="block py-2 first:pt-0 last:pb-0">
-                          <span className="font-mono text-[10px] uppercase tracking-wide text-accent">
-                            {indexBadgeText(r.slug)}
-                          </span>
+                          <RoleBadge slug={r.slug} />
                           <br />
                           <Link to="/roster/$role" params={{ role: r.slug }} className={ROLE_LINK}>
                             {r.label}
@@ -365,7 +373,7 @@ function Roster() {
                 {CREATIVE_SQUAD.map((r) => (
                   <tr key={r.slug}>
                     <td className={TD}>
-                      <span className="font-mono text-[10px] uppercase tracking-wide text-accent">Open</span>
+                      <RoleBadge slug={r.slug} />
                       <br />
                       <Link to="/roster/$role" params={{ role: r.slug }} className={ROLE_LINK}>
                         {r.label}
@@ -398,12 +406,16 @@ function Roster() {
                   Political Research Intern
                 </Link>
                 , Political Intelligence Unit, Bhopal office
+                <br />
+                <RoleBadge slug="political-research-intern" />
               </li>
               <li>
                 <Link to="/roster/$role" params={{ role: "election-data-analyst-intern" }} className={ROLE_LINK}>
                   Election Data Analyst Intern
                 </Link>
                 , Data Analysis Unit, Bhopal office or work from home
+                <br />
+                <RoleBadge slug="election-data-analyst-intern" />
               </li>
             </ul>
             <p>

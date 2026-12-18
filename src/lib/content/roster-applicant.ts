@@ -8,7 +8,7 @@ export type ReadBeforeBlock = {
   footer: string;
 };
 
-export const ROSTER_STATUS_UPDATED = "2026-12-14";
+export const ROSTER_STATUS_UPDATED = "2026-12-18";
 
 export const TALENT_POOL_FORM_OPTION = "Talent pool (internships and future openings)";
 
@@ -20,7 +20,7 @@ const STATUS: Record<string, RoleStatus> = {
   "political-social-media-manager": "open",
   "political-graphic-designer": "open",
   "political-video-editor": "open",
-  "political-content-writer": "open",
+  "political-content-writer": "talent_pool",
   "business-development-associate": "open",
   "mandata-deployment-specialist": "open",
   "political-research-intern": "talent_pool",
@@ -415,26 +415,24 @@ export function rosterStatus(slug: string): RoleStatus {
   return STATUS[slug] ?? "open";
 }
 
+export const TALENT_POOL_BADGE =
+  "Talent Pool · 2027 Election Cycle Intake. Shortlisted profiles are contacted when a mandate opens.";
+
+export function isOpenRole(slug: string): boolean {
+  return rosterStatus(slug) === "open";
+}
+
 export function statusBadgeText(status: RoleStatus): string {
-  switch (status) {
-    case "open":
-      return "Open: apply now";
-    case "filled":
-      return "Filled: join our talent pool";
-    case "paused":
-      return "Paused: not hiring right now";
-    case "talent_pool":
-      return "Talent pool";
-  }
+  return status === "open" ? "Open: apply now" : TALENT_POOL_BADGE;
 }
 
 export function indexBadgeText(slug: string): string {
-  return rosterStatus(slug) === "open" ? "Open" : "Talent pool";
+  return isOpenRole(slug) ? "Open" : TALENT_POOL_BADGE;
 }
 
 export function roleFaqs(slug: string, existing?: { q: string; a: string }[]) {
   const extra = ROLE_APPLICANT_FAQS[slug] ?? [];
-  const intern = rosterStatus(slug) === "talent_pool" ? [INTERN_FAQ] : [];
+  const intern = !isOpenRole(slug) && INTERN_TALENT_POOL_NOTICE[slug] ? [INTERN_FAQ] : [];
   const base = existing ?? [];
   const seen = new Set<string>();
   const out: { q: string; a: string }[] = [];
