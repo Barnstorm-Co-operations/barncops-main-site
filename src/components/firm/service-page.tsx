@@ -1,11 +1,21 @@
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import { WhatsAppCta } from "@/components/contact/whatsapp-cta";
 import { FaqBlock } from "@/components/firm/faq-block";
 import { PageHero } from "@/components/layout/page-hero";
 import { CopyLink, Rich } from "@/components/firm/rich-text";
 import { Button } from "@/components/ui/button";
 import type { ServiceBlock, ServicePageCopy } from "@/lib/content/service-pages";
-import { breadcrumbJsonLd, faqJsonLd, jsonLdScript, pageHead, serviceJsonLd } from "@/lib/seo";
+import { BHOPAL_POSTAL_ADDRESS } from "@/lib/content/firm";
+import {
+  ORG_ID,
+  SITE_NAME,
+  absoluteUrl,
+  breadcrumbJsonLd,
+  faqJsonLd,
+  jsonLdScript,
+  pageHead,
+  serviceJsonLd,
+} from "@/lib/seo";
 
 /** The copy names the platform "Mandata AI"; its live route is /mandata (/platform 301s there). */
 const RELATED_SOFTWARE_PATH = "/mandata";
@@ -26,6 +36,57 @@ export function servicePageHead(copy: ServicePageCopy) {
       ),
       jsonLdScript(faqJsonLd(copy.path, copy.faqs)),
       jsonLdScript(breadcrumbJsonLd(copy.breadcrumbs)),
+    ],
+  };
+}
+
+/** Service + FAQPage + BreadcrumbList as one @graph, with the provider address inlined (18 Dec 2026 pages). */
+export function serviceGraphPageHead(copy: ServicePageCopy) {
+  const head = pageHead(copy.title, copy.description, copy.path, {
+    titleMax: 70,
+    descriptionMax: 165,
+  });
+  const url = absoluteUrl(copy.path);
+  const { "@context": _faqContext, ...faq } = faqJsonLd(copy.path, copy.faqs);
+  const { "@context": _crumbContext, ...crumbs } = breadcrumbJsonLd(copy.breadcrumbs);
+  return {
+    meta: [
+      ...head.meta,
+      { property: "og:type", content: "website" },
+      { property: "og:image", content: absoluteUrl("/og.jpg") },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+    ],
+    links: head.links,
+    scripts: [
+      jsonLdScript({
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Service",
+            "@id": `${url}#service`,
+            name: copy.service.name,
+            serviceType: copy.service.serviceType,
+            description: copy.service.description,
+            url,
+            provider: {
+              "@type": "Organization",
+              "@id": ORG_ID,
+              name: SITE_NAME,
+              address: BHOPAL_POSTAL_ADDRESS,
+            },
+            areaServed: "IN",
+            audience: { "@type": "Audience", audienceType: copy.service.audienceType },
+            isRelatedTo: {
+              "@type": "SoftwareApplication",
+              name: copy.service.relatedSoftware,
+              url: absoluteUrl(RELATED_SOFTWARE_PATH),
+            },
+          },
+          faq,
+          { "@type": crumbs["@type"], "@id": `${url}#breadcrumb`, itemListElement: crumbs.itemListElement },
+        ],
+      }),
     ],
   };
 }
@@ -95,6 +156,22 @@ export function ServicePage({ copy, feature }: { copy: ServicePageCopy; feature?
             ))}
             <WhatsAppCta prominent />
           </div>
+          {copy.related?.length ? (
+            <p className="mt-8 text-sm leading-relaxed text-slate-300">
+              <strong className="font-medium text-slate-100">Related pages:</strong>{" "}
+              {copy.related.map((link, i) => (
+                <Fragment key={link.href}>
+                  {i > 0 ? " · " : null}
+                  <CopyLink
+                    href={link.href}
+                    className="text-slate-100 underline underline-offset-4 hover:text-white"
+                  >
+                    {link.label}
+                  </CopyLink>
+                </Fragment>
+              ))}
+            </p>
+          ) : null}
         </div>
       </section>
     </main>

@@ -256,6 +256,21 @@ function Advisory() {
             >
               Election campaign management
             </Link>
+            {" · "}
+            <Link to="/booth-management" className="text-slate-100 underline-offset-4 hover:underline">
+              Booth management
+            </Link>
+            {" · "}
+            <Link
+              to="/political-intelligence"
+              className="text-slate-100 underline-offset-4 hover:underline"
+            >
+              Political intelligence
+            </Link>
+            {" · "}
+            <Link to="/election-war-room" className="text-slate-100 underline-offset-4 hover:underline">
+              Election war room
+            </Link>
           </p>
         </div>
       </section>

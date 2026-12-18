@@ -2,10 +2,13 @@ export const SERVICE_PAGES = [
   { to: "/political-consulting", label: "Political consulting" },
   { to: "/election-campaign-management", label: "Election campaign management" },
   { to: "/political-social-media-management", label: "Political social media management" },
+  { to: "/booth-management", label: "Booth management" },
+  { to: "/political-intelligence", label: "Political intelligence" },
+  { to: "/election-war-room", label: "Election war room" },
   { to: "/advisory", label: "Advisory" },
 ] as const;
 
-/** Services ▾ — only pages that return 200 today. Add Bhopal / CMS / war room / booth when those routes ship. */
+/** Services ▾ — only pages that return 200 today. Add Bhopal / CMS when those routes ship. */
 export const SERVICES_NAV = [...SERVICE_PAGES] as const;
 
 export const MANDATA_NAV = {
