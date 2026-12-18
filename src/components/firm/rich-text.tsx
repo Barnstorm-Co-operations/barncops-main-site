@@ -53,7 +53,7 @@ export function CopyLink({
   className?: string;
   children: ReactNode;
 }) {
-  if (/^https?:\/\//.test(href)) {
+  if (/^(https?:\/\/|mailto:|tel:)/.test(href)) {
     return (
       <a href={href} className={className}>
         {children}

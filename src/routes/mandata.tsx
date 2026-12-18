@@ -130,7 +130,11 @@ function Mandata() {
           <div className="mt-16 grid gap-12 lg:grid-cols-3">
             <div>
               <p className="eyebrow">{t("forCampaigns")}</p>
-              <h3 className="mt-3 font-display text-2xl tracking-tight text-fg">{t("forCampaignsTitle")}</h3>
+              <h3 className="mt-3 font-display text-2xl tracking-tight text-fg">
+                <Link to="/political-intelligence" className="text-fg underline-offset-4 hover:underline">
+                  {t("forCampaignsTitle")}
+                </Link>
+              </h3>
               <p className="mt-4 text-sm leading-relaxed text-muted">{t("forCampaignsBody")}</p>
             </div>
             <div>
@@ -155,7 +159,15 @@ function Mandata() {
             {MODULES.map((m, i) => (
               <article key={m.id} className="bg-bg p-6">
                 <p className="font-mono text-xs text-subtle">{String(i + 1).padStart(2, "0")}</p>
-                <h3 className="mt-3 font-display text-xl tracking-tight text-fg">{m.title}</h3>
+                <h3 className="mt-3 font-display text-xl tracking-tight text-fg">
+                  {m.id === "booth" ? (
+                    <Link to="/booth-management" className="text-fg underline-offset-4 hover:underline">
+                      {m.title}
+                    </Link>
+                  ) : (
+                    m.title
+                  )}
+                </h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted">{m.body}</p>
                 <p className="mt-5 font-mono text-xs uppercase tracking-wide text-subtle">{t("moduleWho")}</p>
                 <p className="mt-1 text-sm text-muted">{m.who}</p>

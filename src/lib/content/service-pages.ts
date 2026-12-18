@@ -23,6 +23,7 @@ export type ServicePageCopy = {
   faqTitle: string;
   faqs: readonly { q: string; a: string }[];
   closing: readonly { label: string; href: string }[];
+  related?: readonly { label: string; href: string }[];
   breadcrumbs: readonly (readonly [name: string, path: string])[];
   service: {
     name: string;
@@ -98,9 +99,9 @@ export const politicalConsulting: ServicePageCopy = {
           kind: "ul",
           items: [
             "**Narrative strategy**: win-number architecture, coalition math, contrast and surrogate discipline.",
-            "**Booth-level intelligence**: booth universes against the roll, walkable turf, persuasion sequenced before turnout, nightly reconciliation.",
+            "**[Booth-level intelligence](/booth-management)**: booth universes against the roll, walkable turf, persuasion sequenced before turnout, nightly reconciliation.",
             "**Digital perception and social command**: perception audits, opposition books, short-form testing and a rapid-response desk on a 72-hour clock. See [political social media management](/political-social-media-management).",
-            "**Ground war room**: named decision rights, paid and earned media run as one channel, crisis protocols. See [election campaign management](/election-campaign-management).",
+            "**[Ground war room](/election-war-room)**: named decision rights, paid and earned media run as one channel, crisis protocols. See [election campaign management](/election-campaign-management).",
             "**Digital organizing**: outreach lists, creative and conversion that write back to the constituency file.",
             "**Officeholder operations**: Jan-Sunwai, presence and MPLADS / MLACDS tracking for sitting MPs and MLAs.",
           ],
@@ -331,7 +332,7 @@ export const electionCampaignManagement: ServicePageCopy = {
       blocks: [
         {
           kind: "p",
-          text: "Surveys and focus groups are a separate, named service. We run them from booth-level surveys down to household and cluster level, and use the findings for issue mapping and voter feedback, so the war room is deciding from field data, not folklore.",
+          text: "[Surveys and focus groups](/political-intelligence) are a separate, named service. We run them from booth-level surveys down to household and cluster level, and use the findings for issue mapping and voter feedback, so the war room is deciding from field data, not folklore.",
         },
       ],
     },
@@ -349,7 +350,7 @@ export const electionCampaignManagement: ServicePageCopy = {
       blocks: [
         {
           kind: "p",
-          text: "The war room is where the campaign actually runs. We set it up with named decision rights, paid and earned media run as one channel, crisis protocols and a rapid-response desk. Every morning it answers three questions: what changed yesterday, which booths are behind plan, and what each team does today. Principals get a one-page decision memo each week. The field gets a sentence it can execute.",
+          text: "The [war room](/election-war-room) is where the campaign actually runs. We set it up with named decision rights, paid and earned media run as one channel, crisis protocols and a rapid-response desk. Every morning it answers three questions: what changed yesterday, which booths are behind plan, and what each team does today. Principals get a one-page decision memo each week. The field gets a sentence it can execute.",
         },
         {
           kind: "p",
@@ -362,7 +363,7 @@ export const electionCampaignManagement: ServicePageCopy = {
       blocks: [
         {
           kind: "p",
-          text: "Booth management starts with booth universes built against the actual electoral roll, not a ground-team rumour. Turf is given a quality rule so walk lists stay clean, persuasion is sequenced before turnout, and contacts and IDs reconcile every night. By morning the file shows which booths moved and what to do before noon.",
+          text: "[Booth management](/booth-management) starts with booth universes built against the actual electoral roll, not a ground-team rumour. Turf is given a quality rule so walk lists stay clean, persuasion is sequenced before turnout, and contacts and IDs reconcile every night. By morning the file shows which booths moved and what to do before noon.",
         },
         {
           kind: "p",
