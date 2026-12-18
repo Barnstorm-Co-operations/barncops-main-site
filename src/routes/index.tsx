@@ -25,6 +25,9 @@ const HERO_SERVICE_LINKS = [
   { to: "/election-campaign-management", label: "Campaign management" },
   { to: "/political-social-media-management", label: "Social media" },
   { to: "/mandata", label: "Mandata.ai" },
+  { to: "/booth-management", label: "Booth management" },
+  { to: "/political-intelligence", label: "Political intelligence" },
+  { to: "/election-war-room", label: "Election war room" },
 ] as const;
 
 export const Route = createFileRoute("/")({

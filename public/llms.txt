@@ -11,7 +11,13 @@ Shubh Tiwari is an election strategist and data analyst, and the Founder & Direc
 
 ## Firm
 - Barnstorm's campaign, field and constituency work spans 10+ states, 35+ parliamentary constituencies and 200+ assembly segments (as stated on https://www.barncops.in/shubh-tiwari).
-- Services: political consulting, election campaign management, political social media management.
+- Services: political consulting, election campaign management, political social media management, booth management, political intelligence, election war room.
+  - Political consulting: https://www.barncops.in/political-consulting
+  - Election campaign management: https://www.barncops.in/election-campaign-management
+  - Political social media management: https://www.barncops.in/political-social-media-management
+  - Booth management: https://www.barncops.in/booth-management
+  - Political intelligence: https://www.barncops.in/political-intelligence
+  - Election war room: https://www.barncops.in/election-war-room
 - Wikidata: https://www.wikidata.org/wiki/Q142354673
 - Office: Unit 5, 6, 7 & 8, 5th Floor, Bansal One, CW-2, Habibganj Railway Station, Zone-II, Bhopal 462016, Madhya Pradesh, India.
 

@@ -35,10 +35,10 @@ export function pageHead(
   title: string,
   description: string,
   path = "/",
-  opts: { index?: boolean; titleMax?: number } = {},
+  opts: { index?: boolean; titleMax?: number; descriptionMax?: number } = {},
 ) {
   const pageTitle = fit(title, opts.titleMax ?? 60);
-  const pageDescription = fit(description, 155);
+  const pageDescription = fit(description, opts.descriptionMax ?? 155);
   const url = absoluteUrl(path);
   const index = opts.index ?? true;
   return {

@@ -12,17 +12,20 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AdvisoryRouteImport } from './routes/advisory'
+import { Route as BoothManagementRouteImport } from './routes/booth-management'
 import { Route as CareersRouteImport } from './routes/careers'
 import { Route as ConsoleRouteImport } from './routes/console'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DelimitationRouteImport } from './routes/delimitation'
 import { Route as ElectionCampaignManagementRouteImport } from './routes/election-campaign-management'
+import { Route as ElectionWarRoomRouteImport } from './routes/election-war-room'
 import { Route as GovernanceRouteImport } from './routes/governance'
 import { Route as InsightsRouteImport } from './routes/insights'
 import { Route as MandataRouteImport } from './routes/mandata'
 import { Route as MediaRouteImport } from './routes/media'
 import { Route as PlatformRouteImport } from './routes/platform'
 import { Route as PoliticalConsultingRouteImport } from './routes/political-consulting'
+import { Route as PoliticalIntelligenceRouteImport } from './routes/political-intelligence'
 import { Route as PoliticalSocialMediaManagementRouteImport } from './routes/political-social-media-management'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as RosterRouteImport } from './routes/roster'
@@ -69,6 +72,11 @@ const AdvisoryRoute = AdvisoryRouteImport.update({
   path: '/advisory',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BoothManagementRoute = BoothManagementRouteImport.update({
+  id: '/booth-management',
+  path: '/booth-management',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CareersRoute = CareersRouteImport.update({
   id: '/careers',
   path: '/careers',
@@ -95,6 +103,11 @@ const ElectionCampaignManagementRoute =
     path: '/election-campaign-management',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ElectionWarRoomRoute = ElectionWarRoomRouteImport.update({
+  id: '/election-war-room',
+  path: '/election-war-room',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const GovernanceRoute = GovernanceRouteImport.update({
   id: '/governance',
   path: '/governance',
@@ -123,6 +136,11 @@ const PlatformRoute = PlatformRouteImport.update({
 const PoliticalConsultingRoute = PoliticalConsultingRouteImport.update({
   id: '/political-consulting',
   path: '/political-consulting',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PoliticalIntelligenceRoute = PoliticalIntelligenceRouteImport.update({
+  id: '/political-intelligence',
+  path: '/political-intelligence',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PoliticalSocialMediaManagementRoute =
@@ -282,17 +300,20 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/advisory': typeof AdvisoryRoute
+  '/booth-management': typeof BoothManagementRoute
   '/careers': typeof CareersRoute
   '/console': typeof ConsoleRouteWithChildren
   '/contact': typeof ContactRoute
   '/delimitation': typeof DelimitationRoute
   '/election-campaign-management': typeof ElectionCampaignManagementRoute
+  '/election-war-room': typeof ElectionWarRoomRoute
   '/governance': typeof GovernanceRoute
   '/insights': typeof InsightsRouteWithChildren
   '/mandata': typeof MandataRoute
   '/media': typeof MediaRoute
   '/platform': typeof PlatformRoute
   '/political-consulting': typeof PoliticalConsultingRoute
+  '/political-intelligence': typeof PoliticalIntelligenceRoute
   '/political-social-media-management': typeof PoliticalSocialMediaManagementRoute
   '/privacy': typeof PrivacyRoute
   '/roster': typeof RosterRouteWithChildren
@@ -328,15 +349,18 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/advisory': typeof AdvisoryRoute
+  '/booth-management': typeof BoothManagementRoute
   '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/delimitation': typeof DelimitationRoute
   '/election-campaign-management': typeof ElectionCampaignManagementRoute
+  '/election-war-room': typeof ElectionWarRoomRoute
   '/governance': typeof GovernanceRoute
   '/mandata': typeof MandataRoute
   '/media': typeof MediaRoute
   '/platform': typeof PlatformRoute
   '/political-consulting': typeof PoliticalConsultingRoute
+  '/political-intelligence': typeof PoliticalIntelligenceRoute
   '/political-social-media-management': typeof PoliticalSocialMediaManagementRoute
   '/privacy': typeof PrivacyRoute
   '/shubh-tiwari': typeof ShubhTiwariRouteWithChildren
@@ -372,17 +396,20 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/advisory': typeof AdvisoryRoute
+  '/booth-management': typeof BoothManagementRoute
   '/careers': typeof CareersRoute
   '/console': typeof ConsoleRouteWithChildren
   '/contact': typeof ContactRoute
   '/delimitation': typeof DelimitationRoute
   '/election-campaign-management': typeof ElectionCampaignManagementRoute
+  '/election-war-room': typeof ElectionWarRoomRoute
   '/governance': typeof GovernanceRoute
   '/insights': typeof InsightsRouteWithChildren
   '/mandata': typeof MandataRoute
   '/media': typeof MediaRoute
   '/platform': typeof PlatformRoute
   '/political-consulting': typeof PoliticalConsultingRoute
+  '/political-intelligence': typeof PoliticalIntelligenceRoute
   '/political-social-media-management': typeof PoliticalSocialMediaManagementRoute
   '/privacy': typeof PrivacyRoute
   '/roster': typeof RosterRouteWithChildren
@@ -420,17 +447,20 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/advisory'
+    | '/booth-management'
     | '/careers'
     | '/console'
     | '/contact'
     | '/delimitation'
     | '/election-campaign-management'
+    | '/election-war-room'
     | '/governance'
     | '/insights'
     | '/mandata'
     | '/media'
     | '/platform'
     | '/political-consulting'
+    | '/political-intelligence'
     | '/political-social-media-management'
     | '/privacy'
     | '/roster'
@@ -466,15 +496,18 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/advisory'
+    | '/booth-management'
     | '/careers'
     | '/contact'
     | '/delimitation'
     | '/election-campaign-management'
+    | '/election-war-room'
     | '/governance'
     | '/mandata'
     | '/media'
     | '/platform'
     | '/political-consulting'
+    | '/political-intelligence'
     | '/political-social-media-management'
     | '/privacy'
     | '/shubh-tiwari'
@@ -509,17 +542,20 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/advisory'
+    | '/booth-management'
     | '/careers'
     | '/console'
     | '/contact'
     | '/delimitation'
     | '/election-campaign-management'
+    | '/election-war-room'
     | '/governance'
     | '/insights'
     | '/mandata'
     | '/media'
     | '/platform'
     | '/political-consulting'
+    | '/political-intelligence'
     | '/political-social-media-management'
     | '/privacy'
     | '/roster'
@@ -556,17 +592,20 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   AdvisoryRoute: typeof AdvisoryRoute
+  BoothManagementRoute: typeof BoothManagementRoute
   CareersRoute: typeof CareersRoute
   ConsoleRoute: typeof ConsoleRouteWithChildren
   ContactRoute: typeof ContactRoute
   DelimitationRoute: typeof DelimitationRoute
   ElectionCampaignManagementRoute: typeof ElectionCampaignManagementRoute
+  ElectionWarRoomRoute: typeof ElectionWarRoomRoute
   GovernanceRoute: typeof GovernanceRoute
   InsightsRoute: typeof InsightsRouteWithChildren
   MandataRoute: typeof MandataRoute
   MediaRoute: typeof MediaRoute
   PlatformRoute: typeof PlatformRoute
   PoliticalConsultingRoute: typeof PoliticalConsultingRoute
+  PoliticalIntelligenceRoute: typeof PoliticalIntelligenceRoute
   PoliticalSocialMediaManagementRoute: typeof PoliticalSocialMediaManagementRoute
   PrivacyRoute: typeof PrivacyRoute
   RosterRoute: typeof RosterRouteWithChildren
@@ -614,6 +653,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdvisoryRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/booth-management': {
+      id: '/booth-management'
+      path: '/booth-management'
+      fullPath: '/booth-management'
+      preLoaderRoute: typeof BoothManagementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/careers': {
       id: '/careers'
       path: '/careers'
@@ -647,6 +693,13 @@ declare module '@tanstack/react-router' {
       path: '/election-campaign-management'
       fullPath: '/election-campaign-management'
       preLoaderRoute: typeof ElectionCampaignManagementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/election-war-room': {
+      id: '/election-war-room'
+      path: '/election-war-room'
+      fullPath: '/election-war-room'
+      preLoaderRoute: typeof ElectionWarRoomRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/governance': {
@@ -689,6 +742,13 @@ declare module '@tanstack/react-router' {
       path: '/political-consulting'
       fullPath: '/political-consulting'
       preLoaderRoute: typeof PoliticalConsultingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/political-intelligence': {
+      id: '/political-intelligence'
+      path: '/political-intelligence'
+      fullPath: '/political-intelligence'
+      preLoaderRoute: typeof PoliticalIntelligenceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/political-social-media-management': {
@@ -962,17 +1022,20 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   AdvisoryRoute: AdvisoryRoute,
+  BoothManagementRoute: BoothManagementRoute,
   CareersRoute: CareersRoute,
   ConsoleRoute: ConsoleRouteWithChildren,
   ContactRoute: ContactRoute,
   DelimitationRoute: DelimitationRoute,
   ElectionCampaignManagementRoute: ElectionCampaignManagementRoute,
+  ElectionWarRoomRoute: ElectionWarRoomRoute,
   GovernanceRoute: GovernanceRoute,
   InsightsRoute: InsightsRouteWithChildren,
   MandataRoute: MandataRoute,
   MediaRoute: MediaRoute,
   PlatformRoute: PlatformRoute,
   PoliticalConsultingRoute: PoliticalConsultingRoute,
+  PoliticalIntelligenceRoute: PoliticalIntelligenceRoute,
   PoliticalSocialMediaManagementRoute: PoliticalSocialMediaManagementRoute,
   PrivacyRoute: PrivacyRoute,
   RosterRoute: RosterRouteWithChildren,
