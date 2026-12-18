@@ -3,6 +3,11 @@ import type { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import { PageHero } from "@/components/layout/page-hero";
 import {
+  TABLE_EXPERIENCE_BY_SLUG,
+  indexBadgeText,
+  isOpenRole,
+} from "@/lib/content/roster-applicant";
+import {
   BHOPAL_ADDRESS_TEXT,
   BHOPAL_POSTAL_ADDRESS,
   ROSTER_EMAIL,
@@ -10,6 +15,7 @@ import {
   ROSTER_LINKEDIN,
   ROSTER_URL,
   SITE,
+  formTalentPool,
   mailtoFor,
 } from "@/lib/content/roster";
 import { alternateLinks } from "@/lib/seo";
@@ -46,22 +52,6 @@ const UNITS: { unit: string; does: string; roles: RoleLink[]; where: string }[] 
     where: "Field-based in campaign geographies",
   },
   {
-    unit: "Narrative Team (Social Media)",
-    does: "Candidate pages and rapid response, on a 72-hour clock",
-    roles: [{ slug: "political-social-media-manager", label: "Political Social Media Manager" }],
-    where: "Bhopal office",
-  },
-  {
-    unit: "Creative Team",
-    does: "The posters, the videos, the lines voters actually see",
-    roles: [
-      { slug: "political-graphic-designer", label: "Graphic Designer" },
-      { slug: "political-video-editor", label: "Video Editor" },
-      { slug: "political-content-writer", label: "Content Writer (Hindi and English)" },
-    ],
-    where: "Bhopal office or work from home",
-  },
-  {
     unit: "Business Development",
     does: "Open doors for political consulting, election campaign management, political social media management and Mandata AI",
     roles: [{ slug: "business-development-associate", label: "Business Development Associate" }],
@@ -75,17 +65,25 @@ const UNITS: { unit: string; does: string; roles: RoleLink[]; where: string }[] 
   },
 ];
 
-const INTERNSHIPS: { slug: string; label: string; unit: string; where: string }[] = [
+const CREATIVE_SQUAD: { slug: string; label: string; where: string }[] = [
   {
-    slug: "political-research-intern",
-    label: "Political Research Intern",
-    unit: "Political Intelligence Unit",
+    slug: "political-social-media-manager",
+    label: "Political Social Media Manager",
     where: "Bhopal office",
   },
   {
-    slug: "election-data-analyst-intern",
-    label: "Election Data Analyst Intern",
-    unit: "Data Analysis Unit",
+    slug: "political-graphic-designer",
+    label: "Graphic Designer (Political Campaigns)",
+    where: "Bhopal office or work from home",
+  },
+  {
+    slug: "political-video-editor",
+    label: "Video Editor (Political Campaigns)",
+    where: "Bhopal office or work from home",
+  },
+  {
+    slug: "political-content-writer",
+    label: "Political Content Writer (Hindi and English)",
     where: "Bhopal office or work from home",
   },
 ];
@@ -145,7 +143,15 @@ const PROCESS: { lead: string; body: string }[] = [
 const FAQS: { q: string; a: string }[] = [
   {
     q: "Does BarnCops hire freshers or interns?",
-    a: "Yes — both. We hire interns and experienced professionals. Most of our junior analysts come through the internship track in the Political Intelligence Unit and the Data Analysis Unit. Freshers may apply for any role, but that internship track is usually the door we open first.",
+    a: "Internships are in our talent pool right now. Join the talent pool and we will contact you when an internship opens. Our open roles need the experience shown on each role page.",
+  },
+  {
+    q: "Who is hiring at BarnCops?",
+    a: "Barnstorm Co-operations (BarnCops), a political consulting firm in Bhopal, is hiring for political research, election data, AI engineering, field campaign management, creative roles, business development and Mandata AI deployment. Each role page shows the required experience.",
+  },
+  {
+    q: "Do I need to answer screening questions?",
+    a: "Yes. Every application needs the screening answers and a link to your work. Applications without them are not reviewed.",
   },
   {
     q: "Where are BarnCops jobs located?",
@@ -220,6 +226,15 @@ const TH = "border-b border-border px-4 py-3 text-left font-mono text-xs upperca
 const TD = "border-b border-border px-4 py-4 align-top text-sm leading-relaxed text-muted";
 const ROLE_LINK = "text-fg underline-offset-4 hover:underline";
 
+function RoleBadge({ slug }: { slug: string }) {
+  if (isOpenRole(slug)) {
+    return (
+      <span className="font-mono text-[10px] uppercase tracking-wide text-accent">{indexBadgeText(slug)}</span>
+    );
+  }
+  return <span className="text-xs text-accent">{indexBadgeText(slug)}</span>;
+}
+
 function Roster() {
   return (
     <main>
@@ -263,14 +278,14 @@ function Roster() {
             <p>
               We are hiring political research analysts, political data analysts, AI backend engineers, field cluster
               managers, a political social media manager and creative staff (graphic designers, video editors and
-              content writers), plus a business development associate, a Mandata Deployment Specialist, and interns
-              for research and data.
+              content writers), plus a business development associate and a Mandata Deployment Specialist. Internships
+              and the Political Content Writer role are in our talent pool for now.
             </p>
             <p>If one of those is you, start below. The form takes about eight minutes.</p>
           </div>
           <nav className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm" aria-label="On this page">
             <a href="#roles" className={ROLE_LINK}>See open roles ↓</a>
-            <a href="#internships" className={ROLE_LINK}>Internships ↓</a>
+            <a href="#talent-pool" className={ROLE_LINK}>Talent pool ↓</a>
             <a href="#process" className={ROLE_LINK}>How we hire ↓</a>
             <a href="#apply" className={ROLE_LINK}>Apply ↓</a>
           </nav>
@@ -292,7 +307,7 @@ function Roster() {
 
       <section id="roles" className="scroll-mt-16 border-b border-border">
         <div className={SECTION}>
-          <h2 className="type-section text-fg">Open roles (November 2026)</h2>
+          <h2 className="type-section text-fg">Open roles (December 2026)</h2>
           <div className="mt-8 overflow-x-auto">
             <table className="w-full min-w-[640px] border-collapse">
               <thead>
@@ -310,11 +325,18 @@ function Roster() {
                     <td className={TD}>{u.does}</td>
                     <td className={TD}>
                       {u.roles.map((r, i) => (
-                        <span key={r.slug}>
-                          {i > 0 ? " · " : null}
+                        <span key={r.slug} className="block py-2 first:pt-0 last:pb-0">
+                          <RoleBadge slug={r.slug} />
+                          <br />
                           <Link to="/roster/$role" params={{ role: r.slug }} className={ROLE_LINK}>
                             {r.label}
                           </Link>
+                          {TABLE_EXPERIENCE_BY_SLUG[r.slug] ? (
+                            <>
+                              <br />
+                              <span className="text-xs">{TABLE_EXPERIENCE_BY_SLUG[r.slug]}</span>
+                            </>
+                          ) : null}
                         </span>
                       ))}
                     </td>
@@ -331,33 +353,34 @@ function Roster() {
         </div>
       </section>
 
-      <section id="internships" className="scroll-mt-16 border-b border-border">
+      <section id="creative-squad" className="scroll-mt-16 border-b border-border">
         <div className={SECTION}>
-          <h2 className="type-section text-fg">Internship track</h2>
+          <h2 className="type-section text-fg">Creative Squad: Social, Design, Video and Words</h2>
           <p className={`${PROSE} mt-6`}>
-            A lot of our analysts began here. We hire <strong className="text-fg">interns and experienced professionals</strong>.
-            Freshers may apply for any role — we usually take you in through the internship first, and that is a real
-            way in, not a waiting room.
+            The people behind every post, poster, reel and line voters see in a campaign. All four roles need 4 to 5
+            years of experience.
           </p>
           <div className="mt-8 overflow-x-auto">
-            <table className="w-full min-w-[480px] border-collapse">
+            <table className="w-full min-w-[640px] border-collapse">
               <thead>
                 <tr>
-                  <th className={TH}>Internship</th>
-                  <th className={TH}>Unit</th>
+                  <th className={TH}>Role</th>
                   <th className={TH}>Where</th>
+                  <th className={TH}>Required experience</th>
                 </tr>
               </thead>
               <tbody>
-                {INTERNSHIPS.map((r) => (
+                {CREATIVE_SQUAD.map((r) => (
                   <tr key={r.slug}>
                     <td className={TD}>
+                      <RoleBadge slug={r.slug} />
+                      <br />
                       <Link to="/roster/$role" params={{ role: r.slug }} className={ROLE_LINK}>
                         {r.label}
                       </Link>
                     </td>
-                    <td className={TD}>{r.unit}</td>
                     <td className={TD}>{r.where}</td>
+                    <td className={TD}>{TABLE_EXPERIENCE_BY_SLUG[r.slug]}</td>
                   </tr>
                 ))}
               </tbody>
@@ -368,21 +391,55 @@ function Roster() {
 
       <section id="talent-pool" className="scroll-mt-16 border-b border-border">
         <div className={SECTION}>
-          <h2 className="type-section text-fg">Talent pool – always accepting briefs</h2>
+          <h2 className="type-section text-fg">Talent pool: internships and future openings</h2>
           <div className={`${PROSE} mt-6 space-y-4`}>
-            <p>Some roles open only when the race needs them. Until then, we still read every brief:</p>
+            <p>
+              Some roles are not open for hiring right now, and we still want to know the good people. Join our talent
+              pool and we will contact you when a spot opens.
+            </p>
+            <p>
+              <strong className="text-fg">Internships (talent pool)</strong>
+            </p>
+            <ul className="list-disc space-y-2 pl-5">
+              <li>
+                <Link to="/roster/$role" params={{ role: "political-research-intern" }} className={ROLE_LINK}>
+                  Political Research Intern
+                </Link>
+                , Political Intelligence Unit, Bhopal office
+                <br />
+                <RoleBadge slug="political-research-intern" />
+              </li>
+              <li>
+                <Link to="/roster/$role" params={{ role: "election-data-analyst-intern" }} className={ROLE_LINK}>
+                  Election Data Analyst Intern
+                </Link>
+                , Data Analysis Unit, Bhopal office or work from home
+                <br />
+                <RoleBadge slug="election-data-analyst-intern" />
+              </li>
+            </ul>
+            <p>
+              <strong className="text-fg">Future openings</strong>
+            </p>
             <ul className="list-disc space-y-2 pl-5">
               <li>
                 <strong className="text-fg">Narrative Building Unit: Political Strategist.</strong> The line a campaign
                 wins on: the theory of the race, the contrast, the message a booth worker can repeat.
               </li>
             </ul>
+            <div className="pt-4">
+              <Button asChild>
+                <a href={formTalentPool()} target="_blank" rel="noreferrer noopener" data-roster-talent-pool="">
+                  Join the talent pool
+                </a>
+              </Button>
+            </div>
             <p>
-              Send a one-page note on a campaign you would run differently, with your CV, to{" "}
-              <a href={mailtoFor("Talent pool: Narrative Building")} data-roster-apply="talent-pool">
+              Or email your CV and one link to your work to{" "}
+              <a href={mailtoFor("Talent pool")} data-roster-apply="talent-pool">
                 {ROSTER_EMAIL}
               </a>{" "}
-              with the subject "Talent pool: [unit]".
+              with the subject &quot;Talent pool: [role or internship]&quot;.
             </p>
           </div>
         </div>

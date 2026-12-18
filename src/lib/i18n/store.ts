@@ -8,6 +8,12 @@ type State = {
   hydrate: () => void;
 };
 
+/** Server-rendered /hi/ routes are Hindi documents whatever the UI toggle says. */
+function documentLang(locale: Locale) {
+  const path = window.location.pathname;
+  return path === "/hi" || path.startsWith("/hi/") ? "hi" : locale;
+}
+
 export const useLocale = create<State>((set) => ({
   locale: "en",
   setLocale: (locale) => {
@@ -17,7 +23,7 @@ export const useLocale = create<State>((set) => ({
       /* ignore */
     }
     if (typeof document !== "undefined") {
-      document.documentElement.lang = locale;
+      document.documentElement.lang = documentLang(locale);
     }
     set({ locale });
   },
@@ -29,7 +35,7 @@ export const useLocale = create<State>((set) => ({
     } catch {
       /* ignore */
     }
-    document.documentElement.lang = locale;
+    document.documentElement.lang = documentLang(locale);
     set({ locale });
   },
 }));

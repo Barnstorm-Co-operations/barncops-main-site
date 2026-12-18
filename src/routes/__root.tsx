@@ -1,4 +1,4 @@
-import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
+import { createRootRoute, HeadContent, Outlet, Scripts, useRouterState } from "@tanstack/react-router";
 import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import { SiteShell } from "@/components/layout/site-shell";
@@ -31,8 +31,14 @@ export const Route = createRootRoute({
     ],
     scripts: [{ children: GA_BOOTSTRAP }],
   }),
-  component: () => (
-    <html lang="en" suppressHydrationWarning className="antialiased">
+  component: RootDocument,
+});
+
+function RootDocument() {
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const lang = pathname === "/hi" || pathname.startsWith("/hi/") ? "hi" : "en";
+  return (
+    <html lang={lang} suppressHydrationWarning className="antialiased">
       <head>
         <HeadContent />
       </head>
@@ -48,5 +54,5 @@ export const Route = createRootRoute({
         <Scripts />
       </body>
     </html>
-  ),
-});
+  );
+}

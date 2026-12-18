@@ -27,7 +27,14 @@ Shubh Tiwari is an election strategist and data analyst, and the Founder & Direc
 - [Barnstorm Election Atlas](https://atlas.barncops.in/): Lok Sabha and Vidhan Sabha constituency results since 1952. Wikidata: https://www.wikidata.org/wiki/Q142354708
 
 ## Research
-- Working paper: "Tipping-point swings for the 2027 Indian state assembly elections: a baseline from historical results", Shubh Tiwari, 18 November 2026. DOI: https://doi.org/10.5281/zenodo.24338661 (Wikidata: https://www.wikidata.org/wiki/Q142354697)
+- Working paper: "Tipping-point swings for the 2027 Indian state assembly elections: a baseline from historical results", Shubh Tiwari, 18 November 2026. DOI: https://doi.org/10.5281/zenodo.24338661
+- Working paper: "Delimitation in India after the 2026 Bill: State-wise Seat Scenarios under Population-based and 50% Uniform-increase Formulas", Shubh Tiwari, 5 December 2026. DOI: https://doi.org/10.5281/zenodo.24892757
+
+## Delimitation
+- Delimitation 2026 hub (English): https://www.barncops.in/delimitation
+- Delimitation 2026 hub (Hindi): https://www.barncops.in/hi/delimitation
+- State-wise data and method: https://atlas.barncops.in/delimitation/
+- Delimitation Act 2026 explained: https://atlas.barncops.in/delimitation/bill-2026/
 
 ## Independent mentions
 - Dainik Bhaskar, 24 August 2023: Shubh Tiwari of Barnstorm quoted on sentiment analysis in a report on election-consultant firms. https://www.bhaskar.com/local/mp/news/election-companies-are-deciding-the-statements-speeches-and-activities-of-the-leaders-131731298.html

@@ -20,6 +20,17 @@ export function alternateLinks(url: string) {
   ];
 }
 
+/** en-IN + hi-IN + x-default for paired / and /hi/ pages. */
+export function alternateLinksBilingual(enPath: string, hiPath: string) {
+  const en = absoluteUrl(enPath);
+  const hi = absoluteUrl(hiPath);
+  return [
+    { rel: "alternate", hreflang: "en-IN", href: en },
+    { rel: "alternate", hreflang: "hi-IN", href: hi },
+    { rel: "alternate", hreflang: "x-default", href: en },
+  ];
+}
+
 export function pageHead(
   title: string,
   description: string,

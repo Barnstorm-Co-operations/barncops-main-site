@@ -38,8 +38,8 @@ export const RESEARCH_MEDIA: { en: ResearchMediaCopy; hi: ResearchMediaCopy } = 
         title: "Delimitation Act 2026: 21-state ratification tracker and seat analysis",
         body: "The Constitution (107th Amendment) Act, 2026 and the Delimitation Act, 2026 were notified on 12 Dec 2026 after President Droupadi Murmu gave assent. As of 12 Dec 2026, 21 of 28 states ratified the amendment; Kerala rejected it. The tracker has a state-by-state table with decision dates, Lok Sabha and assembly seat calculations, and a Hindi version.",
         links: [
-          { label: "Read the tracker →", href: "https://atlas.barncops.in/delimitation/bill-2026/" },
-          { label: "हिंदी में →", href: "https://atlas.barncops.in/hi/delimitation/" },
+          { label: "Delimitation 2026 hub →", href: "https://www.barncops.in/delimitation" },
+          { label: "हिंदी में →", href: "https://www.barncops.in/hi/delimitation" },
         ],
       },
       {
@@ -107,8 +107,8 @@ export const RESEARCH_MEDIA: { en: ResearchMediaCopy; hi: ResearchMediaCopy } = 
         title: "परिसीमन अधिनियम 2026: 21 राज्यों के अनुसमर्थन का ट्रैकर और सीट विश्लेषण",
         body: "राष्ट्रपति द्रौपदी मुर्मू की स्वीकृति के बाद संविधान (107वाँ संशोधन) अधिनियम, 2026 और परिसीमन अधिनियम, 2026 को 12 दिसंबर 2026 को अधिसूचित किया गया। 12 दिसंबर 2026 तक 28 में से 21 राज्यों ने संशोधन का अनुसमर्थन किया; केरल ने इसे अस्वीकार किया। ट्रैकर में राज्य-वार तालिका, निर्णय की तारीखें, लोकसभा और विधानसभा सीटों की गणना, और हिंदी संस्करण है।",
         links: [
-          { label: "ट्रैकर पढ़ें →", href: "https://atlas.barncops.in/delimitation/bill-2026/" },
-          { label: "हिंदी में →", href: "https://atlas.barncops.in/hi/delimitation/" },
+          { label: "परिसीमन 2026 हब →", href: "https://www.barncops.in/hi/delimitation" },
+          { label: "English →", href: "https://www.barncops.in/delimitation" },
         ],
       },
       {

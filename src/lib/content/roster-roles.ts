@@ -245,7 +245,7 @@ export const ROSTER_ROLES: readonly RosterRole[] = [
       "Show up for BarnCops in Bhopal and on the road, including when a client walks into the office."
     ],
     "must": [
-      "2–5 years in business development, sales or client acquisition. Campaign, consulting, SaaS or public-affairs sales helps; it is not a must.",
+      "4 to 5 years in business development, sales or client acquisition. Campaign, consulting, SaaS or public-affairs sales helps; it is not a must.",
       "Hindi and English you can use on a call and in a proposal. You explain the work; you do not oversell it.",
       "You track every lead, and you do the thing you said you would do.",
       "You can travel to meet a client, including on short notice in campaign season."
@@ -256,7 +256,7 @@ export const ROSTER_ROLES: readonly RosterRole[] = [
       "Comfort talking about a product (Mandata AI) as well as a service mandate."
     ],
     "who": "Bring judgement and follow-through, not a party flag. Freshers may apply, but we usually look for someone who has already owned a sales or outreach target and felt the weight of a number.",
-    "experience": "2–5 years",
+    "experience": "4 to 5 years",
     "workHint": "pipeline notes, a proposal sample or LinkedIn",
     "faqs": [
       {
@@ -294,7 +294,7 @@ export const ROSTER_ROLES: readonly RosterRole[] = [
       "Travel to constituency offices when it helps, and support them remotely between visits."
     ],
     "must": [
-      "2–5 years training users, deploying software, or running operations in an office or field team.",
+      "At least 3 years training users, deploying software, or running operations in an office or field team.",
       "Clear Hindi and English, spoken and written. You can teach a new tool without burying people in jargon.",
       "Patience and presence. Constituency offices are busy, and you will be judged on whether they keep using the product after you leave.",
       "Willingness to travel to constituency offices, sometimes for several days."
@@ -306,7 +306,7 @@ export const ROSTER_ROLES: readonly RosterRole[] = [
       "A feel for constituency management or citizen-grievance workflows."
     ],
     "who": "This is a deployment job, not an engineering job. If you like teaching a product, sitting with a real office, and making the work stick, apply. Freshers may apply if they can show training or operations work; we usually look for people who have already onboarded users and seen what happens in week two.",
-    "experience": "2–5 years",
+    "experience": "3 years or more",
     "faqs": [
       {
         "q": "What is Mandata AI?",

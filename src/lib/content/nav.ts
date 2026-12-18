@@ -31,12 +31,13 @@ export const ATLAS_2027 = [
 export const ATLAS_NAV = [
   { href: "https://atlas.barncops.in/elections/", label: "Barnstorm Election Atlas" },
   { href: "https://atlas.barncops.in/upcoming/", label: "2027 elections" },
+  { href: "https://www.barncops.in/delimitation", label: "Delimitation 2026 hub" },
   { href: "https://atlas.barncops.in/delimitation/bill-2026/", label: "Delimitation Bill 2026 tracker" },
   { href: "https://atlas.barncops.in/ask-sarathi/", label: "Ask Sarathi" },
 ] as const;
 
 export const ATLAS_DELIMITATION = {
-  href: "https://atlas.barncops.in/delimitation/",
+  href: "https://www.barncops.in/delimitation",
   label: "Delimitation 2026",
 } as const;
 
@@ -68,7 +69,8 @@ export const FOOTER_NAV = {
     { href: "https://atlas.barncops.in/lok-sabha/2024/party-wise/", label: "2024 party-wise seats" },
     { href: "https://atlas.barncops.in/lok-sabha/2024/state-wise/", label: "2024 state-wise results" },
     { href: "https://atlas.barncops.in/vidhan-sabha/", label: "Vidhan Sabha results" },
-    { href: "https://atlas.barncops.in/delimitation/", label: "Delimitation 2026" },
+    { href: "https://www.barncops.in/delimitation", label: "Delimitation 2026 hub" },
+    { href: "https://atlas.barncops.in/delimitation/", label: "Delimitation data (Atlas)" },
     { href: "https://atlas.barncops.in/delimitation/bill-2026/", label: "Delimitation Bill 2026 tracker" },
   ],
   company: [

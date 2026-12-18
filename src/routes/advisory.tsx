@@ -92,7 +92,7 @@ function Advisory() {
               <p>
                 Seat maps after the Second Bill are tracked on the{" "}
                 <a
-                  href="https://atlas.barncops.in/delimitation/bill-2026/"
+                  href="/delimitation"
                   className="text-slate-100 underline decoration-white/30 underline-offset-4 hover:decoration-white"
                 >
                   Delimitation Bill 2026 tracker

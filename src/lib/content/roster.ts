@@ -1,4 +1,9 @@
 import { BHOPAL_ADDRESS_TEXT, BHOPAL_POSTAL_ADDRESS } from "@/lib/content/firm";
+import {
+  FORM_OPTION_BY_SLUG,
+  TALENT_POOL_FORM_OPTION,
+  rosterStatus,
+} from "@/lib/content/roster-applicant";
 import { ROSTER_ROLES } from "@/lib/content/roster-roles";
 
 export { BHOPAL_ADDRESS_TEXT, BHOPAL_POSTAL_ADDRESS, ROSTER_ROLES };
@@ -82,9 +87,22 @@ export const WHO_EXPERIENCED =
 export const WHO_INTERN =
   "This is an internship: students and recent graduates. Most of our analysts started on this track. Already have work experience? Apply for the full-time role instead.";
 
+export function formOptionFor(role: RosterRole) {
+  return role.formOption ?? FORM_OPTION_BY_SLUG[role.slug];
+}
+
 export function formFor(role: RosterRole) {
-  if (!role.formOption) return ROSTER_FORM;
-  return `${ROSTER_FORM_VIEW}?usp=pp_url&${ROSTER_FORM_ROLE_ENTRY}=${encodeURIComponent(role.formOption)}`;
+  const option = formOptionFor(role);
+  if (!option) return ROSTER_FORM;
+  return `${ROSTER_FORM_VIEW}?usp=pp_url&${ROSTER_FORM_ROLE_ENTRY}=${encodeURIComponent(option)}`;
+}
+
+export function formTalentPool() {
+  return `${ROSTER_FORM_VIEW}?usp=pp_url&${ROSTER_FORM_ROLE_ENTRY}=${encodeURIComponent(TALENT_POOL_FORM_OPTION)}`;
+}
+
+export function includeJobPostingSchema(role: RosterRole) {
+  return rosterStatus(role.slug) === "open";
 }
 
 export function mailtoFor(subject: string) {
