@@ -19,7 +19,7 @@ Prepared 14 Dec 2026, IST. Paste-ready. Developer notes are in the brief (develo
 
 # Delimitation 2026: how many seats each state gets
 
-By [Shubh Tiwari](https://www.barncops.in/shubh-tiwari), Election Strategist & Data Analyst, Founder, Barnstorm Co-operations, Bhopal. Last updated: 14 December 2026, IST.
+By [Shubh Tiwari](https://www.barncops.in/shubh-tiwari), Election Strategist & Data Analyst, Founder, Barnstorm Co-operations, Bhopal. Last updated: 18 December 2026, IST.
 
 > The Constitution (107th Amendment) Act, 2026 and the Delimitation (Second) Act, 2026 have been in force since 12 December 2026. Every state and Union Territory gets 50% more Lok Sabha seats, and every state assembly gets 50% more seats. The Lok Sabha goes from 543 to 816 seats on the government's 28 November map, or to 824 if every half seat is rounded up. Each state's share of Lok Sabha seats stays tied to the 1971 Census until 2051. A Delimitation Commission still has to be set up. It will fix the final numbers and redraw every constituency on Census 2011 figures.
 

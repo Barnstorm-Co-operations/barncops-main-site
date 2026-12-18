@@ -58,6 +58,6 @@ for (const l of LOCALES) {
     assert.equal(rendered.includes("MAINTAINER"), false);
     assert.equal(rendered.includes("Title tag"), false);
     assert.equal(tables(doc).length, 6);
-    assert.ok(doc.byline.includes("14"));
+    assert.ok(doc.byline.includes("18"));
   });
 }
