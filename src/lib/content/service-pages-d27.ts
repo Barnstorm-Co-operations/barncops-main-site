@@ -109,7 +109,7 @@ export const boothManagement: ServicePageCopy = {
         },
         {
           kind: "p",
-          text: "Our [Barnstorm Election Atlas](https://atlas.barncops.in/) holds every Lok Sabha and Vidhan Sabha result since 1952, so the history of a seat is easy to check. For a quick question about a seat's past results, you can also ask [Ask Sarathi](https://atlas.barncops.in/ask-sarathi/) on WhatsApp.",
+          text: "Our [Barnstorm Election Atlas](https://atlas.barncops.in/) holds every Lok Sabha and Vidhan Sabha result since 1952, so the history of a seat is easy to check, as on the [Hardoi Vidhan Sabha election results](https://atlas.barncops.in/uttar-pradesh/vidhan-sabha/hardoi/) and [Iglas Vidhan Sabha election results](https://atlas.barncops.in/uttar-pradesh/vidhan-sabha/iglas/) pages. For a quick question about a seat's past results, you can also ask [Ask Sarathi](https://atlas.barncops.in/ask-sarathi/) on WhatsApp.",
         },
         {
           kind: "p",
@@ -369,6 +369,10 @@ export const politicalIntelligence: ServicePageCopy = {
         {
           kind: "p",
           text: "Our [Barnstorm Election Atlas](https://atlas.barncops.in/) holds every Lok Sabha and Vidhan Sabha result since 1952. For any seat we can trace winners, runners-up, margins, vote shares and turnout across elections, and compare assembly results with Lok Sabha results in the same area.",
+        },
+        {
+          kind: "p",
+          text: "Seat results on the Atlas: [Tirwa Vidhan Sabha election results](https://atlas.barncops.in/uttar-pradesh/vidhan-sabha/tirwa/), [Hardoi Vidhan Sabha election results](https://atlas.barncops.in/uttar-pradesh/vidhan-sabha/hardoi/) and [Faridabad Lok Sabha election results 2024](https://atlas.barncops.in/lok-sabha/haryana/faridabad/).",
         },
         {
           kind: "p",

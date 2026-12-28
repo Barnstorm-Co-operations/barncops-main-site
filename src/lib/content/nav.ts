@@ -28,6 +28,20 @@ export const ATLAS_2027 = [
   { href: "https://atlas.barncops.in/upcoming/gujarat-2027/", label: "Gujarat 2027" },
 ] as const;
 
+/** Priority Atlas seat pages. Keep the trailing slash: it is the canonical URL on the Atlas. */
+export const ATLAS_SEATS = [
+  { href: "https://atlas.barncops.in/uttar-pradesh/vidhan-sabha/hardoi/", label: "Hardoi Vidhan Sabha election results" },
+  { href: "https://atlas.barncops.in/lok-sabha/haryana/faridabad/", label: "Faridabad Lok Sabha election results 2024" },
+  { href: "https://atlas.barncops.in/uttar-pradesh/vidhan-sabha/tirwa/", label: "Tirwa Vidhan Sabha election results" },
+  { href: "https://atlas.barncops.in/uttar-pradesh/vidhan-sabha/iglas/", label: "Iglas Vidhan Sabha election results" },
+  { href: "https://atlas.barncops.in/bihar/vidhan-sabha/lakhisarai/", label: "Lakhisarai Vidhan Sabha election results" },
+  { href: "https://atlas.barncops.in/lok-sabha/uttar-pradesh/farrukhabad/", label: "Farrukhabad Lok Sabha election results 2024" },
+  { href: "https://atlas.barncops.in/punjab/vidhan-sabha/kotkapura/", label: "Kotkapura Vidhan Sabha election results" },
+  { href: "https://atlas.barncops.in/maharashtra/vidhan-sabha/paranda/", label: "Paranda Vidhan Sabha election results" },
+  { href: "https://atlas.barncops.in/tamil-nadu/vidhan-sabha/edappadi/", label: "Edappadi Vidhan Sabha election results" },
+  { href: "https://atlas.barncops.in/uttarakhand/vidhan-sabha/rajpur-road/", label: "Rajpur Road Vidhan Sabha election results" },
+] as const;
+
 export const ATLAS_NAV = [
   { href: "https://atlas.barncops.in/elections/", label: "Barnstorm Election Atlas" },
   { href: "https://atlas.barncops.in/upcoming/", label: "2027 elections" },
