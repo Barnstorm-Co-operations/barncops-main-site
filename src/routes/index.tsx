@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { OFFER, SERVE, WHY } from "@/lib/content/site-copy";
 import { CASES } from "@/lib/content/cases";
-import { ATLAS_2027, ATLAS_DELIMITATION_BILL } from "@/lib/content/nav";
+import { ATLAS_2027, ATLAS_DELIMITATION_BILL, ATLAS_SEATS } from "@/lib/content/nav";
 import { FOUNDER } from "@/lib/content/clients";
 import { seatMarkFor } from "@/lib/content/assembly-maps";
 import { ORGANIZATION_JSON_LD, jsonLdScript, pageHead } from "@/lib/seo";
@@ -360,6 +360,26 @@ function Home() {
               </li>
             ))}
           </ul>
+          <div className="mt-10 border-t border-white/10 pt-8">
+            <h3 className="font-display text-xl tracking-tight text-slate-100">
+              {t("atlasSeatsTitle")}
+            </h3>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-300">
+              {t("atlasSeatsLede")}
+            </p>
+            <ul className="mt-4 grid gap-x-6 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
+              {ATLAS_SEATS.map((item) => (
+                <li key={item.href}>
+                  <a
+                    href={item.href}
+                    className="text-sm text-slate-200 no-underline hover:text-white"
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
           <div className="mt-8">
             <Button asChild variant="accent">
               <a href="https://atlas.barncops.in/elections/">Open the Atlas</a>

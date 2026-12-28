@@ -16,6 +16,9 @@ export const DICT = {
     atlasStateWise: "2024 state-wise results",
     atlasVidhan: "Vidhan Sabha results",
     atlasAsk: "Ask Sarathi",
+    atlasSeatsTitle: "Constituency election results on the Election Atlas",
+    atlasSeatsLede:
+      "Winners, margins, vote shares and turnout for each Vidhan Sabha and Lok Sabha seat, from ECI records.",
     engage: "Engage",
     about: "About",
     console: "Console",
@@ -503,6 +506,9 @@ export const DICT = {
     atlasStateWise: "2024 राज्य-वार नतीजे",
     atlasVidhan: "विधानसभा नतीजे",
     atlasAsk: "सारथी से पूछें",
+    atlasSeatsTitle: "इलेक्शन एटलस पर विधानसभा और लोकसभा चुनाव परिणाम",
+    atlasSeatsLede:
+      "हर विधानसभा और लोकसभा सीट के विजेता, जीत का अंतर, वोट शेयर और मतदान, चुनाव आयोग के रिकॉर्ड से।",
     engage: "संपर्क",
     about: "संस्था",
     console: "कंसोल",

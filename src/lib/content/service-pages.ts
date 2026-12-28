@@ -418,7 +418,7 @@ export const electionCampaignManagement: ServicePageCopy = {
       blocks: [
         {
           kind: "p",
-          text: "The booth file should not reset on counting day. With [Mandata AI](/mandata), the same households and booths carry Jan-Sunwai grievances, citizen outreach and MPLADS / MLACDS tracking once the seat is won. Want to understand a seat's history first? Explore it on the [Election Atlas](https://atlas.barncops.in/) or [Ask Sarathi](https://atlas.barncops.in/ask-sarathi/).",
+          text: "The booth file should not reset on counting day. With [Mandata AI](/mandata), the same households and booths carry Jan-Sunwai grievances, citizen outreach and MPLADS / MLACDS tracking once the seat is won. Want to understand a seat's history first? Explore it on the [Election Atlas](https://atlas.barncops.in/) or [Ask Sarathi](https://atlas.barncops.in/ask-sarathi/). For example, see the [Faridabad Lok Sabha election results 2024](https://atlas.barncops.in/lok-sabha/haryana/faridabad/) or the [Tirwa Vidhan Sabha election results](https://atlas.barncops.in/uttar-pradesh/vidhan-sabha/tirwa/).",
         },
         {
           kind: "p",
