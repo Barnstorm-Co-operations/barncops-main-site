@@ -349,6 +349,14 @@ function Home() {
           </ul>
           <p className="mt-6 font-mono text-xs tracking-wide text-slate-400">2027 elections</p>
           <ul className="mt-2 flex flex-wrap gap-x-6 gap-y-2">
+            <li>
+              <Link
+                to="/2027-assembly-elections"
+                className="text-sm text-slate-200 no-underline hover:text-white"
+              >
+                Assembly elections 2027: dates, states and schedule
+              </Link>
+            </li>
             {ATLAS_2027.map((item) => (
               <li key={item.href}>
                 <a

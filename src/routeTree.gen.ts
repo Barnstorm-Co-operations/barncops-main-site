@@ -10,6 +10,8 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as R2027AssemblyElectionsRouteImport } from './routes/2027-assembly-elections'
+import { Route as R2027AssemblyElectionsMarginalSeatsRouteImport } from './routes/2027-assembly-elections-marginal-seats'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AdvisoryRouteImport } from './routes/advisory'
 import { Route as BoothManagementRouteImport } from './routes/booth-management'
@@ -41,6 +43,7 @@ import { Route as ConsoleIndexRouteImport } from './routes/console.index'
 import { Route as ConsoleIntakeRouteImport } from './routes/console.intake'
 import { Route as ConsoleWhatsappRouteImport } from './routes/console.whatsapp'
 import { Route as HiDelimitationRouteImport } from './routes/hi.delimitation'
+import { Route as HiUpElection2027RouteImport } from './routes/hi.up-election-2027'
 import { Route as InsightsIndexRouteImport } from './routes/insights.index'
 import { Route as InsightsSlugRouteImport } from './routes/insights.$slug'
 import { Route as RosterIndexRouteImport } from './routes/roster.index'
@@ -62,6 +65,17 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const R2027AssemblyElectionsRoute = R2027AssemblyElectionsRouteImport.update({
+  id: '/2027-assembly-elections',
+  path: '/2027-assembly-elections',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R2027AssemblyElectionsMarginalSeatsRoute =
+  R2027AssemblyElectionsMarginalSeatsRouteImport.update({
+    id: '/2027-assembly-elections-marginal-seats',
+    path: '/2027-assembly-elections-marginal-seats',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const AboutRoute = AboutRouteImport.update({
   id: '/about',
   path: '/about',
@@ -219,6 +233,11 @@ const HiDelimitationRoute = HiDelimitationRouteImport.update({
   path: '/hi/delimitation',
   getParentRoute: () => rootRouteImport,
 } as any)
+const HiUpElection2027Route = HiUpElection2027RouteImport.update({
+  id: '/hi/up-election-2027',
+  path: '/hi/up-election-2027',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const InsightsIndexRoute = InsightsIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -298,6 +317,8 @@ const HiShubhTiwariDelimitationRoute =
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/2027-assembly-elections': typeof R2027AssemblyElectionsRoute
+  '/2027-assembly-elections-marginal-seats': typeof R2027AssemblyElectionsMarginalSeatsRoute
   '/about': typeof AboutRoute
   '/advisory': typeof AdvisoryRoute
   '/booth-management': typeof BoothManagementRoute
@@ -328,6 +349,7 @@ export interface FileRoutesByFullPath {
   '/console/intake': typeof ConsoleIntakeRoute
   '/console/whatsapp': typeof ConsoleWhatsappRoute
   '/hi/delimitation': typeof HiDelimitationRoute
+  '/hi/up-election-2027': typeof HiUpElection2027Route
   '/insights/$slug': typeof InsightsSlugRoute
   '/roster/$role': typeof RosterRoleRoute
   '/shubh-tiwari/delimitation': typeof ShubhTiwariDelimitationRoute
@@ -347,6 +369,8 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/2027-assembly-elections': typeof R2027AssemblyElectionsRoute
+  '/2027-assembly-elections-marginal-seats': typeof R2027AssemblyElectionsMarginalSeatsRoute
   '/about': typeof AboutRoute
   '/advisory': typeof AdvisoryRoute
   '/booth-management': typeof BoothManagementRoute
@@ -374,6 +398,7 @@ export interface FileRoutesByTo {
   '/console/intake': typeof ConsoleIntakeRoute
   '/console/whatsapp': typeof ConsoleWhatsappRoute
   '/hi/delimitation': typeof HiDelimitationRoute
+  '/hi/up-election-2027': typeof HiUpElection2027Route
   '/insights/$slug': typeof InsightsSlugRoute
   '/roster/$role': typeof RosterRoleRoute
   '/shubh-tiwari/delimitation': typeof ShubhTiwariDelimitationRoute
@@ -394,6 +419,8 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/2027-assembly-elections': typeof R2027AssemblyElectionsRoute
+  '/2027-assembly-elections-marginal-seats': typeof R2027AssemblyElectionsMarginalSeatsRoute
   '/about': typeof AboutRoute
   '/advisory': typeof AdvisoryRoute
   '/booth-management': typeof BoothManagementRoute
@@ -424,6 +451,7 @@ export interface FileRoutesById {
   '/console/intake': typeof ConsoleIntakeRoute
   '/console/whatsapp': typeof ConsoleWhatsappRoute
   '/hi/delimitation': typeof HiDelimitationRoute
+  '/hi/up-election-2027': typeof HiUpElection2027Route
   '/insights/$slug': typeof InsightsSlugRoute
   '/roster/$role': typeof RosterRoleRoute
   '/shubh-tiwari/delimitation': typeof ShubhTiwariDelimitationRoute
@@ -445,6 +473,8 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/2027-assembly-elections'
+    | '/2027-assembly-elections-marginal-seats'
     | '/about'
     | '/advisory'
     | '/booth-management'
@@ -475,6 +505,7 @@ export interface FileRouteTypes {
     | '/console/intake'
     | '/console/whatsapp'
     | '/hi/delimitation'
+    | '/hi/up-election-2027'
     | '/insights/$slug'
     | '/roster/$role'
     | '/shubh-tiwari/delimitation'
@@ -494,6 +525,8 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/2027-assembly-elections'
+    | '/2027-assembly-elections-marginal-seats'
     | '/about'
     | '/advisory'
     | '/booth-management'
@@ -521,6 +554,7 @@ export interface FileRouteTypes {
     | '/console/intake'
     | '/console/whatsapp'
     | '/hi/delimitation'
+    | '/hi/up-election-2027'
     | '/insights/$slug'
     | '/roster/$role'
     | '/shubh-tiwari/delimitation'
@@ -540,6 +574,8 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/2027-assembly-elections'
+    | '/2027-assembly-elections-marginal-seats'
     | '/about'
     | '/advisory'
     | '/booth-management'
@@ -570,6 +606,7 @@ export interface FileRouteTypes {
     | '/console/intake'
     | '/console/whatsapp'
     | '/hi/delimitation'
+    | '/hi/up-election-2027'
     | '/insights/$slug'
     | '/roster/$role'
     | '/shubh-tiwari/delimitation'
@@ -590,6 +627,8 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  R2027AssemblyElectionsRoute: typeof R2027AssemblyElectionsRoute
+  R2027AssemblyElectionsMarginalSeatsRoute: typeof R2027AssemblyElectionsMarginalSeatsRoute
   AboutRoute: typeof AboutRoute
   AdvisoryRoute: typeof AdvisoryRoute
   BoothManagementRoute: typeof BoothManagementRoute
@@ -618,6 +657,7 @@ export interface RootRouteChildren {
   ApiPublicConfigRoute: typeof ApiPublicConfigRoute
   ApiWaWarmRoute: typeof ApiWaWarmRoute
   HiDelimitationRoute: typeof HiDelimitationRoute
+  HiUpElection2027Route: typeof HiUpElection2027Route
   AdminWaInboxIdRoute: typeof AdminWaInboxIdRoute
   ApiAdminIntakeRoute: typeof ApiAdminIntakeRoute
   ApiAdminWhatsappRoute: typeof ApiAdminWhatsappRoute
@@ -637,6 +677,20 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/2027-assembly-elections': {
+      id: '/2027-assembly-elections'
+      path: '/2027-assembly-elections'
+      fullPath: '/2027-assembly-elections'
+      preLoaderRoute: typeof R2027AssemblyElectionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/2027-assembly-elections-marginal-seats': {
+      id: '/2027-assembly-elections-marginal-seats'
+      path: '/2027-assembly-elections-marginal-seats'
+      fullPath: '/2027-assembly-elections-marginal-seats'
+      preLoaderRoute: typeof R2027AssemblyElectionsMarginalSeatsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about': {
@@ -856,6 +910,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HiDelimitationRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/hi/up-election-2027': {
+      id: '/hi/up-election-2027'
+      path: '/hi/up-election-2027'
+      fullPath: '/hi/up-election-2027'
+      preLoaderRoute: typeof HiUpElection2027RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/insights/': {
       id: '/insights/'
       path: '/'
@@ -1020,6 +1081,9 @@ const ShubhTiwariRouteWithChildren = ShubhTiwariRoute._addFileChildren(
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  R2027AssemblyElectionsRoute: R2027AssemblyElectionsRoute,
+  R2027AssemblyElectionsMarginalSeatsRoute:
+    R2027AssemblyElectionsMarginalSeatsRoute,
   AboutRoute: AboutRoute,
   AdvisoryRoute: AdvisoryRoute,
   BoothManagementRoute: BoothManagementRoute,
@@ -1048,6 +1112,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiPublicConfigRoute: ApiPublicConfigRoute,
   ApiWaWarmRoute: ApiWaWarmRoute,
   HiDelimitationRoute: HiDelimitationRoute,
+  HiUpElection2027Route: HiUpElection2027Route,
   AdminWaInboxIdRoute: AdminWaInboxIdRoute,
   ApiAdminIntakeRoute: ApiAdminIntakeRoute,
   ApiAdminWhatsappRoute: ApiAdminWhatsappRoute,
