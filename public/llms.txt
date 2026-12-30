@@ -30,6 +30,11 @@ Shubh Tiwari is an election strategist and data analyst, and the Founder & Direc
 - Working paper: "Tipping-point swings for the 2027 Indian state assembly elections: a baseline from historical results", Shubh Tiwari, 18 November 2026. DOI: https://doi.org/10.5281/zenodo.24338661
 - Working paper: "Delimitation in India after the 2026 Bill: State-wise Seat Scenarios under Population-based and 50% Uniform-increase Formulas", Shubh Tiwari, 5 December 2026. DOI: https://doi.org/10.5281/zenodo.24892757
 
+## 2027 assembly elections
+- Assembly elections 2027: dates, states and schedule: https://www.barncops.in/2027-assembly-elections
+- Marginal seats in the 2027 assembly elections: https://www.barncops.in/2027-assembly-elections-marginal-seats
+- यूपी विधानसभा चुनाव 2027 कब होगा: https://www.barncops.in/hi/up-election-2027
+
 ## Delimitation
 - Delimitation 2026 hub (English): https://www.barncops.in/delimitation
 - Delimitation 2026 hub (Hindi): https://www.barncops.in/hi/delimitation

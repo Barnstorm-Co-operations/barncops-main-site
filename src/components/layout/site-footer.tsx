@@ -62,6 +62,14 @@ export function SiteFooter() {
                   </a>
                 </li>
               ))}
+              <li>
+                <Link
+                  to="/2027-assembly-elections"
+                  className="text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
+                >
+                  Assembly elections 2027
+                </Link>
+              </li>
               {ATLAS_2027.map((item) => (
                 <li key={item.href}>
                   <a
@@ -119,6 +127,14 @@ export function SiteFooter() {
         >
           <p className="eyebrow">Election Atlas: 2027 elections</p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+            <li>
+              <Link
+                to="/2027-assembly-elections"
+                className="text-sm text-muted no-underline transition-colors duration-150 hover:text-fg"
+              >
+                Assembly elections 2027
+              </Link>
+            </li>
             {[...ATLAS_2027, ATLAS_DELIMITATION].map((item) => (
               <li key={item.href}>
                 <a

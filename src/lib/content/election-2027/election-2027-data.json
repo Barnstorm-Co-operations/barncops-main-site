@@ -1,0 +1,308 @@
+{
+  "_about": "Shared time-sensitive facts for the three www.barncops.in 2027 pages. Update here; the pages read these values. Dates are ISO. Text fields have English (en) and Hindi (hi). publish_date is PUBLISH_DATE for JSON-LD datePublished. On announcement day: set schedule.announced to true; fill announcement_date, announcement_date_display, phases, counting_date, counting_date_display, model_code_start and model_code_start_display; replace schedule.status with the announced wording in both languages; set updated and updated_display to that day; set schedule_announced true on each state whose schedule was announced. Gujarat and Himachal Pradesh stay false until their own schedules are announced. Hide expected_announcement by leaving schedule.announced true.",
+  "updated": "2026-12-31",
+  "updated_display": {
+    "en": "31 December 2026",
+    "hi": "31 दिसंबर 2026"
+  },
+  "schedule": {
+    "announced": false,
+    "status": {
+      "en": "Not announced. As of 31 December 2026, the Election Commission of India has not announced the schedule for the 2027 assembly elections.",
+      "hi": "अभी ऐलान नहीं हुआ। 31 दिसंबर 2026 तक चुनाव आयोग ने 2027 के विधानसभा चुनावों की तारीखों का ऐलान नहीं किया है।"
+    },
+    "expected_announcement": {
+      "en": "The schedule for the five early-2027 states is expected in January 2027. In 2022 the Commission announced the schedule for the same five states on 8 January 2022.",
+      "hi": "तारीखों का ऐलान जनवरी 2027 में होने की उम्मीद है। 2022 में चुनाव आयोग ने इन्हीं पांच राज्यों का कार्यक्रम 8 जनवरी 2022 को घोषित किया था।"
+    },
+    "announcement_date": null,
+    "phases": [],
+    "counting_date": null,
+    "model_code_start": null,
+    "sources": [
+      "https://vidhansabhaindia.com/election-2027-schedule-when-will-eci-announce-dates/",
+      "https://indianexpress.com/elections/assembly-election-dates-full-schedule-punjab-uttar-pradesh-uttarakhand-goa-manipur-7713017/"
+    ],
+    "announcement_date_display": {
+      "en": null,
+      "hi": null
+    },
+    "counting_date_display": {
+      "en": null,
+      "hi": null
+    },
+    "model_code_start_display": {
+      "en": null,
+      "hi": null
+    },
+    "state_status": {
+      "not_announced": {
+        "en": "Not announced (as of {updated})",
+        "hi": "ऐलान नहीं हुआ ({updated} तक)"
+      },
+      "announced": {
+        "en": "Announced {date}",
+        "hi": "घोषित {date}"
+      }
+    }
+  },
+  "states": [
+    {
+      "state_en": "Manipur",
+      "state_hi": "मणिपुर",
+      "seats": 60,
+      "majority": 31,
+      "term_ends": "2027-03-13",
+      "term_ends_display": {
+        "en": "13 March 2027",
+        "hi": "13 मार्च 2027"
+      },
+      "expected_window": {
+        "en": "February–March 2027",
+        "hi": "फरवरी–मार्च 2027"
+      },
+      "winner_2022": {
+        "en": "BJP, 32 seats",
+        "hi": "भाजपा, 32 सीटें"
+      },
+      "phases_2022": 2,
+      "schedule_announced": false
+    },
+    {
+      "state_en": "Goa",
+      "state_hi": "गोवा",
+      "seats": 40,
+      "majority": 21,
+      "term_ends": "2027-03-14",
+      "term_ends_display": {
+        "en": "14 March 2027",
+        "hi": "14 मार्च 2027"
+      },
+      "expected_window": {
+        "en": "February–March 2027",
+        "hi": "फरवरी–मार्च 2027"
+      },
+      "winner_2022": {
+        "en": "BJP, 20 seats",
+        "hi": "भाजपा, 20 सीटें"
+      },
+      "phases_2022": 1,
+      "schedule_announced": false
+    },
+    {
+      "state_en": "Punjab",
+      "state_hi": "पंजाब",
+      "seats": 117,
+      "majority": 59,
+      "term_ends": "2027-03-16",
+      "term_ends_display": {
+        "en": "16 March 2027",
+        "hi": "16 मार्च 2027"
+      },
+      "expected_window": {
+        "en": "February–March 2027",
+        "hi": "फरवरी–मार्च 2027"
+      },
+      "winner_2022": {
+        "en": "AAP, 92 seats",
+        "hi": "आप, 92 सीटें"
+      },
+      "phases_2022": 1,
+      "schedule_announced": false
+    },
+    {
+      "state_en": "Uttarakhand",
+      "state_hi": "उत्तराखंड",
+      "seats": 70,
+      "majority": 36,
+      "term_ends": "2027-03-28",
+      "term_ends_display": {
+        "en": "28 March 2027",
+        "hi": "28 मार्च 2027"
+      },
+      "expected_window": {
+        "en": "February–March 2027",
+        "hi": "फरवरी–मार्च 2027"
+      },
+      "winner_2022": {
+        "en": "BJP, 47 seats",
+        "hi": "भाजपा, 47 सीटें"
+      },
+      "phases_2022": 1,
+      "schedule_announced": false
+    },
+    {
+      "state_en": "Uttar Pradesh",
+      "state_hi": "उत्तर प्रदेश",
+      "seats": 403,
+      "majority": 202,
+      "term_ends": "2027-05-22",
+      "term_ends_display": {
+        "en": "22 May 2027",
+        "hi": "22 मई 2027"
+      },
+      "expected_window": {
+        "en": "February–March 2027",
+        "hi": "फरवरी–मार्च 2027"
+      },
+      "winner_2022": {
+        "en": "BJP, 255 seats",
+        "hi": "भाजपा, 255 सीटें"
+      },
+      "phases_2022": 7,
+      "schedule_announced": false
+    },
+    {
+      "state_en": "Gujarat",
+      "state_hi": "गुजरात",
+      "seats": 182,
+      "majority": 92,
+      "term_ends": "2027-12-19",
+      "term_ends_display": {
+        "en": "19 December 2027",
+        "hi": "19 दिसंबर 2027"
+      },
+      "expected_window": {
+        "en": "Late 2027",
+        "hi": "2027 के अंत में"
+      },
+      "winner_2022": {
+        "en": "BJP, 156 seats",
+        "hi": "भाजपा, 156 सीटें"
+      },
+      "phases_2022": 2,
+      "schedule_announced": false
+    },
+    {
+      "state_en": "Himachal Pradesh",
+      "state_hi": "हिमाचल प्रदेश",
+      "seats": 68,
+      "majority": 35,
+      "term_ends": "2028-01-03",
+      "term_ends_display": {
+        "en": "3 January 2028",
+        "hi": "3 जनवरी 2028"
+      },
+      "expected_window": {
+        "en": "Late 2027",
+        "hi": "2027 के अंत में"
+      },
+      "winner_2022": {
+        "en": "Congress, 40 seats",
+        "hi": "कांग्रेस, 40 सीटें"
+      },
+      "phases_2022": 1,
+      "schedule_announced": false
+    }
+  ],
+  "states_sources": [
+    "https://www.oquilia.com/elections/lab/assembly-election-calendar (term-end dates, from the Election Commission table 'Terms of the Houses', read 30 November 2026)",
+    "https://vidhansabhaindia.com/assembly-elections-2027-seven-states-calendar/"
+  ],
+  "voter_rolls": {
+    "final_roll_date": "2027-01-04",
+    "final_roll_display": {
+      "en": "4 January 2027",
+      "hi": "4 जनवरी 2027"
+    },
+    "states_covered": [
+      "Uttar Pradesh",
+      "Punjab",
+      "Uttarakhand",
+      "Goa",
+      "Manipur"
+    ],
+    "up_note": {
+      "en": "In Uttar Pradesh, the Chief Electoral Officer said the final voter list for the 2027 assembly elections will be published on 4 January 2027. As of his press conference reported on 29 December 2026, 1.12 crore names had been added during the special summary revision, taking the state's voter count to 14.71 crore.",
+      "hi": "उत्तर प्रदेश के मुख्य निर्वाचन अधिकारी ने बताया कि 2027 विधानसभा चुनाव के लिए अंतिम मतदाता सूची 4 जनवरी 2027 को प्रकाशित होगी। 29 दिसंबर 2026 को रिपोर्ट की गई उनकी प्रेस वार्ता तक विशेष संक्षिप्त पुनरीक्षण में 1.12 करोड़ नाम जोड़े जा चुके थे और राज्य में मतदाताओं की संख्या 14.71 करोड़ हो गई थी।"
+    },
+    "sources": [
+      "https://www.newkerala.com/news/a/eci-issues-schedule-ssr-final-list-out-jan-669.htm",
+      "https://www.hindustantimes.com/cities/lucknow-news/112-crore-names-added-to-up-voter-rolls-during-ssr-so-far-ceo-rinwa-101798569048115.html"
+    ]
+  },
+  "candidate_lists": {
+    "as_of": "2026-12-31",
+    "items": [
+      {
+        "state": "Punjab",
+        "party_en": "Aam Aadmi Party",
+        "party_hi": "आम आदमी पार्टी",
+        "summary_en": "Named candidates for all 117 seats. The final list of 7 came on 23 December 2026, after lists of 40 (31 October), 31 (12 November) and 39 (30 November).",
+        "summary_hi": "सभी 117 सीटों के उम्मीदवार घोषित। 7 नामों की अंतिम सूची 23 दिसंबर 2026 को आई, इससे पहले 31 अक्टूबर को 40, 12 नवंबर को 31 और 30 नवंबर को 39 नाम आए थे।",
+        "source": "https://www.cnbctv18.com/india/politics/aap-announces-candidates-for-all-117-punjab-assembly-seats-check-full-list-here-20060189.htm"
+      },
+      {
+        "state": "Uttar Pradesh",
+        "party_en": "Samajwadi Party",
+        "party_hi": "समाजवादी पार्टी",
+        "summary_en": "First list of 5 candidates, 24 November 2026: Behat, Saharanpur, Kairana, Amroha and Lalitpur.",
+        "summary_hi": "5 उम्मीदवारों की पहली सूची, 24 नवंबर 2026: बेहट, सहारनपुर, कैराना, अमरोहा और ललितपुर।",
+        "source": "https://m.economictimes.com/news/elections/assembly-elections/uttar-pradesh/samajwadi-party-releases-first-list-of-five-candidates-for-2027-up-elections/articleshow/136137433.cms"
+      },
+      {
+        "state": "Uttar Pradesh",
+        "party_en": "Bahujan Samaj Party",
+        "party_hi": "बहुजन समाज पार्टी",
+        "summary_en": "Five lists of candidates and constituency in-charges: 25 on 16 December, 25 on 17 December, 20 on 18 December, 16 on 19 December and 15 on 28 December 2026. Total 101.",
+        "summary_hi": "उम्मीदवारों और विधानसभा प्रभारियों की पांच सूचियां: 16 दिसंबर को 25, 17 दिसंबर को 25, 18 दिसंबर को 20, 19 दिसंबर को 16 और 28 दिसंबर 2026 को 15। कुल 101।",
+        "source": "https://www.hindustantimes.com/cities/lucknow-news/bsp-releases-fifth-list-of-candidates-for-15-uttar-pradesh-assembly-seats-101798433848114.html"
+      },
+      {
+        "state": "Goa",
+        "party_en": "Congress",
+        "party_hi": "कांग्रेस",
+        "summary_en": "First list of 11 candidates, 26 December 2026.",
+        "summary_hi": "11 उम्मीदवारों की पहली सूची, 26 दिसंबर 2026।",
+        "source": "https://www.thehindu.com/news/national/goa/congress-announces-first-list-of-11-candidates-for-2027-goa-assembly-polls/article71859903.ece"
+      }
+    ],
+    "not_listed_note": {
+      "en": "This table covers the main lists announced so far. Other parties may also have named candidates.",
+      "hi": "इस तालिका में अब तक घोषित प्रमुख सूचियाँ हैं। अन्य दलों ने भी उम्मीदवार घोषित किए हो सकते हैं।"
+    }
+  },
+  "schedule_2022": {
+    "announced": "2022-01-08",
+    "counting": "2022-03-10",
+    "rows": [
+      {
+        "state_en": "Uttar Pradesh",
+        "state_hi": "उत्तर प्रदेश",
+        "phases": 7,
+        "poll_dates_en": "10 Feb, 14 Feb, 20 Feb, 23 Feb, 27 Feb, 3 Mar, 7 Mar 2022",
+        "poll_dates_hi": "10 फरवरी, 14 फरवरी, 20 फरवरी, 23 फरवरी, 27 फरवरी, 3 मार्च, 7 मार्च 2022"
+      },
+      {
+        "state_en": "Punjab",
+        "state_hi": "पंजाब",
+        "phases": 1,
+        "poll_dates_en": "14 February 2022",
+        "poll_dates_hi": "14 फरवरी 2022"
+      },
+      {
+        "state_en": "Uttarakhand",
+        "state_hi": "उत्तराखंड",
+        "phases": 1,
+        "poll_dates_en": "14 February 2022",
+        "poll_dates_hi": "14 फरवरी 2022"
+      },
+      {
+        "state_en": "Goa",
+        "state_hi": "गोवा",
+        "phases": 1,
+        "poll_dates_en": "14 February 2022",
+        "poll_dates_hi": "14 फरवरी 2022"
+      },
+      {
+        "state_en": "Manipur",
+        "state_hi": "मणिपुर",
+        "phases": 2,
+        "poll_dates_en": "28 February and 5 March 2022",
+        "poll_dates_hi": "28 फरवरी और 5 मार्च 2022"
+      }
+    ],
+    "source": "https://indianexpress.com/elections/assembly-election-dates-full-schedule-punjab-uttar-pradesh-uttarakhand-goa-manipur-7713017/"
+  },
+  "publish_date": "2026-12-31"
+}

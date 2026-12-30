@@ -46,6 +46,12 @@ export function trackLinkClick(target: EventTarget | null) {
     });
     return;
   }
+  if (a.hasAttribute("data-enquiry-click")) {
+    track("enquiry_click", {
+      page_path: window.location.pathname,
+      method: href.startsWith("mailto:") ? "email" : "whatsapp",
+    });
+  }
   if (/^https?:\/\/(wa\.me|api\.whatsapp\.com)\//i.test(href)) {
     track("whatsapp_click", { link_url: href.split("?")[0] });
     return;
